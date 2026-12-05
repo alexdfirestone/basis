@@ -1,0 +1,35 @@
+{
+  "version": "book-v01",
+  "provenance": "Synthetic inputs and independently generated synthetic expectations. No external custodian evidence.",
+  "methods": [
+    "FIFO",
+    "LIFO",
+    "HIFO",
+    "SPECIFIC"
+  ],
+  "days": 90,
+  "daily_rows": 360,
+  "holdings_rows": 1080,
+  "lot_rows": 1934,
+  "disposal_rows": 14,
+  "generator_sha256": "ba9bc853c14e3572b6d32f6484d921d654fdd984a3c3e43c5108621f85f0d3e4",
+  "limitations": [
+    "USD only",
+    "Long-only integer quantities",
+    "Single fixed-rate bond held at par original basis",
+    "Scripted settlement dates and calendar-day marks",
+    "No withholding or tax liability computation",
+    "No independent external valuation or production comparison"
+  ],
+  "sha256": {
+    "instruments.json": "d0b6c86e2508249ddc3fa41755121ab7e9e41c5d67e44fbf0525be2c76a1efe0",
+    "opening.json": "65040bbc00671deba5a0c031b736a99a33a635f1c0274de52ba27d849b793415",
+    "activity.json": "f2df4c56928b8f779f697336f1dbb14c54a7c0057b87a3f631f457d72d3dfca6",
+    "prices.csv": "6551cce750aac1bdac54be5b6e4dc32b5a6b52f1b7731785cdf31757b83456b6",
+    "daily.csv": "08ca9b53ec34cbb38aee335f6f7195968a990dcadc51a7bab4caa3e4a60ce32a",
+    "holdings.csv": "6aa4eebea6ce8d23c09942002f54c32bd912f41eca0d4e1680f1736940f59c46",
+    "lots.csv": "81bf8d9d7e4d0de43cbad5f10a6c085c2b2ccdf25bc1d6dbb8d3160e9375399d",
+    "disposals.csv": "0f8381378d4bfb3fe7a34a378820461f5b842969752f4ac4da2b445ce4797604",
+    "expected.json": "c055d113293edac2239b034cf410ed2bf0d449145f8031aa9049e942cc35b3ba"
+  }
+}

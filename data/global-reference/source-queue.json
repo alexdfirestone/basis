@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "scope": "Candidate evidence for later product batches. Queued URLs are not frozen inputs, validated contracts, observed account histories or implementation-completion claims.",
+  "queue": [
+    {
+      "product": "Inflation-linked bonds and stripped inflation cashflows",
+      "sources": ["https://fiscaldata.treasury.gov/datasets/tips-cpi-data/", "https://www.treasurydirect.gov/marketable-securities/tips/"],
+      "alreadyFrozenSource": "treasury-cfr356",
+      "usableFrozenFields": "Appendix B hypothetical inflation-adjusted principal, coupon and price calculations; raw archived regulation is already available.",
+      "nextBinding": "Freeze one CUSIP and dated reference-CPI/index-ratio observations from Fiscal Data; preserve ratio precision and date lag. Independent synthetic principal and coupon books must identify invented face amounts and transaction history.",
+      "licenseGap": "Government publication; confirm exact API endpoint/version and metadata before extraction."
+    },
+    {
+      "product": "Floating-rate notes",
+      "sources": ["https://www.govinfo.gov/content/pkg/CFR-2025-title31-vol2/xhtml/CFR-2025-title31-vol2-part356.html"],
+      "alreadyFrozenSource": "treasury-cfr356",
+      "usableFrozenFields": "Appendix B IV.A hypothetical 2012 note: index0.095022819%, spread0.120%, daily interest per1000.000597286 and first92-day projection0.054950312. IV.C contains historical-style reset tables, lockout and accrued-interest examples.",
+      "nextBinding": "Extend normalization to reset-table rates, dates, two-business-day lockout and zero daily floor; do not treat constant-rate projected payments as realized cash receipts.",
+      "licenseGap": "US government publication."
+    },
+    {
+      "product": "Futures, premium-style and futures-style options",
+      "sources": ["https://www.cmegroup.com/clearing/files/CME-Money-Calculations-Futures-and-Options.pdf", "https://www.cmegroup.com/education/articles-and-reports/money-calculations-for-futures-and-options"],
+      "alreadyFrozenSource": "ibkr-execution-20101110 and ibkr-individual-20170918",
+      "usableFrozenFields": "IBKR raw sample includes equity-option trades, strikes, multipliers, expiries and commissions; batch1 normalizer intentionally selects only FX/foreign-security rows.",
+      "nextBinding": "Freeze CME published monetary examples with rounding order; bind contract multiplier, daily variation and option exercise/assignment independently. Parse broker examples without duplicating summary and execution rows.",
+      "licenseGap": "CME and IBKR publisher copyright retained; free access is not a general data redistribution license."
+    },
+    {
+      "product": "Amortizing mortgage-backed securities and principal factors",
+      "sources": ["https://capitalmarkets.freddiemac.com/mbs/security-data/mbs-disclosure-resources", "https://capitalmarkets.freddiemac.com/clarity", "https://capitalmarkets.fanniemae.com/mortgage-backed-securities"],
+      "nextBinding": "Freeze public sample security-level disclosures and a factor history, with pool/CUSIP and effective/payment dates. Separate original-face quantity, current principal, interest, scheduled principal and prepayment.",
+      "licenseGap": "Registration/access and redistribution terms depend on dataset; loan performance data alone is not securities disclosure."
+    },
+    {
+      "product": "Municipal callable and variable-rate demand obligations",
+      "sources": ["https://emma.msrb.org/", "https://emma.msrb.org/EmmaHelp/FAQs", "https://www.msrb.org/Market-Data-and-Research/Variable-Rate-Securities-Subscriptions"],
+      "nextBinding": "Freeze one freely visible offering contract and specific reset/trade observations; full market-wide historical datasets can require subscriptions. Do not infer missing floating coupons from blank interest-rate fields.",
+      "licenseGap": "Free individual EMMA access does not establish free bulk historical redistribution."
+    },
+    {
+      "product": "OTC swaps and forwards daycount/calendars",
+      "sources": ["https://www.isda.org/a/pIJEE/The-Actual-Actual-Day-Count-Fraction-1999.pdf", "https://www.isda.org/2011/03/14/euro-market-act-act-day-count-conventions/"],
+      "downloadStatus": "HTTP403 for official PDF; recorded in downloads.json",
+      "nextBinding": "Obtain accessible primary worked examples before externally validating ACT/ACT ISDA. ECB spot fixings are available but are not forward rates, swap cashflows, discount curves or OTC trade confirmations.",
+      "licenseGap": "No open redistribution license established for ISDA material."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "date": "2024-12-31",
+  "currency": "USD",
+  "cash_cents": 2000000,
+  "bond_accrued_cents": 15165,
+  "dividend_accrued_cents": 0,
+  "trade_receivable_cents": 0,
+  "trade_payable_cents": 0,
+  "lots": [
+    {
+      "asset": "EQ",
+      "lot": "A",
+      "acquired": "2023-01-09",
+      "quantity": 30,
+      "original_basis_cents": 240000
+    },
+    {
+      "asset": "EQ",
+      "lot": "B",
+      "acquired": "2023-08-10",
+      "quantity": 40,
+      "original_basis_cents": 480000
+    },
+    {
+      "asset": "EQ",
+      "lot": "C",
+      "acquired": "2024-06-14",
+      "quantity": 50,
+      "original_basis_cents": 500000
+    },
+    {
+      "asset": "FUND",
+      "lot": "F",
+      "acquired": "2023-01-09",
+      "quantity": 100,
+      "original_basis_cents": 200000
+    },
+    {
+      "asset": "BOND",
+      "lot": "D",
+      "acquired": "2024-09-30",
+      "quantity": 10000,
+      "original_basis_cents": 1000000
+    }
+  ]
+}

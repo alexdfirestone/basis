@@ -1,0 +1,280 @@
+{
+  "scope": "Portable default suite; complete archive-dependent tests and original versions of partially portable tests retained outside the public release",
+  "excludedFromPublicSuite": [
+    {
+      "file": "test/global-correction-adversarial.test.ts",
+      "reasons": [
+        "archived research artifact"
+      ]
+    },
+    {
+      "file": "test/incremental-adversarial.test.ts",
+      "reasons": [
+        "archived baseline implementation"
+      ]
+    },
+    {
+      "file": "test/global-history-adversarial.test.ts",
+      "reasons": [
+        "archived research artifact"
+      ]
+    },
+    {
+      "file": "test/dated-eir-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/detached-eir-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/private-fund-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/financing-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/coupon-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/incremental-history.test.ts",
+      "reasons": [
+        "archived baseline implementation"
+      ]
+    },
+    {
+      "file": "test/financing-listed-composition.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/ordinary-eir-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/corporate-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/listed-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/otc-h-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/structured-debt-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/loan-seam-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/loan6b1-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/data.test.ts",
+      "reasons": [
+        "third-party downloaded raw data"
+      ]
+    },
+    {
+      "file": "test/treasury-frn-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/structured-notes-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/coupon-transfer-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/otc-de-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/tips-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/otc-g-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/loan6a-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/private-shares-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/eir-cache-regression.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/core-optimization.test.ts",
+      "reasons": [
+        "archived baseline implementation"
+      ]
+    },
+    {
+      "file": "test/listed-offset.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/loan6b2-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/loan6c1-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/private-shares-composition-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/structured-notes-composition-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/listed-books.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/pool-optimization.test.ts",
+      "reasons": [
+        "archived baseline implementation"
+      ]
+    },
+    {
+      "file": "test/loan6c2-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/lot-optimization.test.ts",
+      "reasons": [
+        "archived baseline implementation"
+      ]
+    },
+    {
+      "file": "test/otc-f-oracle-gate.test.ts",
+      "reasons": [
+        "frozen research oracle packet with source licensing review pending"
+      ]
+    },
+    {
+      "file": "test/global-external-books.test.ts",
+      "reasons": [
+        "Require excluded raw third-party downloads or raw-file hashes"
+      ]
+    },
+    {
+      "file": "test/global-reference-contract.test.ts",
+      "reasons": [
+        "Require excluded raw third-party downloads or raw-file hashes"
+      ]
+    },
+    {
+      "file": "test/global-reference.test.ts",
+      "reasons": [
+        "Require excluded raw third-party downloads or raw-file hashes"
+      ]
+    }
+  ],
+  "partialPublicTests": [
+    {
+      "file": "test/daily-history-workload.test.ts",
+      "originalSha256": "0f868e6287be35ece7cd22c457ff78d78c51440edd54d563423b53492ee02f29",
+      "originalRetainedAt": "research-tests/daily-history-workload.original-20261205.test.ts",
+      "publicTest": "normalized public snapshot has eight distinct daily paths, matching calendar and audited normalized bytes",
+      "retainedAssertions": [
+        "Eight distinct equity price paths and at least one fund",
+        "502-day normalized calendar and more than 490 FX observations",
+        "Normalized market-data bytes match manifest.normalizedSha256",
+        "All other daily workload accounting, holdings, lot, correction, holiday and generator tests"
+      ],
+      "archivedAssertion": "For each manifest.sources entry, SHA-256 of the raw downloaded source.file equals source.sha256",
+      "reason": "Raw downloaded source documents are not redistributed; the original complete test and manifest are preserved unchanged",
+      "publicTestCountChange": 0
+    },
+    {
+      "file": "test/reference-validation.test.ts",
+      "originalSha256": "14369e03b3cd3960973bb6f7f6adecc99c4489b95ce031c3932b8fb9c0b552b0",
+      "originalRetainedAt": "research-tests/reference-validation.original-20261205.test.ts",
+      "archivedTests": [
+        "reference loop freezes reproducible expectations and saves independently checked outputs",
+        "reference loop preserves a wrong expected outcome and bounded checkpoint-minimized reproducer"
+      ],
+      "retainedScope": "All remaining exact-rational, accounting evaluation, comparator, corpus determinism and CLI argument rejection tests are retained",
+      "reason": "The complete reference loop verifies raw third-party sample-statement bytes that are not redistributed; the original complete test and source-verification implementation are preserved unchanged",
+      "publicTestCountChange": -2
+    }
+  ]
+}

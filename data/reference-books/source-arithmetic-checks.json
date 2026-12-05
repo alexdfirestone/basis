@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "status": "passed",
+  "checks": [
+    {
+      "book": "fidelity-ira-201104",
+      "date": "2011-04-01",
+      "check": "Printed market values plus printed cash-sweep equal printed NAV",
+      "status": "passed"
+    },
+    {
+      "book": "fidelity-ira-201104",
+      "date": "2011-04-30",
+      "check": "Printed market values plus printed cash-sweep equal printed NAV",
+      "status": "passed"
+    },
+    {
+      "book": "fidelity-ira-201104",
+      "check": "Printed distribution/interest amounts sum to income total",
+      "status": "passed"
+    },
+    {
+      "book": "fidelity-taxable-201104",
+      "date": "2011-04-01",
+      "check": "Printed market values plus printed cash-sweep equal printed NAV",
+      "status": "passed"
+    },
+    {
+      "book": "fidelity-taxable-201104",
+      "date": "2011-04-30",
+      "check": "Printed market values plus printed cash-sweep equal printed NAV",
+      "status": "passed"
+    },
+    {
+      "book": "fidelity-taxable-201104",
+      "check": "Printed distribution/interest amounts sum to income total",
+      "status": "passed"
+    },
+    {
+      "book": "ibkr-long-lots-20101027",
+      "symbol": "STEM",
+      "check": "Printed acquisition rows versus aggregate quantity",
+      "status": "passed",
+      "difference": "0"
+    },
+    {
+      "book": "ibkr-long-lots-20101027",
+      "symbol": "STEM",
+      "check": "Printed acquisition rows versus aggregate costBasis",
+      "status": "passed",
+      "difference": "0.002300"
+    },
+    {
+      "book": "ibkr-long-lots-20101027",
+      "symbol": "STEM",
+      "check": "Printed acquisition rows versus aggregate marketValue",
+      "status": "passed",
+      "difference": "0.00"
+    },
+    {
+      "book": "ibkr-long-lots-20101027",
+      "symbol": "ZLCS",
+      "check": "Printed acquisition rows versus aggregate quantity",
+      "status": "passed",
+      "difference": "0"
+    },
+    {
+      "book": "ibkr-long-lots-20101027",
+      "symbol": "ZLCS",
+      "check": "Printed acquisition rows versus aggregate costBasis",
+      "status": "passed",
+      "difference": "0.001377"
+    },
+    {
+      "book": "ibkr-long-lots-20101027",
+      "symbol": "ZLCS",
+      "check": "Printed acquisition rows versus aggregate marketValue",
+      "status": "passed",
+      "difference": "0.00"
+    }
+  ],
+  "scope": "Source-table arithmetic checks, not accounting-engine reconciliation. Source print precision retained.",
+  "normalizedSha256": "3b6dc7f791f0248279c2d8d8e539d9b45fb63a7099010bceee14f63f6ff0115e",
+  "normalizerSha256": "47a58a1c29b61bf0cd7399703839ed21d069719f7a67320a8916888f5aa69a69"
+}

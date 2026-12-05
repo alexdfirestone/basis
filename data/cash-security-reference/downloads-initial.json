@@ -1,0 +1,35 @@
+{
+  "purpose": "Raw primary-source terms for later cash-security batch; not an admitted book or executable reference yet",
+  "sources": [
+    {
+      "file": "dmo-gilt-formulae-v4.pdf",
+      "url": "https://www.dmo.gov.uk/media/334d05fo/yldeqns_v4.pdf",
+      "retrievedAt": "2026-12-02T04:54:16.140360+00:00",
+      "status": 200,
+      "finalUrl": "https://www.dmo.gov.uk/media/334d05fo/yldeqns_v4.pdf",
+      "contentType": "application/pdf",
+      "bytes": 366414,
+      "sha256": "bd752ac495ec340c0d34e7d6d1e6fe0af2e1d25819364935312f53a9f5037745"
+    },
+    {
+      "file": "dmo-about-gilts.html",
+      "url": "https://www.dmo.gov.uk/responsibilities/gilt-market/about-gilts/",
+      "retrievedAt": "2026-12-02T04:54:17.132047+00:00",
+      "status": 200,
+      "finalUrl": "https://www.dmo.gov.uk/responsibilities/gilt-market/about-gilts/",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 64165,
+      "sha256": "36d4fcb6bd973b0d186cfd88a64fc0a8ae77b7c8771472fe849295776bc9d2e6"
+    },
+    {
+      "file": "treasury-part356-2025.html",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title31-vol2/xhtml/CFR-2025-title31-vol2-part356.html",
+      "retrievedAt": "2026-12-02T04:54:17.439196+00:00",
+      "status": 200,
+      "finalUrl": "https://www.govinfo.gov/content/pkg/CFR-2025-title31-vol2/xhtml/CFR-2025-title31-vol2-part356.html",
+      "contentType": "text/html",
+      "bytes": 499387,
+      "sha256": "c0e13a8011f4185198f1b048904b775cb4c038713e78893653157ef8b1a2e732"
+    }
+  ]
+}

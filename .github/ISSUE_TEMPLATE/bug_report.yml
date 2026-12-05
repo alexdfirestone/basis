@@ -1,0 +1,29 @@
+name: Accounting or API bug
+description: Report a reproducible discrepancy using synthetic or shareable data.
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and observed behavior
+      description: Include amounts, units, dates, conventions and the affected report.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Provide commands or a small synthetic fixture. Do not include private account records or secrets.
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Revision and runtime
+      placeholder: Commit or release, Node version, operating system
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Independent evidence
+      description: Explain how the expected result was calculated or cite its source.

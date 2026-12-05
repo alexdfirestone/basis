@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "symbol": "MSFT",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1704067200&period2=1767225600&interval=1d&events=div%2Csplits",
+      "file": "data/incremental-history/raw/MSFT.json",
+      "retrievedAt": "2026-12-01T17:47:33.450052+00:00",
+      "sha256": "d9d446ba0c80bd827f42972dd0a0ad8e488aac06a24171b7e38250d9abccb8e0",
+      "bytes": 55356
+    },
+    {
+      "symbol": "AAPL",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1704067200&period2=1767225600&interval=1d&events=div%2Csplits",
+      "file": "data/incremental-history/raw/AAPL.json",
+      "retrievedAt": "2026-12-01T17:47:33.747449+00:00",
+      "sha256": "febed4c2dc33434500f352eed26c2cbf111cf86e3fb9164611f9d6940c7f824e",
+      "bytes": 56502
+    },
+    {
+      "symbol": "JPM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/JPM?period1=1704067200&period2=1767225600&interval=1d&events=div%2Csplits",
+      "file": "data/incremental-history/raw/JPM.json",
+      "retrievedAt": "2026-12-01T17:47:34.150383+00:00",
+      "sha256": "7aa14ef80db133eb8ee5a6aae2544b72a362d0ace735fc6330f82f4e7f281555",
+      "bytes": 55613
+    },
+    {
+      "symbol": "XOM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XOM?period1=1704067200&period2=1767225600&interval=1d&events=div%2Csplits",
+      "file": "data/incremental-history/raw/XOM.json",
+      "retrievedAt": "2026-12-01T17:47:34.553525+00:00",
+      "sha256": "518537a92597aab6dbd2e77fb4a4f8776b4a31ab3e7b4cbe1303503662f7d53a",
+      "bytes": 57605
+    },
+    {
+      "symbol": "JNJ",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/JNJ?period1=1704067200&period2=1767225600&interval=1d&events=div%2Csplits",
+      "file": "data/incremental-history/raw/JNJ.json",
+      "retrievedAt": "2026-12-01T17:47:34.844234+00:00",
+      "sha256": "eba720affc2c5f5d83efcae62b9322db73b654980f08033d4e451769c122fe1b",
+      "bytes": 55885
+    },
+    {
+      "symbol": "KO",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/KO?period1=1704067200&period2=1767225600&interval=1d&events=div%2Csplits",
+      "file": "data/incremental-history/raw/KO.json",
+      "retrievedAt": "2026-12-01T17:47:35.282163+00:00",
+      "sha256": "a7516ac08376b785e5fe066166e146771840b9cbb502196b94730effc001f917",
+      "bytes": 55616
+    },
+    {
+      "symbol": "SPY",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1704067200&period2=1767225600&interval=1d&events=div%2Csplits",
+      "file": "data/incremental-history/raw/SPY.json",
+      "retrievedAt": "2026-12-01T17:47:35.559950+00:00",
+      "sha256": "7aea733fa9ab6e507f73d0202f95985bd6828d8e23b028a835452614be6f0467",
+      "bytes": 55241
+    },
+    {
+      "symbol": "AGG",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AGG?period1=1704067200&period2=1767225600&interval=1d&events=div%2Csplits",
+      "file": "data/incremental-history/raw/AGG.json",
+      "retrievedAt": "2026-12-01T17:47:35.822283+00:00",
+      "sha256": "ba3fb201454e65ed18a0df6a2f33d11b1c6ea8f643cd555a8efe568ac73b9e70",
+      "bytes": 56005
+    }
+  ],
+  "upstreamFx": {
+    "file": "data/historical-research/market-data.json",
+    "sha256": "c4ce17753d4bed77638afb1ee5b64c615c292b5d132fd06866cc08653c1d1bed",
+    "source": "Federal Reserve Board H.10 direct public-domain observations, provenance data/historical-research/manifest.json"
+  },
+  "normalizerSha256": "271fabf156021d17c492469449fc5e9b161e3bbeda88960fd785af3c8b07eb48",
+  "normalizedSha256": "557efed80bbe7c15127e647d8a8e2e0c96927da95a11f66760b31ef7771521c0",
+  "commonTradingDates": 502,
+  "equityObservations": 4016,
+  "fxObservations": 501,
+  "dividends": 80,
+  "scope": [
+    "Historical quote.close, not adjclose; no splits in these eight source windows.",
+    "Close rounded half-even to cents; retain source dividend precision.",
+    "USD/EUR is official noon New York buying rate, not executable close.",
+    "No independent issuer verification for new dividend records; normalized dividends are retained reference only.",
+    "Daily workload uses public closes/FX and synthetic executions, cashflows, distributions and zero-coupon bond marks.",
+    "Public access is not an unrestricted redistribution license; no Yahoo license assertion."
+  ]
+}

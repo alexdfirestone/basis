@@ -1,0 +1,8 @@
+[
+  {
+    "file": "data/reference-books/external-expectations.json",
+    "sha256": "3b6dc7f791f0248279c2d8d8e539d9b45fb63a7099010bceee14f63f6ff0115e",
+    "bytes": 74360,
+    "role": "Previously normalized Treasury observations reused with new current-batch convention bindings; raw Treasury source is independently hash-checked."
+  }
+]

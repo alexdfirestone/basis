@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "description": "Controlled one-axis sweeps at 100,000 BUY/SELL trades. Hypothetical configurations, not firm-volume estimates.",
+  "cases": [
+    {
+      "id": "portfolio-count-10",
+      "axis": "portfolio-count",
+      "shape": "mixed-balanced",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 10,
+        "instruments": 1000,
+        "holdingsPerPortfolio": 20,
+        "seed": 419
+      }
+    },
+    {
+      "id": "portfolio-count-100",
+      "axis": "portfolio-count",
+      "shape": "mixed-balanced",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 100,
+        "instruments": 1000,
+        "holdingsPerPortfolio": 20,
+        "seed": 419
+      }
+    },
+    {
+      "id": "portfolio-count-1000",
+      "axis": "portfolio-count",
+      "shape": "mixed-balanced",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 1000,
+        "instruments": 1000,
+        "holdingsPerPortfolio": 20,
+        "seed": 419
+      }
+    },
+    {
+      "id": "registered-universe-100",
+      "axis": "registered-universe",
+      "shape": "mixed-balanced",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 100,
+        "instruments": 100,
+        "holdingsPerPortfolio": 20,
+        "seed": 419
+      }
+    },
+    {
+      "id": "registered-universe-1000",
+      "axis": "registered-universe",
+      "shape": "mixed-balanced",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 100,
+        "instruments": 1000,
+        "holdingsPerPortfolio": 20,
+        "seed": 419
+      }
+    },
+    {
+      "id": "registered-universe-10000",
+      "axis": "registered-universe",
+      "shape": "mixed-balanced",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 100,
+        "instruments": 10000,
+        "holdingsPerPortfolio": 20,
+        "seed": 419
+      }
+    },
+    {
+      "id": "holdings-per-book-5",
+      "axis": "holdings-per-book",
+      "shape": "mixed-balanced",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 100,
+        "instruments": 1000,
+        "holdingsPerPortfolio": 5,
+        "seed": 419
+      }
+    },
+    {
+      "id": "holdings-per-book-20",
+      "axis": "holdings-per-book",
+      "shape": "mixed-balanced",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 100,
+        "instruments": 1000,
+        "holdingsPerPortfolio": 20,
+        "seed": 419
+      }
+    },
+    {
+      "id": "holdings-per-book-100",
+      "axis": "holdings-per-book",
+      "shape": "mixed-balanced",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 100,
+        "instruments": 1000,
+        "holdingsPerPortfolio": 100,
+        "seed": 419
+      }
+    }
+  ],
+  "notes": [
+    "Opening acquisitions consume part of the trade budget, so observe subsequent sale fractions separately.",
+    "Registered-universe sweeps may leave instruments inactive; active names and holdings must be measured rather than assumed.",
+    "The shared central configuration is intentionally repeated across three axes to keep each comparison self-contained.",
+    "Seed419 is the measurement seed; independent small workload runs use a separate seed."
+  ]
+}

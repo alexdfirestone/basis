@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "createdDate": "2026-11-29",
+  "scope": "Evidence and explicit hypotheses for synthetic accounting workload shapes. No new custodian transaction data acquired.",
+  "sources": [
+    {
+      "id": "brk13f",
+      "kind": "downloaded holdings snapshot",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/46994.xml",
+      "reportingDate": "2025-09-30",
+      "localSeed": "data/berkshire-2025q3-seed.json",
+      "supportedUse": "Concentrated equity selection weights and identifier/name templates.",
+      "doesNotEstablish": [
+        "Transaction timing or turnover",
+        "Tax lots or cash flows",
+        "Complete asset coverage or firm operating volume"
+      ],
+      "seedSha256": "db164631dd034cb75f36f02ba75ea265df54f7a802c15a676006872a4b95dd9b",
+      "rawSourceSha256": "f4d920922845d288143468bdd93a3b262a443112297f54742ac26ff15ca40f9e",
+      "computedFacts": {
+        "holdings": 41,
+        "normalizedWeightSum": 1.0,
+        "topOneWeight": 0.2268922105206239,
+        "topFiveWeight": 0.6950292548033187,
+        "topTenWeight": 0.8668543484447377,
+        "effectiveNames": 8.23207522162206
+      }
+    },
+    {
+      "id": "ivv",
+      "kind": "downloaded holdings snapshot",
+      "url": "https://www.ishares.com/us/products/239726/ishares-core-s-p-500-etf/latest-holdings.csv",
+      "reportingDate": "2026-11-27",
+      "localSeed": "data/ivv-2026-11-27-seed.json",
+      "supportedUse": "Broad equity selection weights and identifier/name templates.",
+      "doesNotEstablish": [
+        "Historical 2025 investable holdings",
+        "Account-level trading behavior",
+        "Actual portfolio counts or tax lots"
+      ],
+      "seedSha256": "1d9cb5dc76647b9adcf75d9cd669d306e2dc6662394b56342b4563f9c0543293",
+      "rawSourceSha256": "690c544000668e8d8c7a16abec42d0372bff915a3281ed00ed243adb62419262",
+      "computedFacts": {
+        "holdings": 505,
+        "normalizedWeightSum": 1.0,
+        "topOneWeight": 0.08320534798178952,
+        "topFiveWeight": 0.2646289043614614,
+        "topTenWeight": 0.3665455436841307,
+        "effectiveNames": 48.61626842970597
+      }
+    },
+    {
+      "id": "sec13f",
+      "kind": "primary explanatory source",
+      "url": "https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f",
+      "accessedDate": "2026-11-29",
+      "supportedUse": "Questions 8 and 8b describe quarter-end position/value disclosures on trade date.",
+      "doesNotEstablish": [
+        "A transaction feed",
+        "A complete multi-asset accounting book"
+      ]
+    },
+    {
+      "id": "vanguard-sma",
+      "kind": "primary product description",
+      "url": "https://advisors.vanguard.com/investments/personalized-indexing",
+      "accessedDate": "2026-11-29",
+      "supportedUse": "Separate ownership of individual equities, customized accounts, daily scanning and on-demand reports motivate many overlapping books.",
+      "doesNotEstablish": [
+        "Actual account-level trading counts",
+        "Tax-law correctness of this simulator",
+        "A measured firm capacity target"
+      ]
+    },
+    {
+      "id": "schwab-sma",
+      "kind": "primary product description",
+      "url": "https://www.schwab.com/direct-indexing",
+      "accessedDate": "2026-11-29",
+      "supportedUse": "Account customization and daily account monitoring support a separate many-account workload dimension.",
+      "doesNotEstablish": [
+        "Trading every day in every account",
+        "Trade-size or sale-probability calibration"
+      ]
+    },
+    {
+      "id": "treasury-coupons",
+      "kind": "primary instrument description",
+      "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bonds/",
+      "accessedDate": "2026-11-29",
+      "supportedUse": "Fixed semiannual interest is a real recurring cash-flow pattern.",
+      "doesNotEstablish": [
+        "Actual Treasury instrument terms in synthetic fixtures",
+        "Correct Treasury day-count treatment",
+        "Empirical synthetic bond mix or coupon-size distribution"
+      ]
+    },
+    {
+      "id": "sp-rebalances",
+      "kind": "primary index-provider commentary",
+      "url": "https://www.spglobal.com/spdji/en/blog/article/quarterly-changes-may-not-be-constant/",
+      "publishedDate": "2025-06-24",
+      "accessedDate": "2026-11-29",
+      "supportedUse": "Scheduled quarterly updates motivate clustered workload tests; the provider also explains that constituent changes occur off-cycle.",
+      "doesNotEstablish": [
+        "A quarter-final-day S&P rebalance rule",
+        "A calibrated burst percentage",
+        "That all trading happens at scheduled rebalances"
+      ]
+    },
+    {
+      "id": "sec-settlement",
+      "kind": "primary explanatory source",
+      "url": "https://www.sec.gov/exams/educationhelpguidesfaqs/t1-faq",
+      "accessedDate": "2026-11-29",
+      "supportedUse": "The May 2024 T+1 transition motivates distinct trade and settlement events.",
+      "doesNotEstablish": [
+        "A universal settlement rule for all assets",
+        "A venue holiday calendar or settlement-failure model"
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": "concentrated-active",
+      "sources": [
+        "brk13f",
+        "sec13f"
+      ],
+      "purpose": "Concentrated holdings and repeated changes to fewer books.",
+      "observations": [
+        "Per-book active-holding counts",
+        "Top-decile instrument activity share after opening",
+        "Partial-sale count",
+        "Open-lot depth distribution"
+      ],
+      "scaleStatus": "Verified against implemented src/data/workload-profiles.ts on 2026-11-29; runtime TypeScript catalog remains authoritative for overrides.",
+      "sizes": {
+        "small": {
+          "trades": 10000,
+          "portfolios": 8,
+          "registeredInstruments": 80,
+          "targetHoldingsPerPortfolio": 20
+        },
+        "medium": {
+          "trades": 100000,
+          "portfolios": 40,
+          "registeredInstruments": 200,
+          "targetHoldingsPerPortfolio": 25
+        },
+        "large": {
+          "trades": 1000000,
+          "portfolios": 200,
+          "registeredInstruments": 1000,
+          "targetHoldingsPerPortfolio": 30
+        }
+      },
+      "simulationPeriod": {
+        "startDate": "2025-01-02",
+        "asOf": "2025-12-31"
+      }
+    },
+    {
+      "id": "broad-index",
+      "sources": [
+        "ivv",
+        "sp-rebalances"
+      ],
+      "purpose": "Broad overlapping equity books with lower post-opening turnover.",
+      "observations": [
+        "Opening active holdings per book",
+        "Cross-book shared instrument counts",
+        "Post-opening sells/trades and traded notional",
+        "Distinct active versus registered instruments"
+      ],
+      "scaleStatus": "Verified against implemented src/data/workload-profiles.ts on 2026-11-29; runtime TypeScript catalog remains authoritative for overrides.",
+      "sizes": {
+        "small": {
+          "trades": 10000,
+          "portfolios": 4,
+          "registeredInstruments": 505,
+          "targetHoldingsPerPortfolio": 505
+        },
+        "medium": {
+          "trades": 100000,
+          "portfolios": 40,
+          "registeredInstruments": 1010,
+          "targetHoldingsPerPortfolio": 505
+        },
+        "large": {
+          "trades": 1000000,
+          "portfolios": 200,
+          "registeredInstruments": 5050,
+          "targetHoldingsPerPortfolio": 505
+        }
+      },
+      "simulationPeriod": {
+        "startDate": "2025-01-02",
+        "asOf": "2025-12-31"
+      }
+    },
+    {
+      "id": "sma-many-accounts",
+      "sources": [
+        "vanguard-sma",
+        "schwab-sma",
+        "ivv"
+      ],
+      "purpose": "Many independently accounted, overlapping small books and repeated report partitions.",
+      "observations": [
+        "Active versus funded portfolio count",
+        "Per-book holdings/lot distributions",
+        "Fractional-quantity event count",
+        "Shared model overlap and report output count"
+      ],
+      "scaleStatus": "Verified against implemented src/data/workload-profiles.ts on 2026-11-29; runtime TypeScript catalog remains authoritative for overrides.",
+      "sizes": {
+        "small": {
+          "trades": 10000,
+          "portfolios": 200,
+          "registeredInstruments": 150,
+          "targetHoldingsPerPortfolio": 20
+        },
+        "medium": {
+          "trades": 100000,
+          "portfolios": 2000,
+          "registeredInstruments": 300,
+          "targetHoldingsPerPortfolio": 20
+        },
+        "large": {
+          "trades": 1000000,
+          "portfolios": 20000,
+          "registeredInstruments": 1000,
+          "targetHoldingsPerPortfolio": 20
+        }
+      },
+      "simulationPeriod": {
+        "startDate": "2024-01-02",
+        "asOf": "2025-12-31"
+      }
+    },
+    {
+      "id": "high-turnover",
+      "sources": [],
+      "purpose": "Adversarial long-only trading stress; no real-firm turnover calibration.",
+      "observations": [
+        "Post-opening sell fraction",
+        "Full and partial disposals",
+        "Gross traded notional",
+        "Active positions versus trade volume"
+      ],
+      "scaleStatus": "Verified against implemented src/data/workload-profiles.ts on 2026-11-29; runtime TypeScript catalog remains authoritative for overrides.",
+      "sizes": {
+        "small": {
+          "trades": 10000,
+          "portfolios": 8,
+          "registeredInstruments": 50,
+          "targetHoldingsPerPortfolio": 8
+        },
+        "medium": {
+          "trades": 100000,
+          "portfolios": 40,
+          "registeredInstruments": 200,
+          "targetHoldingsPerPortfolio": 10
+        },
+        "large": {
+          "trades": 1000000,
+          "portfolios": 200,
+          "registeredInstruments": 500,
+          "targetHoldingsPerPortfolio": 12
+        }
+      },
+      "simulationPeriod": {
+        "startDate": "2025-10-01",
+        "asOf": "2025-12-31"
+      }
+    },
+    {
+      "id": "bond-income-ladder",
+      "sources": [
+        "treasury-coupons"
+      ],
+      "purpose": "Multiple regular coupon calendars, purchased accrued interest and received-income allocation.",
+      "observations": [
+        "Bond trades and bond holdings",
+        "Distinct coupon dates",
+        "Nonempty coupon and income-lot rows",
+        "Accrued-interest reconciliation"
+      ],
+      "scaleStatus": "Verified against implemented src/data/workload-profiles.ts on 2026-11-29; runtime TypeScript catalog remains authoritative for overrides.",
+      "sizes": {
+        "small": {
+          "trades": 10000,
+          "portfolios": 8,
+          "registeredInstruments": 120,
+          "targetHoldingsPerPortfolio": 30
+        },
+        "medium": {
+          "trades": 100000,
+          "portfolios": 50,
+          "registeredInstruments": 1000,
+          "targetHoldingsPerPortfolio": 80
+        },
+        "large": {
+          "trades": 500000,
+          "portfolios": 200,
+          "registeredInstruments": 5000,
+          "targetHoldingsPerPortfolio": 100
+        }
+      },
+      "simulationPeriod": {
+        "startDate": "2025-01-02",
+        "asOf": "2025-12-31"
+      }
+    },
+    {
+      "id": "mixed-balanced",
+      "sources": [
+        "brk13f",
+        "ivv",
+        "treasury-coupons"
+      ],
+      "purpose": "Mixed equity/bond holdings and income in the same portfolio reports.",
+      "observations": [
+        "Portfolios containing both asset classes",
+        "Dividend and coupon events",
+        "Mixed holdings/report reconciliation",
+        "External funding and withdrawal events"
+      ],
+      "scaleStatus": "Verified against implemented src/data/workload-profiles.ts on 2026-11-29; runtime TypeScript catalog remains authoritative for overrides.",
+      "sizes": {
+        "small": {
+          "trades": 10000,
+          "portfolios": 10,
+          "registeredInstruments": 150,
+          "targetHoldingsPerPortfolio": 30
+        },
+        "medium": {
+          "trades": 100000,
+          "portfolios": 100,
+          "registeredInstruments": 1500,
+          "targetHoldingsPerPortfolio": 60
+        },
+        "large": {
+          "trades": 1000000,
+          "portfolios": 500,
+          "registeredInstruments": 10000,
+          "targetHoldingsPerPortfolio": 100
+        }
+      },
+      "simulationPeriod": {
+        "startDate": "2025-01-02",
+        "asOf": "2025-12-31"
+      }
+    },
+    {
+      "id": "deep-tax-lots",
+      "sources": [],
+      "purpose": "Adversarial acquisition depth and partial-lot disposal, independent of portfolio count.",
+      "observations": [
+        "Open lots per active position percentiles and maximum",
+        "Distinct acquisition dates",
+        "Lot disposal work",
+        "Quantity residuals after partial sales"
+      ],
+      "scaleStatus": "Verified against implemented src/data/workload-profiles.ts on 2026-11-29; runtime TypeScript catalog remains authoritative for overrides.",
+      "sizes": {
+        "small": {
+          "trades": 10000,
+          "portfolios": 2,
+          "registeredInstruments": 8,
+          "targetHoldingsPerPortfolio": 4
+        },
+        "medium": {
+          "trades": 100000,
+          "portfolios": 4,
+          "registeredInstruments": 16,
+          "targetHoldingsPerPortfolio": 4
+        },
+        "large": {
+          "trades": 500000,
+          "portfolios": 10,
+          "registeredInstruments": 40,
+          "targetHoldingsPerPortfolio": 4
+        }
+      },
+      "simulationPeriod": {
+        "startDate": "2023-01-03",
+        "asOf": "2025-12-31"
+      }
+    },
+    {
+      "id": "quarter-end-burst",
+      "sources": [
+        "sp-rebalances",
+        "sec13f",
+        "sec-settlement"
+      ],
+      "purpose": "Concentrated event arrival with trade-date positions still awaiting settlement at report cutoff.",
+      "observations": [
+        "Last-window post-opening trade fraction",
+        "Peak/median daily event counts",
+        "Expected versus actual pending trades",
+        "Receivable/payable bridge to NAV"
+      ],
+      "scaleStatus": "Verified against implemented src/data/workload-profiles.ts on 2026-11-29; runtime TypeScript catalog remains authoritative for overrides.",
+      "sizes": {
+        "small": {
+          "trades": 10000,
+          "portfolios": 20,
+          "registeredInstruments": 200,
+          "targetHoldingsPerPortfolio": 30
+        },
+        "medium": {
+          "trades": 100000,
+          "portfolios": 200,
+          "registeredInstruments": 2000,
+          "targetHoldingsPerPortfolio": 40
+        },
+        "large": {
+          "trades": 1000000,
+          "portfolios": 1000,
+          "registeredInstruments": 10000,
+          "targetHoldingsPerPortfolio": 60
+        }
+      },
+      "simulationPeriod": {
+        "startDate": "2025-01-02",
+        "asOf": "2025-12-31"
+      }
+    }
+  ],
+  "globalAssumptions": [
+    "All trade counts, sale probabilities, account counts, cash flows, prices and broker activity are synthetic hypotheses.",
+    "Source holding weights guide selection; they are not assertions about simulated closing NAV weights.",
+    "The IVV 2026 snapshot is used as a shape in a fixed historical simulation, not a point-in-time 2025 investment backtest.",
+    "Source names remain illustrative when an instrument universe is expanded with synthetic identifiers.",
+    "The supported scope is long-only USD equity and plain fixed bonds; no shorting, derivatives, tax-law or redemption simulation is implied.",
+    "Weekday-only settlement/calendar approximations are not venue-calendar or regulatory-conformance tests.",
+    "Opening cash plus a buffer funds initial acquisitions. Later liquidity shortfalls may create explicit simulated subscriptions; selected profiles also have periodic external cash flows. These are generator rules, not observed real-firm cash behavior."
+  ],
+  "recommendedCrossShapeChecks": [
+    "Same configuration and seed reproduce complete event and report digests.",
+    "Different seeds alter the stream but preserve declared shape bands.",
+    "Observed active portfolios, instruments, positions, lots and rows are recorded alongside configured counts.",
+    "Initialization acquisitions are counted and separated from subsequent trading activity.",
+    "Changing only a size axis should not silently replace a populated economic report with an empty getter.",
+    "Income, disposal and basis-report timing is assessed only when corresponding row counts are populated."
+  ]
+}

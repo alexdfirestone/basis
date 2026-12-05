@@ -1,0 +1,20 @@
+[
+  {
+    "path": "data/raw/berkshire-2025q3-13f.xml",
+    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/46994.xml",
+    "reportingDate": "2025-09-30",
+    "retrievedDate": "2026-11-29",
+    "bytes": 57870,
+    "sha256": "f4d920922845d288143468bdd93a3b262a443112297f54742ac26ff15ca40f9e",
+    "redistributionLicense": "Not asserted; public access does not establish unrestricted redistribution rights."
+  },
+  {
+    "path": "data/raw/ivv-2026-11-27.csv",
+    "url": "https://www.ishares.com/us/products/239726/ishares-core-s-p-500-etf/latest-holdings.csv",
+    "reportingDate": "2026-11-27",
+    "retrievedDate": "2026-11-29",
+    "bytes": 95796,
+    "sha256": "690c544000668e8d8c7a16abec42d0372bff915a3281ed00ed243adb62419262",
+    "redistributionLicense": "Not asserted; public access does not establish unrestricted redistribution rights."
+  }
+]

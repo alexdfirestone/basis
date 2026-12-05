@@ -1,0 +1,147 @@
+{
+  "releaseCandidate": "0.1.0",
+  "recordedAt": "2026-12-05T17:06:30.516420+00:00",
+  "scope": "Clean staged-source export qualification. Synthetic reference agreement is not external custodian reconciliation.",
+  "verification": {
+    "startedAt": "2026-12-05T17:04:54.700103+00:00",
+    "finishedAt": "2026-12-05T17:06:30.516420+00:00",
+    "passed": true,
+    "export": "git checkout-index --all into a new directory; only staged source files included",
+    "dependencies": "node_modules reused from a successful fresh npm ci installation; no ignored research archive or raw source downloads present",
+    "runtime": {
+      "node": "v24.22.3",
+      "npm": "11.19.1",
+      "python": "Python 3.12.14"
+    },
+    "commands": [
+      {
+        "command": "npm run build",
+        "exitCode": 0
+      },
+      {
+        "command": "npm run check",
+        "exitCode": 0
+      },
+      {
+        "command": "npm test",
+        "exitCode": 0
+      },
+      {
+        "command": "npm run qualify",
+        "exitCode": 0
+      },
+      {
+        "command": "python test/fixtures/synthetic-custody-v1/independent-review/check_independent.py",
+        "exitCode": 0
+      }
+    ],
+    "source": {
+      "before": {
+        "sha256": "b13e715f3ac2e6fa60a5be591f7b632f7370c13821c3dca5e07e06b471f4a33e",
+        "files": 346
+      },
+      "after": {
+        "sha256": "b13e715f3ac2e6fa60a5be591f7b632f7370c13821c3dca5e07e06b471f4a33e",
+        "files": 346
+      },
+      "unchanged": true,
+      "digestMethod": "SHA-256 over sorted POSIX relative paths under src/, test/, scripts/ and package.json, package-lock.json, tsconfig.json; UTF-8 path + NUL + raw file bytes + NUL for each regular file"
+    },
+    "boundary": "../public-test-boundary.json"
+  },
+  "regression": {
+    "command": "npm test",
+    "tests": 1113,
+    "passed": 1113,
+    "failed": 0,
+    "skipped": 0,
+    "cancelled": 0,
+    "evidence": "Complete portable suite executed from the clean staged-source export"
+  },
+  "independentReference": {
+    "scope": "Independent fixed-scenario arithmetic review, not production engine qualification or real external reconciliation",
+    "method": "Closed-form daily states, manually derived lot allocations, exact Fraction return linking; no generator or production imports",
+    "checks_passed": 12171,
+    "days_checked": 90,
+    "method_books": 4,
+    "daily_lot_rows_checked": 1934,
+    "disposal_rows_checked": 14,
+    "closing_cash_cents": 2966600,
+    "closing_nav_cents": 5000050,
+    "closing_earned_income_cents": 24335,
+    "closing_linked_twr": "0.026046911439"
+  },
+  "workflow": {
+    "status": "passed",
+    "startedAt": "2026-12-05T17:06:28.502Z",
+    "finishedAt": "2026-12-05T17:06:30.357Z",
+    "scope": "Real HTTP API and SQLite engine replay against independent synthetic observations; not external custodian reconciliation",
+    "fixture": "synthetic-custody-v1",
+    "inputHashes": {
+      "instruments.json": "d0b6c86e2508249ddc3fa41755121ab7e9e41c5d67e44fbf0525be2c76a1efe0",
+      "opening.json": "65040bbc00671deba5a0c031b736a99a33a635f1c0274de52ba27d849b793415",
+      "activity.json": "f2df4c56928b8f779f697336f1dbb14c54a7c0057b87a3f631f457d72d3dfca6",
+      "prices.csv": "6551cce750aac1bdac54be5b6e4dc32b5a6b52f1b7731785cdf31757b83456b6"
+    },
+    "expectedSha256": "c055d113293edac2239b034cf410ed2bf0d449145f8031aa9049e942cc35b3ba",
+    "adapterVersion": "synthetic-custody-v1/1",
+    "coverage": {
+      "days": 90,
+      "portfolios": 4,
+      "dailyRowsPerRun": 360,
+      "holdingRowsPerRun": 1080,
+      "lotRowsPerRun": 1934,
+      "disposalRowsPerRun": 14,
+      "runs": 2,
+      "comparisons": 40910
+    },
+    "normalization": [
+      "Integer source cents to decimal dollars",
+      "Bond face quantity divided by $100 face per engine unit",
+      "Fee-inclusive basis and net realized P&L derived from explicit report fee fields",
+      "Cash receipts and receivable components read from engine journals",
+      "Returns rounded half away from zero to 12 places"
+    ],
+    "syntheticTermAssumptions": [
+      "Bond maturity horizon 2025-09-30 is chosen after the fixture period solely to materialize its explicitly checked semiannual schedule; no maturity outcome is tested",
+      "Fund receipt confirmation is calculated from raw ex-date share quantity and distribution rate under the scripted full-payment scenario; the following reinvestment remains a separate trade"
+    ],
+    "controls": [
+      "validation has no ledger writes",
+      "invalid economic batch rolls back every instrument/event",
+      "identical import retry returns original receipt",
+      "changed source reference rejected against bound packet digest",
+      "stale new submission rejected",
+      "reconciliation detects one-cent difference",
+      "all normalized daily reports reproduce after SQLite reopen",
+      "backdated correction accepted through normal event API",
+      "known-at query restores the complete original closing report and journals",
+      "stale pinned reconciliation rejected after correction",
+      "original import retry remains stable after later writes"
+    ],
+    "normalizedRuns": {
+      "before-reopen": "a2a62e0865fd08431f5f1936957dd19e20d8ed8aa5656f5d7654d497385ee1ee",
+      "after-reopen": "a2a62e0865fd08431f5f1936957dd19e20d8ed8aa5656f5d7654d497385ee1ee"
+    },
+    "importReceipt": {
+      "idempotencyKey": "synthetic-book-v1",
+      "packetDigest": "0650ac2eb990b3ad43b7447535bce978e2eeb2488577f1a5462b783ab6f7460d",
+      "previousHead": "0:0000000000000000000000000000000000000000000000000000000000000000",
+      "counts": {
+        "instruments": 3,
+        "openingEvents": 4,
+        "events": 64
+      },
+      "auditHead": "72:d7943f7b6948ea391d49f0e4cb87426cfd1e4e3b76b450c3701592f4cf537062"
+    }
+  },
+  "functionalReceiptSha256": "1e19e36299832a28a04ac5e875174c3dc5f96b801551ab6ea3ac9ce03c76a413",
+  "limitations": [
+    "USD long-only equity/fund/plain fixed-coupon bond scenario; four lot methods",
+    "One scripted 90-day book, not exhaustive asset-class qualification",
+    "Beginning-of-day external flows in this fixture",
+    "No externally authenticated custodian account or daily return comparison",
+    "Functional elapsed time is not a capacity benchmark",
+    "Publication and remote CI are separate from this local receipt"
+  ]
+}

@@ -1,0 +1,31 @@
+# Start with npm run demo && npm start; generated request includes all demo prices.
+# curl -s http://127.0.0.1:3000/reports/tax-lots -H 'Content-Type: application/json' --data-binary @artifacts/demo-report-request.json
+
+### Instruments
+POST http://127.0.0.1:3000/instruments
+Content-Type: application/json
+
+[{"id":"EXAMPLE","name":"Example equity","assetClass":"equity","currency":"USD"}]
+
+### Pooled book election MUST precede trading; omit for ordinary acquisition-cost lots
+POST http://127.0.0.1:3000/books
+Content-Type: application/json
+
+[{"portfolioId":"AVERAGE-BOOK","instrumentId":"EXAMPLE","method":"POOLED_AVERAGE"}]
+
+### Specific identification on an ordinary book
+POST http://127.0.0.1:3000/events
+Content-Type: application/json
+
+[
+ {"id":"example-fund","portfolioId":"LOT-BOOK","type":"DEPOSIT","amount":"10000","effectiveDate":"2025-01-01","recordedAt":"2025-01-01T00:00:00Z"},
+ {"id":"example-buy","portfolioId":"LOT-BOOK","instrumentId":"EXAMPLE","type":"BUY","quantity":"10","price":"100","fee":"1","effectiveDate":"2025-01-02","settlementDate":"2025-01-03","recordedAt":"2025-01-02T00:00:00Z"},
+ {"id":"example-settle-buy","portfolioId":"LOT-BOOK","type":"SETTLE","tradeId":"example-buy","effectiveDate":"2025-01-03","recordedAt":"2025-01-03T00:00:00Z"},
+ {"id":"example-sell","portfolioId":"LOT-BOOK","instrumentId":"EXAMPLE","type":"SELL","quantity":"3","price":"110","fee":"1","disposalMethod":"SPECIFIC","lotSelections":[{"lotId":"example-buy","quantity":"3"}],"effectiveDate":"2025-01-06","settlementDate":"2025-01-07","recordedAt":"2025-01-06T00:00:00Z"}
+]
+
+### Open lots, disposals, income, basis adjustments and reconciliation
+POST http://127.0.0.1:3000/reports/tax-lots
+Content-Type: application/json
+
+{"asOf":"2025-01-06","portfolioIds":["LOT-BOOK"],"prices":{"EXAMPLE":"110"}}

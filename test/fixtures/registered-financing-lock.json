@@ -1,0 +1,396 @@
+{
+  "source": "experiments/instrument-completion-20261202/batch6-loans-oracle-design/integration-seam-v1/adversary-wire-v1.json",
+  "sourceSha256": "6f7e6912256c6008275d1cc31b1e132c794cf6214389c50b2d5d96fa3c9999d4",
+  "cases": [
+    {
+      "id": "registered-source-lend",
+      "sourceBook": "single-specific",
+      "checkpoint": "registered-locked",
+      "instruments": [
+        {
+          "id": "L",
+          "name": "Independent workout loan",
+          "assetClass": "loan",
+          "currency": "USD",
+          "issueDate": "2025-01-01",
+          "maturityDate": "2026-01-01",
+          "loanTerms": {
+            "facilityKind": "DELAYED_DRAW_TERM",
+            "committedAmount": "100",
+            "dayCount": "ACT/360",
+            "rateKind": "FIXED",
+            "fixedRate": "0",
+            "commitmentFeeRate": "0",
+            "upfrontFeePolicy": "EXPLICIT_EARNED_AND_BASIS_DISCOUNT",
+            "undrawnValuation": "ZERO_UNDRAWN",
+            "recognition": "EXPLICIT_PERIOD_ACCRUAL",
+            "pikAvailability": "USES_REVOLVER_LIMIT"
+          },
+          "creditTerms": {
+            "profile": "CONFIRMED_USD_LENDER_WORKOUT_V1",
+            "impairmentPolicy": "DIRECT_CLEAN_BASIS_WRITE_DOWN",
+            "retainedRightsValuation": "ZERO_UNTIL_CONFIRMED_RECOVERY"
+          }
+        },
+        {
+          "id": "S",
+          "name": "Independent exchange successor",
+          "assetClass": "equity",
+          "currency": "USD",
+          "securityCashPolicy": "SECURITY_CASH_MINOR_V1"
+        },
+        {
+          "id": "T",
+          "name": "Unrelated scoped control",
+          "assetClass": "equity",
+          "currency": "USD"
+        },
+        {
+          "id": "B",
+          "name": "Unrelated delivered borrowed security",
+          "assetClass": "equity",
+          "currency": "USD"
+        }
+      ],
+      "options": {
+        "defaultDisposalMethod": "SPECIFIC"
+      },
+      "baseline": [
+        {
+          "id": "q-deposit",
+          "type": "DEPOSIT",
+          "portfolioId": "Q",
+          "effectiveDate": "2025-01-01",
+          "recordedAt": "2025-01-01T12:00:00Z",
+          "amount": "200"
+        },
+        {
+          "id": "q-buy",
+          "type": "BUY",
+          "portfolioId": "Q",
+          "effectiveDate": "2025-01-01",
+          "recordedAt": "2025-01-01T12:00:00Z",
+          "instrumentId": "T",
+          "quantity": "5",
+          "price": "10",
+          "fee": "0",
+          "settlementDate": "2025-01-01"
+        },
+        {
+          "id": "q-buy-settle",
+          "type": "SETTLE",
+          "portfolioId": "Q",
+          "effectiveDate": "2025-01-01",
+          "recordedAt": "2025-01-01T12:00:00Z",
+          "tradeId": "q-buy"
+        },
+        {
+          "id": "deposit",
+          "type": "DEPOSIT",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-01",
+          "recordedAt": "2025-01-01T12:00:00Z",
+          "amount": "1000"
+        },
+        {
+          "id": "open",
+          "type": "LOAN_OPEN",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-01",
+          "recordedAt": "2025-01-01T12:00:00Z",
+          "instrumentId": "L"
+        },
+        {
+          "id": "draw",
+          "type": "LOAN_DRAW",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-01",
+          "recordedAt": "2025-01-01T12:00:00Z",
+          "instrumentId": "L",
+          "quantity": "100",
+          "earnedFee": "0",
+          "discountFee": "0",
+          "confirmedCash": "100"
+        },
+        {
+          "id": "zero-accrue",
+          "type": "LOAN_ACCRUE",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-02",
+          "recordedAt": "2025-01-02T12:00:00Z",
+          "instrumentId": "L",
+          "confirmedInterest": "0",
+          "confirmedCommitmentFee": "0"
+        },
+        {
+          "id": "nonaccrual",
+          "type": "LOAN_NONACCRUAL",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-02",
+          "recordedAt": "2025-01-02T12:00:00Z",
+          "instrumentId": "L"
+        },
+        {
+          "id": "x",
+          "type": "LOAN_EXCHANGE",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-03",
+          "recordedAt": "2025-01-03T12:00:00Z",
+          "instrumentId": "L",
+          "confirmedCash": "0",
+          "confirmedTotalFairValue": "60",
+          "cashAllocations": [],
+          "residualElection": "RELEASE_RIGHTS",
+          "exchangeLegs": [
+            {
+              "targetInstrumentId": "S",
+              "kind": "NATIVE_USD_EQUITY",
+              "quantity": "2",
+              "unitFairPrice": "30",
+              "fairValue": "60",
+              "allocations": [
+                {
+                  "sourceLotId": "draw",
+                  "quantity": "2",
+                  "fairValue": "60"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "register",
+          "type": "SECURITY_ACTION",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-04",
+          "recordedAt": "2025-01-04T12:00:00Z",
+          "instrumentId": "S",
+          "action": {
+            "kind": "REGISTER",
+            "registeredQuantity": "2",
+            "exDate": "2025-01-05",
+            "deliveryDate": "2025-01-05"
+          }
+        }
+      ],
+      "bad": {
+        "id": "bad-lend",
+        "type": "LEND_OPEN",
+        "portfolioId": "P",
+        "effectiveDate": "2025-01-04",
+        "recordedAt": "2025-01-04T12:00:00Z",
+        "instrumentId": "S",
+        "contractId": "bad-lend-contract",
+        "allocationId": "bad-lend-allocation",
+        "counterpartyId": "synthetic-counterparty",
+        "fundingProfile": "PREFUNDED_ONLY",
+        "lotId": "[\"LOAN_EXCHANGE\",\"x\",\"L\",\"draw\",\"S\"]",
+        "quantity": "1",
+        "settlementDate": "2025-01-04"
+      },
+      "asOf": "2025-01-04"
+    },
+    {
+      "id": "registered-source-collateral",
+      "sourceBook": "single-specific",
+      "checkpoint": "registered-locked",
+      "instruments": [
+        {
+          "id": "L",
+          "name": "Independent workout loan",
+          "assetClass": "loan",
+          "currency": "USD",
+          "issueDate": "2025-01-01",
+          "maturityDate": "2026-01-01",
+          "loanTerms": {
+            "facilityKind": "DELAYED_DRAW_TERM",
+            "committedAmount": "100",
+            "dayCount": "ACT/360",
+            "rateKind": "FIXED",
+            "fixedRate": "0",
+            "commitmentFeeRate": "0",
+            "upfrontFeePolicy": "EXPLICIT_EARNED_AND_BASIS_DISCOUNT",
+            "undrawnValuation": "ZERO_UNDRAWN",
+            "recognition": "EXPLICIT_PERIOD_ACCRUAL",
+            "pikAvailability": "USES_REVOLVER_LIMIT"
+          },
+          "creditTerms": {
+            "profile": "CONFIRMED_USD_LENDER_WORKOUT_V1",
+            "impairmentPolicy": "DIRECT_CLEAN_BASIS_WRITE_DOWN",
+            "retainedRightsValuation": "ZERO_UNTIL_CONFIRMED_RECOVERY"
+          }
+        },
+        {
+          "id": "S",
+          "name": "Independent exchange successor",
+          "assetClass": "equity",
+          "currency": "USD",
+          "securityCashPolicy": "SECURITY_CASH_MINOR_V1"
+        },
+        {
+          "id": "T",
+          "name": "Unrelated scoped control",
+          "assetClass": "equity",
+          "currency": "USD"
+        },
+        {
+          "id": "B",
+          "name": "Unrelated delivered borrowed security",
+          "assetClass": "equity",
+          "currency": "USD"
+        }
+      ],
+      "options": {
+        "defaultDisposalMethod": "SPECIFIC"
+      },
+      "baseline": [
+        {
+          "id": "q-deposit",
+          "type": "DEPOSIT",
+          "portfolioId": "Q",
+          "effectiveDate": "2025-01-01",
+          "recordedAt": "2025-01-01T12:00:00Z",
+          "amount": "200"
+        },
+        {
+          "id": "q-buy",
+          "type": "BUY",
+          "portfolioId": "Q",
+          "effectiveDate": "2025-01-01",
+          "recordedAt": "2025-01-01T12:00:00Z",
+          "instrumentId": "T",
+          "quantity": "5",
+          "price": "10",
+          "fee": "0",
+          "settlementDate": "2025-01-01"
+        },
+        {
+          "id": "q-buy-settle",
+          "type": "SETTLE",
+          "portfolioId": "Q",
+          "effectiveDate": "2025-01-01",
+          "recordedAt": "2025-01-01T12:00:00Z",
+          "tradeId": "q-buy"
+        },
+        {
+          "id": "deposit",
+          "type": "DEPOSIT",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-01",
+          "recordedAt": "2025-01-01T12:00:00Z",
+          "amount": "1000"
+        },
+        {
+          "id": "open",
+          "type": "LOAN_OPEN",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-01",
+          "recordedAt": "2025-01-01T12:00:00Z",
+          "instrumentId": "L"
+        },
+        {
+          "id": "draw",
+          "type": "LOAN_DRAW",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-01",
+          "recordedAt": "2025-01-01T12:00:00Z",
+          "instrumentId": "L",
+          "quantity": "100",
+          "earnedFee": "0",
+          "discountFee": "0",
+          "confirmedCash": "100"
+        },
+        {
+          "id": "zero-accrue",
+          "type": "LOAN_ACCRUE",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-02",
+          "recordedAt": "2025-01-02T12:00:00Z",
+          "instrumentId": "L",
+          "confirmedInterest": "0",
+          "confirmedCommitmentFee": "0"
+        },
+        {
+          "id": "nonaccrual",
+          "type": "LOAN_NONACCRUAL",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-02",
+          "recordedAt": "2025-01-02T12:00:00Z",
+          "instrumentId": "L"
+        },
+        {
+          "id": "x",
+          "type": "LOAN_EXCHANGE",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-03",
+          "recordedAt": "2025-01-03T12:00:00Z",
+          "instrumentId": "L",
+          "confirmedCash": "0",
+          "confirmedTotalFairValue": "60",
+          "cashAllocations": [],
+          "residualElection": "RELEASE_RIGHTS",
+          "exchangeLegs": [
+            {
+              "targetInstrumentId": "S",
+              "kind": "NATIVE_USD_EQUITY",
+              "quantity": "2",
+              "unitFairPrice": "30",
+              "fairValue": "60",
+              "allocations": [
+                {
+                  "sourceLotId": "draw",
+                  "quantity": "2",
+                  "fairValue": "60"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "register",
+          "type": "SECURITY_ACTION",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-04",
+          "recordedAt": "2025-01-04T12:00:00Z",
+          "instrumentId": "S",
+          "action": {
+            "kind": "REGISTER",
+            "registeredQuantity": "2",
+            "exDate": "2025-01-05",
+            "deliveryDate": "2025-01-05"
+          }
+        },
+        {
+          "id": "aux-borrow",
+          "type": "BORROW_OPEN",
+          "portfolioId": "P",
+          "effectiveDate": "2025-01-04",
+          "recordedAt": "2025-01-04T12:00:00Z",
+          "instrumentId": "B",
+          "contractId": "aux-borrow-contract",
+          "allocationId": "aux-borrow-allocation",
+          "counterpartyId": "synthetic-counterparty",
+          "fundingProfile": "PREFUNDED_ONLY",
+          "quantity": "1",
+          "settlementDate": "2025-01-04"
+        }
+      ],
+      "bad": {
+        "id": "bad-pledge",
+        "type": "SECURITY_COLLATERAL_POST",
+        "portfolioId": "P",
+        "effectiveDate": "2025-01-04",
+        "recordedAt": "2025-01-04T12:00:00Z",
+        "instrumentId": "B",
+        "contractId": "aux-borrow-contract",
+        "allocationId": "bad-pledge-allocation",
+        "collateralInstrumentId": "S",
+        "lotId": "[\"LOAN_EXCHANGE\",\"x\",\"L\",\"draw\",\"S\"]",
+        "haircut": "0",
+        "quantity": "1",
+        "settlementDate": "2025-01-04"
+      },
+      "asOf": "2025-01-04"
+    }
+  ]
+}

@@ -1,0 +1,3543 @@
+{
+  "source": "https://www.ishares.com/us/products/239726/ishares-core-s-p-500-etf/latest-holdings.csv",
+  "reportingDate": "2026-11-27",
+  "sha256": "690c544000668e8d8c7a16abec42d0372bff915a3281ed00ed243adb62419262",
+  "holdings": [
+    {
+      "id": "AAPL",
+      "name": "APPLE",
+      "shares": "196461879.00",
+      "reportedValue": "70439442096.66",
+      "weight": 0.08320534798178952
+    },
+    {
+      "id": "MSFT",
+      "name": "MICROSOFT",
+      "shares": "99960000.00",
+      "reportedValue": "49265286000.00",
+      "weight": 0.05819374973792916
+    },
+    {
+      "id": "NVDA",
+      "name": "NVIDIA",
+      "shares": "325772008.00",
+      "reportedValue": "49025429483.92",
+      "weight": 0.05791042346088753
+    },
+    {
+      "id": "AMZN",
+      "name": "AMAZON.COM INC",
+      "shares": "132133456.00",
+      "reportedValue": "33577753838.72",
+      "weight": 0.03966312919917408
+    },
+    {
+      "id": "GOOGL",
+      "name": "ALPHABET CLASS A",
+      "shares": "78992961.00",
+      "reportedValue": "21719904556.56",
+      "weight": 0.025656253981681133
+    },
+    {
+      "id": "AVGO",
+      "name": "BROADCOM INC",
+      "shares": "64044794.00",
+      "reportedValue": "20003750957.96",
+      "weight": 0.02362907782708061
+    },
+    {
+      "id": "META",
+      "name": "META PLATFORMS CLASS A",
+      "shares": "29684579.00",
+      "reportedValue": "18670412807.84",
+      "weight": 0.022054095665724305
+    },
+    {
+      "id": "GOOG",
+      "name": "ALPHABET CLASS C",
+      "shares": "63986257.00",
+      "reportedValue": "17432415857.08",
+      "weight": 0.02059173361369345
+    },
+    {
+      "id": "TSLA",
+      "name": "TESLA INC",
+      "shares": "37938301.00",
+      "reportedValue": "15175320400.00",
+      "weight": 0.017925579434380855
+    },
+    {
+      "id": "LLY",
+      "name": "ELI LILLY",
+      "shares": "10771503.00",
+      "reportedValue": "14998025347.14",
+      "weight": 0.017716152781790066
+    },
+    {
+      "id": "BRK B",
+      "name": "BERKSHIRE HATHAWAY INC CLASS B",
+      "shares": "25071132.00",
+      "reportedValue": "14561062754.28",
+      "weight": 0.017199998429743242
+    },
+    {
+      "id": "JPM",
+      "name": "JPMORGAN CHASE & CO",
+      "shares": "35783470.00",
+      "reportedValue": "11556629471.20",
+      "weight": 0.013651064631208867
+    },
+    {
+      "id": "V",
+      "name": "VISA CLASS A",
+      "shares": "22940060.00",
+      "reportedValue": "9854132173.60",
+      "weight": 0.011640019741181534
+    },
+    {
+      "id": "MU",
+      "name": "MICRON TECHNOLOGY",
+      "shares": "15203571.00",
+      "reportedValue": "9835950258.45",
+      "weight": 0.011618542674753962
+    },
+    {
+      "id": "AMD",
+      "name": "ADVANCED MICRO DEVICES",
+      "shares": "21975843.00",
+      "reportedValue": "9329624387.22",
+      "weight": 0.011020454174137167
+    },
+    {
+      "id": "JNJ",
+      "name": "JOHNSON & JOHNSON",
+      "shares": "32441158.00",
+      "reportedValue": "8937863440.58",
+      "weight": 0.010557693469046317
+    },
+    {
+      "id": "XOM",
+      "name": "EXXONMOBIL HOLDINGS CORP",
+      "shares": "55353013.00",
+      "reportedValue": "8866445622.34",
+      "weight": 0.010473332431509918
+    },
+    {
+      "id": "WMT",
+      "name": "WALMART",
+      "shares": "59992314.00",
+      "reportedValue": "7986776762.82",
+      "weight": 0.009434239114094559
+    },
+    {
+      "id": "MA",
+      "name": "MASTERCARD CLASS A",
+      "shares": "10884987.00",
+      "reportedValue": "7259850929.52",
+      "weight": 0.008575570801053692
+    },
+    {
+      "id": "ABBV",
+      "name": "ABBVIE",
+      "shares": "23788298.00",
+      "reportedValue": "6943328420.24",
+      "weight": 0.008201684172414986
+    },
+    {
+      "id": "COST",
+      "name": "COSTCO WHOLESALE CORP",
+      "shares": "5969825.00",
+      "reportedValue": "6553733583.25",
+      "weight": 0.007741482146124397
+    },
+    {
+      "id": "CVX",
+      "name": "CHEVRON",
+      "shares": "26597086.00",
+      "reportedValue": "5650550920.70",
+      "weight": 0.00667461356381126
+    },
+    {
+      "id": "PG",
+      "name": "PROCTER & GAMBLE",
+      "shares": "31290826.00",
+      "reportedValue": "5408932182.36",
+      "weight": 0.006389205692821693
+    },
+    {
+      "id": "PLTR",
+      "name": "PALANTIR TECHNOLOGIES CLASS A",
+      "shares": "30971448.00",
+      "reportedValue": "5332354202.16",
+      "weight": 0.006298749305027762
+    },
+    {
+      "id": "CSCO",
+      "name": "CISCO SYSTEMS INC",
+      "shares": "53058102.00",
+      "reportedValue": "5148758218.08",
+      "weight": 0.006081879788621416
+    },
+    {
+      "id": "KO",
+      "name": "COCA-COLA",
+      "shares": "52127392.00",
+      "reportedValue": "5077207980.80",
+      "weight": 0.005997362333430721
+    },
+    {
+      "id": "HD",
+      "name": "HOME DEPOT",
+      "shares": "13422856.00",
+      "reportedValue": "4861087300.40",
+      "weight": 0.005742073593436629
+    },
+    {
+      "id": "MRK",
+      "name": "MERCK & CO",
+      "shares": "33212074.00",
+      "reportedValue": "4693530297.68",
+      "weight": 0.005544149840733251
+    },
+    {
+      "id": "GE",
+      "name": "GE AEROSPACE",
+      "shares": "13967210.00",
+      "reportedValue": "4524538007.40",
+      "weight": 0.005344530679927125
+    },
+    {
+      "id": "BAC",
+      "name": "BANK OF AMERICA",
+      "shares": "87544587.00",
+      "reportedValue": "4295812884.09",
+      "weight": 0.0050743531641672624
+    },
+    {
+      "id": "UNH",
+      "name": "UNITEDHEALTH GROUP",
+      "shares": "12083060.00",
+      "reportedValue": "4246108114.60",
+      "weight": 0.0050156402823120245
+    },
+    {
+      "id": "PANW",
+      "name": "PALO ALTO NETWORKS",
+      "shares": "10971180.00",
+      "reportedValue": "4023789976.80",
+      "weight": 0.004753030905126319
+    },
+    {
+      "id": "PM",
+      "name": "PHILIP MORRIS INTERNATIONAL",
+      "shares": "20981528.00",
+      "reportedValue": "3940330958.40",
+      "weight": 0.00465444641238344
+    },
+    {
+      "id": "INTC",
+      "name": "INTEL CORPORATION",
+      "shares": "66890119.00",
+      "reportedValue": "3839492830.60",
+      "weight": 0.004535333153338633
+    },
+    {
+      "id": "RTX",
+      "name": "RTX",
+      "shares": "18143167.00",
+      "reportedValue": "3601055786.16",
+      "weight": 0.0042536836021233445
+    },
+    {
+      "id": "CAT",
+      "name": "CATERPILLAR INC",
+      "shares": "6188001.00",
+      "reportedValue": "3476047681.74",
+      "weight": 0.0041060199847066025
+    },
+    {
+      "id": "TXN",
+      "name": "TEXAS INSTRUMENT",
+      "shares": "12293749.00",
+      "reportedValue": "3464993155.65",
+      "weight": 0.004092962020834173
+    },
+    {
+      "id": "AMGN",
+      "name": "AMGEN INC",
+      "shares": "7277816.00",
+      "reportedValue": "3450267009.28",
+      "weight": 0.004075567020296474
+    },
+    {
+      "id": "AMAT",
+      "name": "APPLIED MATERIAL",
+      "shares": "10687996.00",
+      "reportedValue": "3441962231.84",
+      "weight": 0.004065757148493994
+    },
+    {
+      "id": "NFLX",
+      "name": "NETFLIX",
+      "shares": "56053605.00",
+      "reportedValue": "3415346152.65",
+      "weight": 0.004034317374625883
+    },
+    {
+      "id": "TMO",
+      "name": "THERMO FISHER SCIENTIFIC",
+      "shares": "4977482.00",
+      "reportedValue": "3399819305.28",
+      "weight": 0.0040159765601613375
+    },
+    {
+      "id": "WFC",
+      "name": "WELLS FARGO",
+      "shares": "40708077.00",
+      "reportedValue": "3349460575.56",
+      "weight": 0.003956491199324385
+    },
+    {
+      "id": "LIN",
+      "name": "LINDE PLC",
+      "shares": "6205640.00",
+      "reportedValue": "3305185920.40",
+      "weight": 0.003904192544200081
+    },
+    {
+      "id": "LRCX",
+      "name": "LAM RESEARCH",
+      "shares": "16844961.00",
+      "reportedValue": "3245855535.09",
+      "weight": 0.0038341095735138857
+    },
+    {
+      "id": "GS",
+      "name": "GOLDMAN SACHS GROUP",
+      "shares": "3919632.00",
+      "reportedValue": "3186151263.84",
+      "weight": 0.0037635849566587647
+    },
+    {
+      "id": "IBM",
+      "name": "INTERNATIONAL BUSINESS MACHINES CO",
+      "shares": "12682670.00",
+      "reportedValue": "3146316773.60",
+      "weight": 0.00371653116799377
+    },
+    {
+      "id": "CRWD",
+      "name": "CROWDSTRIKE HOLDINGS CLASS A",
+      "shares": "13708219.00",
+      "reportedValue": "2977425166.80",
+      "weight": 0.0035170309377717036
+    },
+    {
+      "id": "DIS",
+      "name": "WALT DISNEY",
+      "shares": "23244182.00",
+      "reportedValue": "2957589717.68",
+      "weight": 0.00349360066352081
+    },
+    {
+      "id": "GILD",
+      "name": "GILEAD SCIENCES",
+      "shares": "16691863.00",
+      "reportedValue": "2954459751.00",
+      "weight": 0.003489903445612363
+    },
+    {
+      "id": "ORCL",
+      "name": "ORACLE",
+      "shares": "26420674.00",
+      "reportedValue": "2830446805.62",
+      "weight": 0.0033434153422507544
+    },
+    {
+      "id": "MS",
+      "name": "MORGAN STANLEY",
+      "shares": "16068223.00",
+      "reportedValue": "2745737946.24",
+      "weight": 0.0032433544969053085
+    },
+    {
+      "id": "MCD",
+      "name": "MCDONALDS CORP",
+      "shares": "9526060.00",
+      "reportedValue": "2692255077.20",
+      "weight": 0.003180178801626077
+    },
+    {
+      "id": "VZ",
+      "name": "VERIZON COMMUNICATIONS INC",
+      "shares": "55930054.00",
+      "reportedValue": "2658914767.16",
+      "weight": 0.0031407961487241384
+    },
+    {
+      "id": "PEP",
+      "name": "PEPSICO",
+      "shares": "18373565.00",
+      "reportedValue": "2656817499.00",
+      "weight": 0.0031383187877191427
+    },
+    {
+      "id": "GEV",
+      "name": "GE VERNOVA",
+      "shares": "3585383.00",
+      "reportedValue": "2636367973.73",
+      "weight": 0.003114163146852228
+    },
+    {
+      "id": "C",
+      "name": "CITIGROUP",
+      "shares": "22581075.00",
+      "reportedValue": "2610146459.25",
+      "weight": 0.003083189445585202
+    },
+    {
+      "id": "QCOM",
+      "name": "QUALCOMM",
+      "shares": "14377811.00",
+      "reportedValue": "2577510177.97",
+      "weight": 0.003044638414232517
+    },
+    {
+      "id": "ABT",
+      "name": "ABBOTT LABORATORIES",
+      "shares": "23293893.00",
+      "reportedValue": "2517371016.51",
+      "weight": 0.002973600090991033
+    },
+    {
+      "id": "APH",
+      "name": "AMPHENOL CORP CLASS A",
+      "shares": "33196058.00",
+      "reportedValue": "2494351798.12",
+      "weight": 0.002946409045471671
+    },
+    {
+      "id": "KLAC",
+      "name": "KLA",
+      "shares": "17588377.00",
+      "reportedValue": "2477498784.22",
+      "weight": 0.002926501720195483
+    },
+    {
+      "id": "ANET",
+      "name": "ARISTA NETWORKS",
+      "shares": "14091940.00",
+      "reportedValue": "2462284676.20",
+      "weight": 0.0029085303235694346
+    },
+    {
+      "id": "WELL",
+      "name": "WELLTOWER",
+      "shares": "9702294.00",
+      "reportedValue": "2422565788.86",
+      "weight": 0.002861613088790102
+    },
+    {
+      "id": "NEE",
+      "name": "NEXTERA ENERGY",
+      "shares": "28080661.00",
+      "reportedValue": "2385452151.95",
+      "weight": 0.0028177732601081997
+    },
+    {
+      "id": "UNP",
+      "name": "UNION PACIFIC",
+      "shares": "7997240.00",
+      "reportedValue": "2382297823.60",
+      "weight": 0.002814047265406958
+    },
+    {
+      "id": "ADI",
+      "name": "ANALOG DEVICES",
+      "shares": "6557037.00",
+      "reportedValue": "2268734802.00",
+      "weight": 0.0026799029501080795
+    },
+    {
+      "id": "BLK",
+      "name": "BLACKROCK",
+      "shares": "1938970.00",
+      "reportedValue": "2262700431.20",
+      "weight": 0.002672774956084842
+    },
+    {
+      "id": "AXP",
+      "name": "AMERICAN EXPRESS",
+      "shares": "7090850.00",
+      "reportedValue": "2243544940.00",
+      "weight": 0.0026501478701282132
+    },
+    {
+      "id": "COP",
+      "name": "CONOCOPHILLIPS",
+      "shares": "16172099.00",
+      "reportedValue": "2212343143.20",
+      "weight": 0.002613291298254198
+    },
+    {
+      "id": "DE",
+      "name": "DEERE",
+      "shares": "3379509.00",
+      "reportedValue": "2211009968.16",
+      "weight": 0.002611716508763793
+    },
+    {
+      "id": "PFE",
+      "name": "PFIZER",
+      "shares": "76726933.00",
+      "reportedValue": "2188252129.16",
+      "weight": 0.0025848342130364915
+    },
+    {
+      "id": "CRM",
+      "name": "SALESFORCE",
+      "shares": "11025226.00",
+      "reportedValue": "2185310045.46",
+      "weight": 0.0025813589285827313
+    },
+    {
+      "id": "T",
+      "name": "AT&T",
+      "shares": "92244551.00",
+      "reportedValue": "2140996028.71",
+      "weight": 0.0025290137782748266
+    },
+    {
+      "id": "TJX",
+      "name": "TJX",
+      "shares": "14871020.00",
+      "reportedValue": "2138006545.40",
+      "weight": 0.0025254825038681815
+    },
+    {
+      "id": "SCHW",
+      "name": "CHARLES SCHWAB",
+      "shares": "21882970.00",
+      "reportedValue": "2058312158.20",
+      "weight": 0.002431344915298526
+    },
+    {
+      "id": "ISRG",
+      "name": "INTUITIVE SURGICAL",
+      "shares": "4755678.00",
+      "reportedValue": "2045797562.04",
+      "weight": 0.0024165622694207307
+    },
+    {
+      "id": "ACN",
+      "name": "ACCENTURE PLC CLASS A",
+      "shares": "8237674.00",
+      "reportedValue": "1992199080.16",
+      "weight": 0.002353250008514387
+    },
+    {
+      "id": "DHR",
+      "name": "DANAHER",
+      "shares": "8422319.00",
+      "reportedValue": "1927784595.91",
+      "weight": 0.0022771615356708052
+    },
+    {
+      "id": "SPGI",
+      "name": "S&P GLOBAL",
+      "shares": "4065324.00",
+      "reportedValue": "1875090041.76",
+      "weight": 0.002214917023444552
+    },
+    {
+      "id": "PGR",
+      "name": "PROGRESSIVE",
+      "shares": "7826346.00",
+      "reportedValue": "1871592382.44",
+      "weight": 0.0022107854750935164
+    },
+    {
+      "id": "UBER",
+      "name": "UBER TECHNOLOGIES",
+      "shares": "27496243.00",
+      "reportedValue": "1832074671.09",
+      "weight": 0.0021641058759023614
+    },
+    {
+      "id": "VRTX",
+      "name": "VERTEX PHARMACEUTICALS",
+      "shares": "3411961.00",
+      "reportedValue": "1823931991.77",
+      "weight": 0.0021544874796437
+    },
+    {
+      "id": "CB",
+      "name": "CHUBB",
+      "shares": "4726144.00",
+      "reportedValue": "1800755386.88",
+      "weight": 0.0021271105240985005
+    },
+    {
+      "id": "LOW",
+      "name": "LOWES COMPANIES INC",
+      "shares": "7548160.00",
+      "reportedValue": "1784837913.60",
+      "weight": 0.002108308289670865
+    },
+    {
+      "id": "BA",
+      "name": "BOEING",
+      "shares": "10639707.00",
+      "reportedValue": "1779384598.68",
+      "weight": 0.002101866657652397
+    },
+    {
+      "id": "MO",
+      "name": "ALTRIA GROUP",
+      "shares": "22477383.00",
+      "reportedValue": "1728285978.87",
+      "weight": 0.0020415073147029474
+    },
+    {
+      "id": "ADP",
+      "name": "AUTOMATIC DATA PROCESSING",
+      "shares": "5347900.00",
+      "reportedValue": "1708279697.00",
+      "weight": 0.0020178752472806804
+    },
+    {
+      "id": "ETN",
+      "name": "EATON PLC",
+      "shares": "5228633.00",
+      "reportedValue": "1704116067.36",
+      "weight": 0.0020129570332410507
+    },
+    {
+      "id": "MCK",
+      "name": "MCKESSON CORP",
+      "shares": "1569587.00",
+      "reportedValue": "1688341952.42",
+      "weight": 0.0019943241383227977
+    },
+    {
+      "id": "BMY",
+      "name": "BRISTOL MYERS SQUIBB",
+      "shares": "27498303.00",
+      "reportedValue": "1680696279.36",
+      "weight": 0.001985292821938444
+    },
+    {
+      "id": "SBUX",
+      "name": "STARBUCKS CORP",
+      "shares": "15346312.00",
+      "reportedValue": "1669678745.60",
+      "weight": 0.00197227855460305
+    },
+    {
+      "id": "MRVL",
+      "name": "MARVELL TECHNOLOGY",
+      "shares": "11789134.00",
+      "reportedValue": "1656844892.36",
+      "weight": 0.0019571187919332086
+    },
+    {
+      "id": "LMT",
+      "name": "LOCKHEED MARTIN",
+      "shares": "2734036.00",
+      "reportedValue": "1656497731.68",
+      "weight": 0.001956708714506057
+    },
+    {
+      "id": "PLD",
+      "name": "PROLOGIS REIT",
+      "shares": "12793086.00",
+      "reportedValue": "1624082267.70",
+      "weight": 0.0019184185196923908
+    },
+    {
+      "id": "MDT",
+      "name": "MEDTRONIC PLC",
+      "shares": "16478555.00",
+      "reportedValue": "1572218932.55",
+      "weight": 0.0018571558702419554
+    },
+    {
+      "id": "SYK",
+      "name": "STRYKER",
+      "shares": "4698890.00",
+      "reportedValue": "1570697960.30",
+      "weight": 0.0018553592486111618
+    },
+    {
+      "id": "STX",
+      "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
+      "shares": "3051116.00",
+      "reportedValue": "1555031780.56",
+      "weight": 0.0018368538502432526
+    },
+    {
+      "id": "PH",
+      "name": "PARKER-HANNIFIN",
+      "shares": "1697268.00",
+      "reportedValue": "1548519432.48",
+      "weight": 0.0018291612539925418
+    },
+    {
+      "id": "COF",
+      "name": "CAPITAL ONE FINANCIAL CORP",
+      "shares": "8258476.00",
+      "reportedValue": "1527239966.68",
+      "weight": 0.0018040252605199367
+    },
+    {
+      "id": "BKNG",
+      "name": "BOOKING HOLDINGS",
+      "shares": "10114768.00",
+      "reportedValue": "1521159959.52",
+      "weight": 0.001796843359351762
+    },
+    {
+      "id": "NEM",
+      "name": "NEWMONT",
+      "shares": "14184495.00",
+      "reportedValue": "1515896980.65",
+      "weight": 0.001790626558433631
+    },
+    {
+      "id": "CME",
+      "name": "CME GROUP CLASS A",
+      "shares": "4840536.00",
+      "reportedValue": "1515571821.60",
+      "weight": 0.0017902424700436696
+    },
+    {
+      "id": "SO",
+      "name": "SOUTHERN",
+      "shares": "15485810.00",
+      "reportedValue": "1471771382.40",
+      "weight": 0.0017385039741539638
+    },
+    {
+      "id": "APP",
+      "name": "APPLOVIN CLASS A",
+      "shares": "3647404.00",
+      "reportedValue": "1456080150.84",
+      "weight": 0.0017199689837657515
+    },
+    {
+      "id": "CVS",
+      "name": "CVS HEALTH",
+      "shares": "17217147.00",
+      "reportedValue": "1422308513.67",
+      "weight": 0.0016800768333028245
+    },
+    {
+      "id": "WDC",
+      "name": "WESTERN DIGITAL CORP",
+      "shares": "4853387.00",
+      "reportedValue": "1417722876.57",
+      "weight": 0.001674660130397936
+    },
+    {
+      "id": "MRSH",
+      "name": "MARSH",
+      "shares": "6424036.00",
+      "reportedValue": "1400696809.44",
+      "weight": 0.0016545483890475579
+    },
+    {
+      "id": "DUK",
+      "name": "DUKE ENERGY CORP",
+      "shares": "10496155.00",
+      "reportedValue": "1384547806.05",
+      "weight": 0.0016354726637631328
+    },
+    {
+      "id": "BNY",
+      "name": "BANK OF NEW YORK MELLON CORP",
+      "shares": "9133789.00",
+      "reportedValue": "1366962861.74",
+      "weight": 0.0016147007586059892
+    },
+    {
+      "id": "MPC",
+      "name": "MARATHON PETROLEUM",
+      "shares": "3780359.00",
+      "reportedValue": "1360173168.20",
+      "weight": 0.0016066805529247718
+    },
+    {
+      "id": "ICE",
+      "name": "INTERCONTINENTAL EXCHANGE INC",
+      "shares": "7557291.00",
+      "reportedValue": "1348900870.59",
+      "weight": 0.0015933653502872027
+    },
+    {
+      "id": "SNDK",
+      "name": "SANDISK",
+      "shares": "15723812.00",
+      "reportedValue": "1342184592.32",
+      "weight": 0.0015854318650981658
+    },
+    {
+      "id": "MMM",
+      "name": "3M",
+      "shares": "6942353.00",
+      "reportedValue": "1327586164.19",
+      "weight": 0.0015681877294777137
+    },
+    {
+      "id": "REGN",
+      "name": "REGENERON PHARMACEUTICALS",
+      "shares": "1319778.00",
+      "reportedValue": "1309404544.92",
+      "weight": 0.0015467110125531698
+    },
+    {
+      "id": "EQIX",
+      "name": "EQUINIX REIT",
+      "shares": "1328205.00",
+      "reportedValue": "1308109258.35",
+      "weight": 0.001545180978149361
+    },
+    {
+      "id": "PSX",
+      "name": "PHILLIPS 66",
+      "shares": "5371560.00",
+      "reportedValue": "1300562107.20",
+      "weight": 0.0015362660390326485
+    },
+    {
+      "id": "NOW",
+      "name": "SERVICENOW",
+      "shares": "13917407.00",
+      "reportedValue": "1291535369.60",
+      "weight": 0.0015256033645310867
+    },
+    {
+      "id": "DELL",
+      "name": "DELL TECHNOLOGIES INC CLASS C",
+      "shares": "4069496.00",
+      "reportedValue": "1289867452.16",
+      "weight": 0.001523633166487643
+    },
+    {
+      "id": "CSX",
+      "name": "CSX",
+      "shares": "24937489.00",
+      "reportedValue": "1277796936.36",
+      "weight": 0.0015093750826987269
+    },
+    {
+      "id": "VLO",
+      "name": "VALERO ENERGY CORP",
+      "shares": "3875928.00",
+      "reportedValue": "1276691923.92",
+      "weight": 0.0015080698062533478
+    },
+    {
+      "id": "ADBE",
+      "name": "ADOBE INC",
+      "shares": "5351051.00",
+      "reportedValue": "1256373264.29",
+      "weight": 0.0014840687481143902
+    },
+    {
+      "id": "USB",
+      "name": "US BANCORP",
+      "shares": "20974033.00",
+      "reportedValue": "1243550416.57",
+      "weight": 0.0014689219855208418
+    },
+    {
+      "id": "CMCSA",
+      "name": "COMCAST CLASS A",
+      "shares": "47643399.00",
+      "reportedValue": "1242539845.92",
+      "weight": 0.0014677282667733531
+    },
+    {
+      "id": "GD",
+      "name": "GENERAL DYNAMICS CORP",
+      "shares": "3418341.00",
+      "reportedValue": "1242088385.76",
+      "weight": 0.0014671949874259505
+    },
+    {
+      "id": "WM",
+      "name": "WASTE MANAGEMENT INC",
+      "shares": "5004223.00",
+      "reportedValue": "1233490927.27",
+      "weight": 0.001457039391297892
+    },
+    {
+      "id": "BX",
+      "name": "BLACKSTONE",
+      "shares": "10104695.00",
+      "reportedValue": "1232368602.20",
+      "weight": 0.0014557136646138292
+    },
+    {
+      "id": "EMR",
+      "name": "EMERSON ELECTRIC",
+      "shares": "7508936.00",
+      "reportedValue": "1218625223.44",
+      "weight": 0.0014394795409732395
+    },
+    {
+      "id": "MSI",
+      "name": "MOTOROLA SOLUTIONS",
+      "shares": "2227800.00",
+      "reportedValue": "1213772274.00",
+      "weight": 0.0014337470800837972
+    },
+    {
+      "id": "MAR",
+      "name": "MARRIOTT INTERNATIONAL CLASS A",
+      "shares": "2878440.00",
+      "reportedValue": "1211852024.40",
+      "weight": 0.0014314788191290805
+    },
+    {
+      "id": "TT",
+      "name": "TRANE TECHNOLOGIES PLC",
+      "shares": "2961952.00",
+      "reportedValue": "1202937565.76",
+      "weight": 0.0014209487721677113
+    },
+    {
+      "id": "PNC",
+      "name": "PNC FINANCIAL SERVICES GROUP",
+      "shares": "5370537.00",
+      "reportedValue": "1196018589.90",
+      "weight": 0.0014127758540273476
+    },
+    {
+      "id": "PWR",
+      "name": "QUANTA SERVICES INC",
+      "shares": "2023783.00",
+      "reportedValue": "1175008409.80",
+      "weight": 0.0013879579495359735
+    },
+    {
+      "id": "HWM",
+      "name": "HOWMET AEROSPACE",
+      "shares": "5368636.00",
+      "reportedValue": "1167195152.76",
+      "weight": 0.0013787286775324807
+    },
+    {
+      "id": "MDLZ",
+      "name": "MONDELEZ INTERNATIONAL CLASS A",
+      "shares": "17181204.00",
+      "reportedValue": "1164370195.08",
+      "weight": 0.0013753917461230057
+    },
+    {
+      "id": "AMT",
+      "name": "AMERICAN TOWER REIT",
+      "shares": "6272711.00",
+      "reportedValue": "1160012445.23",
+      "weight": 0.0013702442310108151
+    },
+    {
+      "id": "FTNT",
+      "name": "FORTINET",
+      "shares": "8296716.00",
+      "reportedValue": "1157225947.68",
+      "weight": 0.001366952729951224
+    },
+    {
+      "id": "ELV",
+      "name": "ELEVANCE HEALTH",
+      "shares": "2919443.00",
+      "reportedValue": "1147983376.46",
+      "weight": 0.0013560351057947
+    },
+    {
+      "id": "TRV",
+      "name": "TRAVELERS COMPANIES",
+      "shares": "2807739.00",
+      "reportedValue": "1143564017.31",
+      "weight": 0.00135081481578406
+    },
+    {
+      "id": "MRNA",
+      "name": "MODERNA",
+      "shares": "4998277.00",
+      "reportedValue": "1142806053.28",
+      "weight": 0.0013499194841488764
+    },
+    {
+      "id": "UPS",
+      "name": "UNITED PARCEL SERVICE INC CLASS B",
+      "shares": "10087442.00",
+      "reportedValue": "1136148592.46",
+      "weight": 0.001342055476034742
+    },
+    {
+      "id": "CDNS",
+      "name": "CADENCE DESIGN SYSTEMS",
+      "shares": "3707281.00",
+      "reportedValue": "1126679768.71",
+      "weight": 0.0013308705950696733
+    },
+    {
+      "id": "GLW",
+      "name": "CORNING",
+      "shares": "10668005.00",
+      "reportedValue": "1120993965.40",
+      "weight": 0.0013241543402430754
+    },
+    {
+      "id": "HLT",
+      "name": "HILTON WORLDWIDE HOLDINGS",
+      "shares": "3029822.00",
+      "reportedValue": "1120852350.68",
+      "weight": 0.0013239870603540499
+    },
+    {
+      "id": "JCI",
+      "name": "JOHNSON CONTROLS INTERNATIONAL PLC",
+      "shares": "8154350.00",
+      "reportedValue": "1118450646.00",
+      "weight": 0.0013211500890819795
+    },
+    {
+      "id": "SHW",
+      "name": "SHERWIN WILLIAMS",
+      "shares": "3071709.00",
+      "reportedValue": "1115767577.16",
+      "weight": 0.0013179807613609429
+    },
+    {
+      "id": "TMUS",
+      "name": "T MOBILE US INC",
+      "shares": "6497904.00",
+      "reportedValue": "1105878281.76",
+      "weight": 0.001306299205679077
+    },
+    {
+      "id": "WMB",
+      "name": "WILLIAMS",
+      "shares": "16465794.00",
+      "reportedValue": "1105348751.22",
+      "weight": 0.0013056737070729519
+    },
+    {
+      "id": "SNPS",
+      "name": "SYNOPSYS",
+      "shares": "2577576.00",
+      "reportedValue": "1082762350.32",
+      "weight": 0.0012789939195760288
+    },
+    {
+      "id": "CL",
+      "name": "COLGATE-PALMOLIVE",
+      "shares": "10731302.00",
+      "reportedValue": "1070554687.52",
+      "weight": 0.0012645738333134985
+    },
+    {
+      "id": "CTAS",
+      "name": "CINTAS",
+      "shares": "4632838.00",
+      "reportedValue": "1058974110.04",
+      "weight": 0.0012508944805194881
+    },
+    {
+      "id": "ECL",
+      "name": "ECOLAB",
+      "shares": "3396185.00",
+      "reportedValue": "1058488978.95",
+      "weight": 0.0012503214279801901
+    },
+    {
+      "id": "CEG",
+      "name": "CONSTELLATION ENERGY CORP",
+      "shares": "4435603.00",
+      "reportedValue": "1056117074.30",
+      "weight": 0.0012475196574676971
+    },
+    {
+      "id": "RCL",
+      "name": "ROYAL CARIBBEAN GROUP",
+      "shares": "3348204.00",
+      "reportedValue": "1055856131.40",
+      "weight": 0.0012472114232717465
+    },
+    {
+      "id": "TGT",
+      "name": "TARGET CORP",
+      "shares": "6114231.00",
+      "reportedValue": "1051464305.07",
+      "weight": 0.0012420236559188792
+    },
+    {
+      "id": "EOG",
+      "name": "EOG RESOURCES",
+      "shares": "7061146.00",
+      "reportedValue": "1049992410.20",
+      "weight": 0.0012402850060771768
+    },
+    {
+      "id": "ORLY",
+      "name": "OREILLY AUTOMOTIVE INC",
+      "shares": "10890034.00",
+      "reportedValue": "1048492473.52",
+      "weight": 0.0012385132323422458
+    },
+    {
+      "id": "SPG",
+      "name": "SIMON PROPERTY GROUP REIT INC",
+      "shares": "4355593.00",
+      "reportedValue": "1024740365.11",
+      "weight": 0.0012104564734195492
+    },
+    {
+      "id": "ABNB",
+      "name": "AIRBNB CLASS A",
+      "shares": "5647673.00",
+      "reportedValue": "1011837094.68",
+      "weight": 0.001195214712918976
+    },
+    {
+      "id": "AJG",
+      "name": "ARTHUR J GALLAGHER",
+      "shares": "3450282.00",
+      "reportedValue": "1009207485.00",
+      "weight": 0.0011921085328873335
+    },
+    {
+      "id": "GM",
+      "name": "GENERAL MOTORS",
+      "shares": "11811837.00",
+      "reportedValue": "1006368512.40",
+      "weight": 0.00118875504660092
+    },
+    {
+      "id": "NOC",
+      "name": "NORTHROP GRUMMAN CORP",
+      "shares": "1797773.00",
+      "reportedValue": "1004955107.00",
+      "weight": 0.001187085486413533
+    },
+    {
+      "id": "INTU",
+      "name": "INTUIT",
+      "shares": "3682319.00",
+      "reportedValue": "1001369828.86",
+      "weight": 0.0011828504398775192
+    },
+    {
+      "id": "AON",
+      "name": "AON PLC CLASS A",
+      "shares": "2855510.00",
+      "reportedValue": "994945349.30",
+      "weight": 0.0011752616367655048
+    },
+    {
+      "id": "HCA",
+      "name": "HCA HEALTHCARE",
+      "shares": "1981705.00",
+      "reportedValue": "992774753.85",
+      "weight": 0.0011726976591931511
+    },
+    {
+      "id": "SLB",
+      "name": "SLB",
+      "shares": "19979082.00",
+      "reportedValue": "991362048.84",
+      "weight": 0.0011710289263290924
+    },
+    {
+      "id": "ITW",
+      "name": "ILLINOIS TOOL INC",
+      "shares": "3488695.00",
+      "reportedValue": "991277797.30",
+      "weight": 0.0011709294056841946
+    },
+    {
+      "id": "NSC",
+      "name": "NORFOLK SOUTHERN CORP",
+      "shares": "3023479.00",
+      "reportedValue": "989887024.60",
+      "weight": 0.0011692865799742991
+    },
+    {
+      "id": "FCX",
+      "name": "FREEPORT MCMORAN INC",
+      "shares": "19331247.00",
+      "reportedValue": "981447410.19",
+      "weight": 0.0011593174343803782
+    },
+    {
+      "id": "MCO",
+      "name": "MOODYS CORP",
+      "shares": "2004784.00",
+      "reportedValue": "978214304.96",
+      "weight": 0.0011554983858797563
+    },
+    {
+      "id": "HON",
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "shares": "4266537.00",
+      "reportedValue": "974818373.76",
+      "weight": 0.0011514870020753463
+    },
+    {
+      "id": "ROST",
+      "name": "ROSS STORES",
+      "shares": "4318176.00",
+      "reportedValue": "968178240.96",
+      "weight": 0.0011436434623790616
+    },
+    {
+      "id": "CI",
+      "name": "CIGNA",
+      "shares": "3556989.00",
+      "reportedValue": "967927846.68",
+      "weight": 0.001143347688554342
+    },
+    {
+      "id": "APD",
+      "name": "AIR PRODUCTS AND CHEMICALS",
+      "shares": "2997640.00",
+      "reportedValue": "956516947.60",
+      "weight": 0.0011298687653761373
+    },
+    {
+      "id": "AEP",
+      "name": "AMERICAN ELECTRIC POWER INC",
+      "shares": "7328470.00",
+      "reportedValue": "935625764.90",
+      "weight": 0.0011051914244636506
+    },
+    {
+      "id": "VRT",
+      "name": "VERTIV HOLDINGS CLASS A",
+      "shares": "5182696.00",
+      "reportedValue": "926199602.16",
+      "weight": 0.001094056936063836
+    },
+    {
+      "id": "FDX",
+      "name": "FEDEX CORP",
+      "shares": "2961891.00",
+      "reportedValue": "922925235.60",
+      "weight": 0.0010901891483452609
+    },
+    {
+      "id": "ALL",
+      "name": "ALLSTATE CORP",
+      "shares": "3394648.00",
+      "reportedValue": "921409306.64",
+      "weight": 0.0010883984840117844
+    },
+    {
+      "id": "COR",
+      "name": "CENCORA",
+      "shares": "2568910.00",
+      "reportedValue": "910267569.40",
+      "weight": 0.0010752375035073716
+    },
+    {
+      "id": "KMB",
+      "name": "KIMBERLY CLARK",
+      "shares": "8251236.00",
+      "reportedValue": "900292359.96",
+      "weight": 0.0010634544633818196
+    },
+    {
+      "id": "KKR",
+      "name": "KKR AND CO INC",
+      "shares": "9304345.00",
+      "reportedValue": "891170164.10",
+      "weight": 0.001052679030495117
+    },
+    {
+      "id": "CAH",
+      "name": "CARDINAL HEALTH",
+      "shares": "3130851.00",
+      "reportedValue": "885592513.86",
+      "weight": 0.001046090529573956
+    },
+    {
+      "id": "BSX",
+      "name": "BOSTON SCIENTIFIC",
+      "shares": "19508905.00",
+      "reportedValue": "882777951.25",
+      "weight": 0.0010427658771574842
+    },
+    {
+      "id": "CRH",
+      "name": "CRH PUBLIC LIMITED PLC",
+      "shares": "8955769.00",
+      "reportedValue": "878650496.59",
+      "weight": 0.001037890394174625
+    },
+    {
+      "id": "TDG",
+      "name": "TRANSDIGM GROUP",
+      "shares": "744093.00",
+      "reportedValue": "874547384.76",
+      "weight": 0.0010330436657301427
+    },
+    {
+      "id": "URI",
+      "name": "UNITED RENTALS",
+      "shares": "837841.00",
+      "reportedValue": "873323566.35",
+      "weight": 0.001031598051829186
+    },
+    {
+      "id": "NXPI",
+      "name": "NXP SEMICONDUCTORS NV",
+      "shares": "3386117.00",
+      "reportedValue": "857330963.23",
+      "weight": 0.0010127070716038139
+    },
+    {
+      "id": "DASH",
+      "name": "DOORDASH CLASS A",
+      "shares": "5065134.00",
+      "reportedValue": "850435998.60",
+      "weight": 0.0010045625163051784
+    },
+    {
+      "id": "TEL",
+      "name": "TE CONNECTIVITY PLC",
+      "shares": "3897301.00",
+      "reportedValue": "848910103.82",
+      "weight": 0.0010027600800226865
+    },
+    {
+      "id": "KMI",
+      "name": "KINDER MORGAN",
+      "shares": "26379348.00",
+      "reportedValue": "845985690.36",
+      "weight": 0.0009993056682281124
+    },
+    {
+      "id": "MPWR",
+      "name": "MONOLITHIC POWER SYSTEMS",
+      "shares": "661659.00",
+      "reportedValue": "837011868.18",
+      "weight": 0.0009887054991326645
+    },
+    {
+      "id": "GWW",
+      "name": "WW GRAINGER INC",
+      "shares": "583287.00",
+      "reportedValue": "835191156.69",
+      "weight": 0.0009865548158139068
+    },
+    {
+      "id": "FAST",
+      "name": "FASTENAL",
+      "shares": "15447144.00",
+      "reportedValue": "825031961.04",
+      "weight": 0.0009745544452244665
+    },
+    {
+      "id": "EW",
+      "name": "EDWARDS LIFESCIENCES",
+      "shares": "7759382.00",
+      "reportedValue": "822494492.00",
+      "weight": 0.0009715571046978836
+    },
+    {
+      "id": "MNST",
+      "name": "MONSTER BEVERAGE",
+      "shares": "19251521.00",
+      "reportedValue": "819922279.39",
+      "weight": 0.0009685187239423332
+    },
+    {
+      "id": "TRGP",
+      "name": "TARGA RESOURCES",
+      "shares": "2886722.00",
+      "reportedValue": "809869857.10",
+      "weight": 0.0009566444775002392
+    },
+    {
+      "id": "D",
+      "name": "DOMINION ENERGY",
+      "shares": "11839965.00",
+      "reportedValue": "804407222.10",
+      "weight": 0.0009501918363017358
+    },
+    {
+      "id": "BDX",
+      "name": "BECTON DICKINSON",
+      "shares": "3666740.00",
+      "reportedValue": "804336086.40",
+      "weight": 0.0009501078085113921
+    },
+    {
+      "id": "CMI",
+      "name": "CUMMINS INC",
+      "shares": "1853208.00",
+      "reportedValue": "799029161.28",
+      "weight": 0.0009438390968609368
+    },
+    {
+      "id": "TFC",
+      "name": "TRUIST FINANCIAL",
+      "shares": "16445019.00",
+      "reportedValue": "797583421.50",
+      "weight": 0.0009421313422577567
+    },
+    {
+      "id": "DLR",
+      "name": "DIGITAL REALTY TRUST REIT",
+      "shares": "4732207.00",
+      "reportedValue": "791035722.12",
+      "weight": 0.00093439698790774
+    },
+    {
+      "id": "NUE",
+      "name": "NUCOR",
+      "shares": "3054211.00",
+      "reportedValue": "784168674.25",
+      "weight": 0.0009262854087892272
+    },
+    {
+      "id": "APO",
+      "name": "APOLLO GLOBAL MANAGEMENT",
+      "shares": "6359669.00",
+      "reportedValue": "782048496.93",
+      "weight": 0.0009237809867432431
+    },
+    {
+      "id": "PCAR",
+      "name": "PACCAR INC",
+      "shares": "7085842.00",
+      "reportedValue": "779230044.74",
+      "weight": 0.000920451739829033
+    },
+    {
+      "id": "O",
+      "name": "REALTY INCOME REIT",
+      "shares": "12737564.00",
+      "reportedValue": "767259905.10",
+      "weight": 0.0009063122236078498
+    },
+    {
+      "id": "PSA",
+      "name": "PUBLIC STORAGE REIT",
+      "shares": "2263517.00",
+      "reportedValue": "765521449.40",
+      "weight": 0.00090425870348952
+    },
+    {
+      "id": "AFL",
+      "name": "AFLAC",
+      "shares": "6006515.00",
+      "reportedValue": "765470271.60",
+      "weight": 0.0009041982506163683
+    },
+    {
+      "id": "IDXX",
+      "name": "IDEXX LABORATORIES",
+      "shares": "1060600.00",
+      "reportedValue": "762815338.00",
+      "weight": 0.0009010621571510991
+    },
+    {
+      "id": "HPE",
+      "name": "HEWLETT PACKARD ENTERPRISE",
+      "shares": "17826020.00",
+      "reportedValue": "762240615.20",
+      "weight": 0.0009003832759853248
+    },
+    {
+      "id": "DDOG",
+      "name": "DATADOG INC CLASS A",
+      "shares": "4508249.00",
+      "reportedValue": "747242271.75",
+      "weight": 0.0008826667474501447
+    },
+    {
+      "id": "AZO",
+      "name": "AUTOZONE",
+      "shares": "219621.00",
+      "reportedValue": "746537899.41",
+      "weight": 0.000881834720053079
+    },
+    {
+      "id": "OKE",
+      "name": "ONEOK",
+      "shares": "8485809.00",
+      "reportedValue": "744544881.66",
+      "weight": 0.0008794805030052626
+    },
+    {
+      "id": "MET",
+      "name": "METLIFE",
+      "shares": "7185845.00",
+      "reportedValue": "726273354.15",
+      "weight": 0.0008578975835587658
+    },
+    {
+      "id": "HOOD",
+      "name": "ROBINHOOD MARKETS CLASS A",
+      "shares": "10643163.00",
+      "reportedValue": "722883630.96",
+      "weight": 0.0008538935328566199
+    },
+    {
+      "id": "ADSK",
+      "name": "AUTODESK",
+      "shares": "2840532.00",
+      "reportedValue": "715473200.16",
+      "weight": 0.0008451400922407379
+    },
+    {
+      "id": "HONA",
+      "name": "HONEYWELL AEROSPACE INC",
+      "shares": "4266710.00",
+      "reportedValue": "715100596.00",
+      "weight": 0.0008446999601518194
+    },
+    {
+      "id": "AME",
+      "name": "AMETEK",
+      "shares": "3086204.00",
+      "reportedValue": "710907091.40",
+      "weight": 0.0008397464568428716
+    },
+    {
+      "id": "SRE",
+      "name": "SEMPRA",
+      "shares": "8802662.00",
+      "reportedValue": "695850431.10",
+      "weight": 0.0008219610425577051
+    },
+    {
+      "id": "XEL",
+      "name": "XCEL ENERGY INC",
+      "shares": "8408690.00",
+      "reportedValue": "685055974.30",
+      "weight": 0.0008092102809448305
+    },
+    {
+      "id": "A",
+      "name": "AGILENT TECHNOLOGIES",
+      "shares": "3802012.00",
+      "reportedValue": "684552260.60",
+      "weight": 0.0008086152780253841
+    },
+    {
+      "id": "FERG",
+      "name": "FERGUSON ENTERPRISES",
+      "shares": "2604107.00",
+      "reportedValue": "682041664.37",
+      "weight": 0.0008056496805314081
+    },
+    {
+      "id": "PYPL",
+      "name": "PAYPAL HOLDINGS",
+      "shares": "11516002.00",
+      "reportedValue": "681056358.28",
+      "weight": 0.0008044858050995936
+    },
+    {
+      "id": "DAL",
+      "name": "DELTA AIR LINES",
+      "shares": "8012535.00",
+      "reportedValue": "679623218.70",
+      "weight": 0.0008027929342603166
+    },
+    {
+      "id": "CVNA",
+      "name": "CARVANA CLASS A",
+      "shares": "9691251.00",
+      "reportedValue": "679162870.08",
+      "weight": 0.0008022491555763873
+    },
+    {
+      "id": "ETR",
+      "name": "ENTERGY CORP",
+      "shares": "6281654.00",
+      "reportedValue": "678104549.30",
+      "weight": 0.0008009990328304487
+    },
+    {
+      "id": "KDP",
+      "name": "KEURIG DR PEPPER INC",
+      "shares": "19099036.00",
+      "reportedValue": "677060826.20",
+      "weight": 0.0007997661533364152
+    },
+    {
+      "id": "WAB",
+      "name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIE",
+      "shares": "2273803.00",
+      "reportedValue": "673386758.45",
+      "weight": 0.0007954262256403962
+    },
+    {
+      "id": "RSG",
+      "name": "REPUBLIC SERVICES",
+      "shares": "2638232.00",
+      "reportedValue": "668158636.32",
+      "weight": 0.000789250598631298
+    },
+    {
+      "id": "LHX",
+      "name": "L3HARRIS TECHNOLOGIES",
+      "shares": "2506730.00",
+      "reportedValue": "667015785.70",
+      "weight": 0.0007879006265034975
+    },
+    {
+      "id": "HUM",
+      "name": "HUMANA",
+      "shares": "1616560.00",
+      "reportedValue": "655450417.60",
+      "weight": 0.0007742392395212231
+    },
+    {
+      "id": "F",
+      "name": "FORD MOTOR CO",
+      "shares": "52725819.00",
+      "reportedValue": "650109348.27",
+      "weight": 0.000767930195625224
+    },
+    {
+      "id": "NDAQ",
+      "name": "NASDAQ INC",
+      "shares": "5944449.00",
+      "reportedValue": "648777163.86",
+      "weight": 0.0007663565762990251
+    },
+    {
+      "id": "EXC",
+      "name": "EXELON CORP",
+      "shares": "13895741.00",
+      "reportedValue": "648375275.06",
+      "weight": 0.0007658818522458719
+    },
+    {
+      "id": "BE",
+      "name": "BLOOM ENERGY CLASS A",
+      "shares": "3964824.00",
+      "reportedValue": "646345608.48",
+      "weight": 0.0007634843444143339
+    },
+    {
+      "id": "ROP",
+      "name": "ROPER TECHNOLOGIES",
+      "shares": "1331248.00",
+      "reportedValue": "644923093.60",
+      "weight": 0.0007618040238144454
+    },
+    {
+      "id": "GRMN",
+      "name": "GARMIN",
+      "shares": "2232579.00",
+      "reportedValue": "641777159.34",
+      "weight": 0.0007580879444838917
+    },
+    {
+      "id": "KEYS",
+      "name": "KEYSIGHT TECHNOLOGIES",
+      "shares": "2300467.00",
+      "reportedValue": "641232171.58",
+      "weight": 0.0007574441873094042
+    },
+    {
+      "id": "CMG",
+      "name": "CHIPOTLE MEXICAN GRILL",
+      "shares": "17034701.00",
+      "reportedValue": "635735041.32",
+      "weight": 0.0007509507991937392
+    },
+    {
+      "id": "FITB",
+      "name": "FIFTH THIRD BANCORP",
+      "shares": "12208403.00",
+      "reportedValue": "635691544.21",
+      "weight": 0.0007508994190001144
+    },
+    {
+      "id": "VMRK",
+      "name": "VIVMARK RESIDENTIAL",
+      "shares": "9687243.00",
+      "reportedValue": "635095651.08",
+      "weight": 0.0007501955307556054
+    },
+    {
+      "id": "DVN",
+      "name": "DEVON ENERGY",
+      "shares": "14807911.00",
+      "reportedValue": "634370907.24",
+      "weight": 0.0007493394398836461
+    },
+    {
+      "id": "BKR",
+      "name": "BAKER HUGHES CLASS A",
+      "shares": "13362922.00",
+      "reportedValue": "634337907.34",
+      "weight": 0.000749300459334097
+    },
+    {
+      "id": "VYLR",
+      "name": "VYLOR",
+      "shares": "8981462.00",
+      "reportedValue": "632743997.90",
+      "weight": 0.0007474176819346867
+    },
+    {
+      "id": "MSCI",
+      "name": "MSCI",
+      "shares": "978602.00",
+      "reportedValue": "623770700.82",
+      "weight": 0.0007368181331043478
+    },
+    {
+      "id": "LITE",
+      "name": "LUMENTUM HOLDINGS",
+      "shares": "1192574.00",
+      "reportedValue": "613734357.62",
+      "weight": 0.00072496287980358
+    },
+    {
+      "id": "YUM",
+      "name": "YUM BRANDS",
+      "shares": "3673572.00",
+      "reportedValue": "613376316.84",
+      "weight": 0.0007245399504502969
+    },
+    {
+      "id": "VTR",
+      "name": "VENTAS REIT",
+      "shares": "6905138.00",
+      "reportedValue": "611726175.42",
+      "weight": 0.0007225907500167974
+    },
+    {
+      "id": "EBAY",
+      "name": "EBAY",
+      "shares": "5391512.00",
+      "reportedValue": "611020054.96",
+      "weight": 0.0007217566576838295
+    },
+    {
+      "id": "WAT",
+      "name": "WATERS CORP",
+      "shares": "1322569.00",
+      "reportedValue": "609545600.72",
+      "weight": 0.0007200149846314781
+    },
+    {
+      "id": "STT",
+      "name": "STATE STREET",
+      "shares": "3697803.00",
+      "reportedValue": "608991176.07",
+      "weight": 0.0007193600802972043
+    },
+    {
+      "id": "CARR",
+      "name": "CARRIER GLOBAL",
+      "shares": "11096882.00",
+      "reportedValue": "605334913.10",
+      "weight": 0.0007150411841833719
+    },
+    {
+      "id": "NKE",
+      "name": "NIKE CLASS B",
+      "shares": "16182386.00",
+      "reportedValue": "603926645.52",
+      "weight": 0.0007133776929551964
+    },
+    {
+      "id": "AMP",
+      "name": "AMERIPRISE FINANCE INC",
+      "shares": "1189025.00",
+      "reportedValue": "602978358.00",
+      "weight": 0.0007122575450559539
+    },
+    {
+      "id": "ED",
+      "name": "CONSOLIDATED EDISON",
+      "shares": "4978572.00",
+      "reportedValue": "598324782.96",
+      "weight": 0.0007067605916582931
+    },
+    {
+      "id": "COHR",
+      "name": "COHERENT",
+      "shares": "2636314.00",
+      "reportedValue": "589980710.06",
+      "weight": 0.0006969043027871062
+    },
+    {
+      "id": "ROK",
+      "name": "ROCKWELL AUTOMATION",
+      "shares": "1494765.00",
+      "reportedValue": "589311101.25",
+      "weight": 0.0006961133391964056
+    },
+    {
+      "id": "AIG",
+      "name": "AMERICAN INTERNATIONAL GROUP",
+      "shares": "7039107.00",
+      "reportedValue": "581078282.85",
+      "weight": 0.0006863884677401145
+    },
+    {
+      "id": "PRU",
+      "name": "PRUDENTIAL FINANCIAL INC",
+      "shares": "4644185.00",
+      "reportedValue": "566915662.95",
+      "weight": 0.0006696591229009509
+    },
+    {
+      "id": "XYZ",
+      "name": "BLOCK CLASS A",
+      "shares": "7280287.00",
+      "reportedValue": "565532694.16",
+      "weight": 0.0006680255154220331
+    },
+    {
+      "id": "IQV",
+      "name": "IQVIA HOLDINGS INC",
+      "shares": "2215893.00",
+      "reportedValue": "552621555.27",
+      "weight": 0.000652774460441934
+    },
+    {
+      "id": "VEEV",
+      "name": "VEEVA SYSTEMS CLASS A",
+      "shares": "2011881.00",
+      "reportedValue": "546426879.60",
+      "weight": 0.0006454571091197958
+    },
+    {
+      "id": "TTWO",
+      "name": "TAKE TWO INTERACTIVE SOFTWARE",
+      "shares": "2366025.00",
+      "reportedValue": "544706275.50",
+      "weight": 0.0006434246758889513
+    },
+    {
+      "id": "DHI",
+      "name": "D R HORTON",
+      "shares": "3426436.00",
+      "reportedValue": "537265164.80",
+      "weight": 0.0006346349951825808
+    },
+    {
+      "id": "SYY",
+      "name": "SYSCO",
+      "shares": "6442022.00",
+      "reportedValue": "536684852.82",
+      "weight": 0.0006339495118965598
+    },
+    {
+      "id": "CBRE",
+      "name": "CBRE GROUP CLASS A",
+      "shares": "3836171.00",
+      "reportedValue": "536296705.80",
+      "weight": 0.0006334910200785401
+    },
+    {
+      "id": "FIX",
+      "name": "COMFORT SYSTEMS USA",
+      "shares": "472872.00",
+      "reportedValue": "533702254.08",
+      "weight": 0.00063042636976674
+    },
+    {
+      "id": "OXY",
+      "name": "OCCIDENTAL PETROLEUM CORP",
+      "shares": "9823519.00",
+      "reportedValue": "532140024.23",
+      "weight": 0.00062858101332399
+    },
+    {
+      "id": "KR",
+      "name": "KROGER",
+      "shares": "7669976.00",
+      "reportedValue": "531989535.36",
+      "weight": 0.0006284032510018729
+    },
+    {
+      "id": "BIIB",
+      "name": "BIOGEN",
+      "shares": "1989078.00",
+      "reportedValue": "525514407.60",
+      "weight": 0.0006207546205973613
+    },
+    {
+      "id": "WEC",
+      "name": "WEC ENERGY GROUP",
+      "shares": "4386416.00",
+      "reportedValue": "522334417.28",
+      "weight": 0.0006169983131468958
+    },
+    {
+      "id": "VST",
+      "name": "VISTRA",
+      "shares": "4247063.00",
+      "reportedValue": "520902276.95",
+      "weight": 0.0006153066226540483
+    },
+    {
+      "id": "VMC",
+      "name": "VULCAN MATERIALS",
+      "shares": "1744281.00",
+      "reportedValue": "514650109.05",
+      "weight": 0.0006079213596497471
+    },
+    {
+      "id": "GEHC",
+      "name": "GE HEALTHCARE TECHNOLOGIES",
+      "shares": "6080374.00",
+      "reportedValue": "514521247.88",
+      "weight": 0.0006077691446666063
+    },
+    {
+      "id": "PAYX",
+      "name": "PAYCHEX",
+      "shares": "4309320.00",
+      "reportedValue": "509059971.60",
+      "weight": 0.0006013181084321266
+    },
+    {
+      "id": "HIG",
+      "name": "HARTFORD INSURANCE GROUP",
+      "shares": "3646310.00",
+      "reportedValue": "508951949.80",
+      "weight": 0.0006011905095870606
+    },
+    {
+      "id": "PEG",
+      "name": "PUBLIC SERVICE ENTERPRISE GROUP",
+      "shares": "6709453.00",
+      "reportedValue": "505087621.84",
+      "weight": 0.0005966258403753661
+    },
+    {
+      "id": "ACGL",
+      "name": "ARCH CAPITAL GROUP",
+      "shares": "4574443.00",
+      "reportedValue": "504698296.19",
+      "weight": 0.0005961659563214574
+    },
+    {
+      "id": "FANG",
+      "name": "DIAMONDBACK ENERGY",
+      "shares": "2751894.00",
+      "reportedValue": "501560200.44",
+      "weight": 0.0005924591360925205
+    },
+    {
+      "id": "WDAY",
+      "name": "WORKDAY CLASS A",
+      "shares": "2705884.00",
+      "reportedValue": "492281476.12",
+      "weight": 0.0005814988067245895
+    },
+    {
+      "id": "CIEN",
+      "name": "CIENA",
+      "shares": "1905485.00",
+      "reportedValue": "488909341.30",
+      "weight": 0.0005775155319741367
+    },
+    {
+      "id": "CBOE",
+      "name": "CBOE GLOBAL MARKETS",
+      "shares": "1387989.00",
+      "reportedValue": "486157027.14",
+      "weight": 0.0005742644094407733
+    },
+    {
+      "id": "CCL",
+      "name": "CARNIVAL CORP LTD",
+      "shares": "17147200.00",
+      "reportedValue": "482693680.00",
+      "weight": 0.0005701733917468796
+    },
+    {
+      "id": "CCI",
+      "name": "CROWN CASTLE",
+      "shares": "5727329.00",
+      "reportedValue": "482241101.80",
+      "weight": 0.0005696387917344561
+    },
+    {
+      "id": "IBKR",
+      "name": "INTERACTIVE BROKERS GROUP INC CLAS",
+      "shares": "6099169.00",
+      "reportedValue": "477137990.87",
+      "weight": 0.0005636108319993739
+    },
+    {
+      "id": "UAL",
+      "name": "UNITED AIRLINES HOLDINGS",
+      "shares": "4369309.00",
+      "reportedValue": "472278609.81",
+      "weight": 0.000557870773872301
+    },
+    {
+      "id": "RMD",
+      "name": "RESMED",
+      "shares": "1941945.00",
+      "reportedValue": "471737279.40",
+      "weight": 0.0005572313368779624
+    },
+    {
+      "id": "TER",
+      "name": "TERADYNE",
+      "shares": "2104678.00",
+      "reportedValue": "469259006.88",
+      "weight": 0.0005543039211960304
+    },
+    {
+      "id": "OKTA",
+      "name": "OKTA CLASS A",
+      "shares": "2235710.00",
+      "reportedValue": "463820396.60",
+      "weight": 0.0005478796587740797
+    },
+    {
+      "id": "EXR",
+      "name": "EXTRA SPACE STORAGE REIT",
+      "shares": "2844121.00",
+      "reportedValue": "460121895.38",
+      "weight": 0.0005435108694727834
+    },
+    {
+      "id": "ZTS",
+      "name": "ZOETIS INC CLASS A",
+      "shares": "5562709.00",
+      "reportedValue": "458645357.05",
+      "weight": 0.0005417667346258959
+    },
+    {
+      "id": "NTAP",
+      "name": "NETAPP INC",
+      "shares": "2641657.00",
+      "reportedValue": "456134914.19",
+      "weight": 0.000538801318297526
+    },
+    {
+      "id": "P",
+      "name": "EVERPURE INC CLASS A",
+      "shares": "4474728.00",
+      "reportedValue": "454005902.88",
+      "weight": 0.0005362864612567415
+    },
+    {
+      "id": "MTD",
+      "name": "METTLER TOLEDO",
+      "shares": "269732.00",
+      "reportedValue": "453281928.68",
+      "weight": 0.000535431279508451
+    },
+    {
+      "id": "WTW",
+      "name": "WILLIS TOWERS WATSON",
+      "shares": "1250235.00",
+      "reportedValue": "449897064.75",
+      "weight": 0.0005314329687214321
+    },
+    {
+      "id": "ODFL",
+      "name": "OLD DOMINION FREIGHT LINE",
+      "shares": "2512131.00",
+      "reportedValue": "442160177.31",
+      "weight": 0.000522293906960299
+    },
+    {
+      "id": "MCHP",
+      "name": "MICROCHIP TECHNOLOGY INC",
+      "shares": "7309728.00",
+      "reportedValue": "441288279.36",
+      "weight": 0.0005212639928926264
+    },
+    {
+      "id": "FISV",
+      "name": "FISERV",
+      "shares": "7158522.00",
+      "reportedValue": "440177517.78",
+      "weight": 0.0005199519253770735
+    },
+    {
+      "id": "ADM",
+      "name": "ARCHER DANIELS MIDLAND",
+      "shares": "6488012.00",
+      "reportedValue": "440016973.84",
+      "weight": 0.0005197622856809535
+    },
+    {
+      "id": "MLM",
+      "name": "MARTIN MARIETTA MATERIALS",
+      "shares": "808626.00",
+      "reportedValue": "438736208.82",
+      "weight": 0.0005182494046018307
+    },
+    {
+      "id": "CNC",
+      "name": "CENTENE CORP",
+      "shares": "6650027.00",
+      "reportedValue": "437438776.06",
+      "weight": 0.0005167168350489567
+    },
+    {
+      "id": "EQT",
+      "name": "EQT",
+      "shares": "8420438.00",
+      "reportedValue": "436683914.68",
+      "weight": 0.0005158251683643353
+    },
+    {
+      "id": "DXCM",
+      "name": "DEXCOM INC",
+      "shares": "5079881.00",
+      "reportedValue": "432551867.15",
+      "weight": 0.0005109442601348357
+    },
+    {
+      "id": "AEE",
+      "name": "AMEREN",
+      "shares": "3726822.00",
+      "reportedValue": "428025506.70",
+      "weight": 0.0005055975767267468
+    },
+    {
+      "id": "PCG",
+      "name": "PG&E CORP",
+      "shares": "29647576.00",
+      "reportedValue": "427814521.68",
+      "weight": 0.0005053483543949747
+    },
+    {
+      "id": "MTB",
+      "name": "M&T BANK",
+      "shares": "1944125.00",
+      "reportedValue": "421622388.75",
+      "weight": 0.0004980340066395916
+    },
+    {
+      "id": "IRM",
+      "name": "IRON MOUNTAIN INC",
+      "shares": "4007624.00",
+      "reportedValue": "418235640.64",
+      "weight": 0.0004940334701981966
+    },
+    {
+      "id": "ILMN",
+      "name": "ILLUMINA",
+      "shares": "2032809.00",
+      "reportedValue": "418230123.66",
+      "weight": 0.0004940269533629259
+    },
+    {
+      "id": "NTRS",
+      "name": "NORTHERN TRUST",
+      "shares": "2462827.00",
+      "reportedValue": "417079752.45",
+      "weight": 0.0004926680976708984
+    },
+    {
+      "id": "DG",
+      "name": "DOLLAR GENERAL CORP",
+      "shares": "2969448.00",
+      "reportedValue": "412278160.32",
+      "weight": 0.0004869963016976277
+    },
+    {
+      "id": "ARES",
+      "name": "ARES MANAGEMENT CLASS A",
+      "shares": "3014840.00",
+      "reportedValue": "411405066.40",
+      "weight": 0.0004859649749114971
+    },
+    {
+      "id": "AWK",
+      "name": "AMERICAN WATER WORKS",
+      "shares": "2675112.00",
+      "reportedValue": "411325221.12",
+      "weight": 0.0004858706590834701
+    },
+    {
+      "id": "HBAN",
+      "name": "HUNTINGTON BANCSHARES INC",
+      "shares": "27198093.00",
+      "reportedValue": "409059318.72",
+      "weight": 0.00048319410185824314
+    },
+    {
+      "id": "OTIS",
+      "name": "OTIS WORLDWIDE",
+      "shares": "5124435.00",
+      "reportedValue": "407392582.50",
+      "weight": 0.00048122529911008046
+    },
+    {
+      "id": "CPAY",
+      "name": "CORPAY",
+      "shares": "883857.00",
+      "reportedValue": "405071663.10",
+      "weight": 0.00047848375402444947
+    },
+    {
+      "id": "LH",
+      "name": "LABCORP HOLDINGS",
+      "shares": "1091716.00",
+      "reportedValue": "404393440.72",
+      "weight": 0.00047768261580618393
+    },
+    {
+      "id": "TDY",
+      "name": "TELEDYNE TECHNOLOGIES",
+      "shares": "624054.00",
+      "reportedValue": "402833097.54",
+      "weight": 0.00047583948795907867
+    },
+    {
+      "id": "STLD",
+      "name": "STEEL DYNAMICS INC",
+      "shares": "1813602.00",
+      "reportedValue": "402637780.02",
+      "weight": 0.00047560877258520846
+    },
+    {
+      "id": "CINF",
+      "name": "CINCINNATI FINANCIAL",
+      "shares": "2066038.00",
+      "reportedValue": "398993258.56",
+      "weight": 0.00047130374592286954
+    },
+    {
+      "id": "AXON",
+      "name": "AXON ENTERPRISE",
+      "shares": "1093537.00",
+      "reportedValue": "397478828.76",
+      "weight": 0.0004695148524456884
+    },
+    {
+      "id": "HPQ",
+      "name": "HP INC",
+      "shares": "12310989.00",
+      "reportedValue": "395798296.35",
+      "weight": 0.0004675297531915398
+    },
+    {
+      "id": "IR",
+      "name": "INGERSOLL RAND",
+      "shares": "4648427.00",
+      "reportedValue": "395627621.97",
+      "weight": 0.00046732814709193453
+    },
+    {
+      "id": "VLTO",
+      "name": "VERALTO",
+      "shares": "3281969.00",
+      "reportedValue": "394033198.14",
+      "weight": 0.00046544476207841385
+    },
+    {
+      "id": "ATO",
+      "name": "ATMOS ENERGY",
+      "shares": "2274840.00",
+      "reportedValue": "393911294.40",
+      "weight": 0.0004653007654366877
+    },
+    {
+      "id": "DGX",
+      "name": "QUEST DIAGNOSTICS INC",
+      "shares": "1485781.00",
+      "reportedValue": "391191279.49",
+      "weight": 0.00046208779582242475
+    },
+    {
+      "id": "LYV",
+      "name": "LIVE NATION ENTERTAINMENT",
+      "shares": "2132508.00",
+      "reportedValue": "388948134.12",
+      "weight": 0.0004594381199373081
+    },
+    {
+      "id": "DTE",
+      "name": "DTE ENERGY",
+      "shares": "2801266.00",
+      "reportedValue": "386294581.40",
+      "weight": 0.00045630365761217145
+    },
+    {
+      "id": "RJF",
+      "name": "RAYMOND JAMES",
+      "shares": "2330679.00",
+      "reportedValue": "384911636.85",
+      "weight": 0.0004546700787663259
+    },
+    {
+      "id": "CTSH",
+      "name": "COGNIZANT TECHNOLOGY SOLUTIONS CLA",
+      "shares": "6063842.00",
+      "reportedValue": "384568859.64",
+      "weight": 0.0004542651792357597
+    },
+    {
+      "id": "DLTR",
+      "name": "DOLLAR TREE INC",
+      "shares": "2587096.00",
+      "reportedValue": "384261368.88",
+      "weight": 0.00045390196120158116
+    },
+    {
+      "id": "TWLO",
+      "name": "TWILIO CLASS A",
+      "shares": "2067327.00",
+      "reportedValue": "383716564.47",
+      "weight": 0.0004532584206060458
+    },
+    {
+      "id": "EXPE",
+      "name": "EXPEDIA GROUP",
+      "shares": "1541167.00",
+      "reportedValue": "380082605.54",
+      "weight": 0.0004489658707458799
+    },
+    {
+      "id": "EME",
+      "name": "EMCOR GROUP",
+      "shares": "593909.00",
+      "reportedValue": "377114397.73",
+      "weight": 0.000445459727648176
+    },
+    {
+      "id": "CPRT",
+      "name": "COPART",
+      "shares": "11341226.00",
+      "reportedValue": "376528703.20",
+      "weight": 0.0004447678863199496
+    },
+    {
+      "id": "DOV",
+      "name": "DOVER",
+      "shares": "1812960.00",
+      "reportedValue": "374185879.20",
+      "weight": 0.0004420004668121036
+    },
+    {
+      "id": "PPG",
+      "name": "PPG INDUSTRIES",
+      "shares": "2992509.00",
+      "reportedValue": "373704523.92",
+      "weight": 0.00044143187438173894
+    },
+    {
+      "id": "VICI",
+      "name": "VICI PPTYS INC",
+      "shares": "14822239.00",
+      "reportedValue": "372334643.68",
+      "weight": 0.0004398137275215442
+    },
+    {
+      "id": "ULTA",
+      "name": "ULTA BEAUTY INC",
+      "shares": "578716.00",
+      "reportedValue": "371825030.00",
+      "weight": 0.0004392117553548355
+    },
+    {
+      "id": "DRI",
+      "name": "DARDEN RESTAURANTS",
+      "shares": "1528488.00",
+      "reportedValue": "371819990.88",
+      "weight": 0.00043920580298325727
+    },
+    {
+      "id": "EL",
+      "name": "ESTEE LAUDER INC CLASS A",
+      "shares": "3329009.00",
+      "reportedValue": "371750435.03",
+      "weight": 0.0004391236413628475
+    },
+    {
+      "id": "ES",
+      "name": "EVERSOURCE ENERGY",
+      "shares": "5070738.00",
+      "reportedValue": "370265288.76",
+      "weight": 0.00043736933853873324
+    },
+    {
+      "id": "HAL",
+      "name": "HALLIBURTON",
+      "shares": "11215379.00",
+      "reportedValue": "363266125.81",
+      "weight": 0.0004291017008133116
+    },
+    {
+      "id": "HSY",
+      "name": "HERSHEY FOODS",
+      "shares": "1969619.00",
+      "reportedValue": "359987264.63",
+      "weight": 0.000425228603904175
+    },
+    {
+      "id": "CHD",
+      "name": "CHURCH AND DWIGHT INC",
+      "shares": "3193244.00",
+      "reportedValue": "359623139.28",
+      "weight": 0.00042479848725994934
+    },
+    {
+      "id": "PPL",
+      "name": "PPL CORP",
+      "shares": "10130508.00",
+      "reportedValue": "358316067.96",
+      "weight": 0.00042325453232816015
+    },
+    {
+      "id": "VRSK",
+      "name": "VERISK ANALYTICS",
+      "shares": "1752219.00",
+      "reportedValue": "357032143.44",
+      "weight": 0.0004217379191454158
+    },
+    {
+      "id": "CNP",
+      "name": "CENTERPOINT ENERGY",
+      "shares": "8867338.00",
+      "reportedValue": "356289640.84",
+      "weight": 0.00042086085105158273
+    },
+    {
+      "id": "CASY",
+      "name": "CASEYS GENERAL STORES",
+      "shares": "498006.00",
+      "reportedValue": "356084250.12",
+      "weight": 0.00042061823688796713
+    },
+    {
+      "id": "CFG",
+      "name": "CITIZENS FINANCIAL GROUP INC",
+      "shares": "5669857.00",
+      "reportedValue": "354592856.78",
+      "weight": 0.00041885655482265294
+    },
+    {
+      "id": "VRSN",
+      "name": "VERISIGN",
+      "shares": "1093975.00",
+      "reportedValue": "350290795.00",
+      "weight": 0.0004137748202604618
+    },
+    {
+      "id": "EXPD",
+      "name": "EXPEDITORS INTERNATIONAL OF WASHIN",
+      "shares": "1749757.00",
+      "reportedValue": "349006531.22",
+      "weight": 0.00041225780633282914
+    },
+    {
+      "id": "ON",
+      "name": "ON SEMICONDUCTOR CORP",
+      "shares": "5240779.00",
+      "reportedValue": "347149200.96",
+      "weight": 0.00041006386773819435
+    },
+    {
+      "id": "FLEX",
+      "name": "FLEX LTD",
+      "shares": "4972641.00",
+      "reportedValue": "346941162.57",
+      "weight": 0.0004098181260611128
+    },
+    {
+      "id": "WST",
+      "name": "WEST PHARMACEUTICAL SERVICES",
+      "shares": "947419.00",
+      "reportedValue": "346916415.23",
+      "weight": 0.00040978889370243656
+    },
+    {
+      "id": "TPR",
+      "name": "TAPESTRY",
+      "shares": "2684218.00",
+      "reportedValue": "343633588.36",
+      "weight": 0.00040591111239196716
+    },
+    {
+      "id": "STE",
+      "name": "STERIS",
+      "shares": "1312628.00",
+      "reportedValue": "342858433.60",
+      "weight": 0.00040499547451032357
+    },
+    {
+      "id": "OMC",
+      "name": "OMNICOM GROUP INC",
+      "shares": "3693071.00",
+      "reportedValue": "340611938.33",
+      "weight": 0.0004023418416149453
+    },
+    {
+      "id": "PHM",
+      "name": "PULTEGROUP",
+      "shares": "2523479.00",
+      "reportedValue": "339382690.71",
+      "weight": 0.0004008898145554814
+    },
+    {
+      "id": "WSM",
+      "name": "WILLIAMS SONOMA",
+      "shares": "1584964.00",
+      "reportedValue": "337375437.04",
+      "weight": 0.00039851878157837623
+    },
+    {
+      "id": "JBL",
+      "name": "JABIL",
+      "shares": "1410655.00",
+      "reportedValue": "332787621.05",
+      "weight": 0.0003930995048981245
+    },
+    {
+      "id": "FE",
+      "name": "FIRSTENERGY CORP",
+      "shares": "7010408.00",
+      "reportedValue": "331872714.72",
+      "weight": 0.0003920187879405153
+    },
+    {
+      "id": "EIX",
+      "name": "EDISON INTERNATIONAL",
+      "shares": "5180114.00",
+      "reportedValue": "329092642.42",
+      "weight": 0.000388734876594105
+    },
+    {
+      "id": "RF",
+      "name": "REGIONS FINANCIAL",
+      "shares": "11468483.00",
+      "reportedValue": "322264372.30",
+      "weight": 0.0003806691030084963
+    },
+    {
+      "id": "COIN",
+      "name": "COINBASE GLOBAL CLASS A",
+      "shares": "2999195.00",
+      "reportedValue": "321033832.80",
+      "weight": 0.00037921554993857934
+    },
+    {
+      "id": "Q",
+      "name": "QNITY ELECTRONICS",
+      "shares": "2816165.00",
+      "reportedValue": "312369021.80",
+      "weight": 0.0003689803948466053
+    },
+    {
+      "id": "VTRS",
+      "name": "VIATRIS",
+      "shares": "15461965.00",
+      "reportedValue": "312331693.00",
+      "weight": 0.0003689363008603202
+    },
+    {
+      "id": "LUV",
+      "name": "SOUTHWEST AIRLINES",
+      "shares": "6585793.00",
+      "reportedValue": "310915287.53",
+      "weight": 0.0003672631968931857
+    },
+    {
+      "id": "KHC",
+      "name": "KRAFT HEINZ",
+      "shares": "11653208.00",
+      "reportedValue": "308693479.92",
+      "weight": 0.00036463872586053674
+    },
+    {
+      "id": "SW",
+      "name": "SMURFIT WESTROCK PLC",
+      "shares": "7061066.00",
+      "reportedValue": "307791866.94",
+      "weight": 0.00036357371143803675
+    },
+    {
+      "id": "HUBB",
+      "name": "HUBBELL INC",
+      "shares": "711316.00",
+      "reportedValue": "307637056.84",
+      "weight": 0.0003633908447392358
+    },
+    {
+      "id": "TROW",
+      "name": "T ROWE PRICE GROUP",
+      "shares": "2871633.00",
+      "reportedValue": "306029928.81",
+      "weight": 0.0003614924531136471
+    },
+    {
+      "id": "SYF",
+      "name": "SYNCHRONY FINANCIAL",
+      "shares": "4380063.00",
+      "reportedValue": "305596995.51",
+      "weight": 0.0003609810582926891
+    },
+    {
+      "id": "BRO",
+      "name": "BROWN & BROWN INC",
+      "shares": "3873769.00",
+      "reportedValue": "303626014.22",
+      "weight": 0.00035865287142438593
+    },
+    {
+      "id": "CMS",
+      "name": "CMS ENERGY",
+      "shares": "4221251.00",
+      "reportedValue": "303085821.80",
+      "weight": 0.00035801477866065357
+    },
+    {
+      "id": "CDW",
+      "name": "CDW",
+      "shares": "1683035.00",
+      "reportedValue": "301431568.50",
+      "weight": 0.0003560607211414636
+    },
+    {
+      "id": "XYL",
+      "name": "XYLEM INC",
+      "shares": "3143228.00",
+      "reportedValue": "301309836.08",
+      "weight": 0.0003559169268684643
+    },
+    {
+      "id": "PKG",
+      "name": "PACKAGING CORP OF AMERICA",
+      "shares": "1192003.00",
+      "reportedValue": "299466913.69",
+      "weight": 0.0003537400073160215
+    },
+    {
+      "id": "EFX",
+      "name": "EQUIFAX",
+      "shares": "1581482.00",
+      "reportedValue": "293285836.90",
+      "weight": 0.00034643871943091346
+    },
+    {
+      "id": "IFF",
+      "name": "INTERNATIONAL FLAVORS & FRAGRANCES",
+      "shares": "3434704.00",
+      "reportedValue": "292705474.88",
+      "weight": 0.0003457531770360255
+    },
+    {
+      "id": "NI",
+      "name": "NISOURCE",
+      "shares": "6455551.00",
+      "reportedValue": "291790905.20",
+      "weight": 0.0003446728577402882
+    },
+    {
+      "id": "FOXA",
+      "name": "FOX CLASS A",
+      "shares": "4432522.00",
+      "reportedValue": "290862093.64",
+      "weight": 0.00034357571547511724
+    },
+    {
+      "id": "PFG",
+      "name": "PRINCIPAL FINANCIAL GROUP INC",
+      "shares": "2622776.00",
+      "reportedValue": "290787175.12",
+      "weight": 0.00034348721929540124
+    },
+    {
+      "id": "GPN",
+      "name": "GLOBAL PAYMENTS INC",
+      "shares": "2992232.00",
+      "reportedValue": "290366193.28",
+      "weight": 0.0003429899419256693
+    },
+    {
+      "id": "DOW",
+      "name": "DOW",
+      "shares": "9723776.00",
+      "reportedValue": "290254713.60",
+      "weight": 0.0003428582585208721
+    },
+    {
+      "id": "PTC",
+      "name": "PTC",
+      "shares": "1460672.00",
+      "reportedValue": "287533283.20",
+      "weight": 0.0003396436168840248
+    },
+    {
+      "id": "BR",
+      "name": "BROADRIDGE FINANCIAL SOLUTIONS INC",
+      "shares": "1534867.00",
+      "reportedValue": "286697806.93",
+      "weight": 0.00033865672528314464
+    },
+    {
+      "id": "STZ",
+      "name": "CONSTELLATION BRANDS CLASS A",
+      "shares": "2022715.00",
+      "reportedValue": "285162360.70",
+      "weight": 0.00033684300651888805
+    },
+    {
+      "id": "DD",
+      "name": "DUPONT DE NEMOURS",
+      "shares": "1817785.00",
+      "reportedValue": "284810553.80",
+      "weight": 0.00033642744082634996
+    },
+    {
+      "id": "AMCR",
+      "name": "AMCOR PLC",
+      "shares": "6223820.00",
+      "reportedValue": "283557239.20",
+      "weight": 0.00033494698507145407
+    },
+    {
+      "id": "ZBH",
+      "name": "ZIMMER BIOMET HOLDINGS",
+      "shares": "2567728.00",
+      "reportedValue": "283554203.04",
+      "weight": 0.00033494339866103103
+    },
+    {
+      "id": "INCY",
+      "name": "INCYTE CORP",
+      "shares": "2292111.00",
+      "reportedValue": "281081571.93",
+      "weight": 0.0003320226467951115
+    },
+    {
+      "id": "TSCO",
+      "name": "TRACTOR SUPPLY",
+      "shares": "7014185.00",
+      "reportedValue": "280637541.85",
+      "weight": 0.0003314981440985955
+    },
+    {
+      "id": "BBY",
+      "name": "BEST BUY",
+      "shares": "2667031.00",
+      "reportedValue": "277851289.58",
+      "weight": 0.00032820693277167625
+    },
+    {
+      "id": "EXE",
+      "name": "EXPAND ENERGY",
+      "shares": "3116309.00",
+      "reportedValue": "272521222.05",
+      "weight": 0.0003219108845577862
+    },
+    {
+      "id": "EVRG",
+      "name": "EVERGY",
+      "shares": "3103253.00",
+      "reportedValue": "271969092.92",
+      "weight": 0.000321258691766005
+    },
+    {
+      "id": "FTV",
+      "name": "FORTIVE",
+      "shares": "4065550.00",
+      "reportedValue": "268448266.50",
+      "weight": 0.0003170997776869074
+    },
+    {
+      "id": "SWKS",
+      "name": "SKYWORKS SOLUTIONS",
+      "shares": "3074384.00",
+      "reportedValue": "266426117.44",
+      "weight": 0.00031471114979321306
+    },
+    {
+      "id": "NRG",
+      "name": "NRG ENERGY INC",
+      "shares": "2829763.00",
+      "reportedValue": "265516662.29",
+      "weight": 0.00031363687194578576
+    },
+    {
+      "id": "GIS",
+      "name": "GENERAL MILLS INC",
+      "shares": "7196879.00",
+      "reportedValue": "258008112.15",
+      "weight": 0.0003047675295909712
+    },
+    {
+      "id": "LNT",
+      "name": "ALLIANT ENERGY CORP",
+      "shares": "3490519.00",
+      "reportedValue": "255575801.18",
+      "weight": 0.00030189440517892576
+    },
+    {
+      "id": "SBAC",
+      "name": "SBA COMMUNICATIONS REIT CORP CLASS",
+      "shares": "1428352.00",
+      "reportedValue": "253718165.76",
+      "weight": 0.0002997001061194259
+    },
+    {
+      "id": "SNA",
+      "name": "SNAP ON INC",
+      "shares": "696322.00",
+      "reportedValue": "252750959.56",
+      "weight": 0.0002985576108632779
+    },
+    {
+      "id": "KEY",
+      "name": "KEYCORP",
+      "shares": "12210618.00",
+      "reportedValue": "250317669.00",
+      "weight": 0.0002956833293278311
+    },
+    {
+      "id": "L",
+      "name": "LOEWS",
+      "shares": "2229032.00",
+      "reportedValue": "248180422.88",
+      "weight": 0.000293158745063048
+    },
+    {
+      "id": "FFIV",
+      "name": "F5",
+      "shares": "762330.00",
+      "reportedValue": "246125863.80",
+      "weight": 0.0002907318334051453
+    },
+    {
+      "id": "IP",
+      "name": "INTERNATIONAL PAPER",
+      "shares": "7128758.00",
+      "reportedValue": "244445111.82",
+      "weight": 0.0002887464747878088
+    },
+    {
+      "id": "CF",
+      "name": "CF INDUSTRIES HOLDINGS INC",
+      "shares": "2037301.00",
+      "reportedValue": "243457469.50",
+      "weight": 0.00028757983972553254
+    },
+    {
+      "id": "ESS",
+      "name": "ESSEX PROPERTY TRUST REIT",
+      "shares": "864540.00",
+      "reportedValue": "242754186.60",
+      "weight": 0.0002867490992102422
+    },
+    {
+      "id": "WRB",
+      "name": "WR BERKLEY",
+      "shares": "3048243.00",
+      "reportedValue": "241756152.33",
+      "weight": 0.0002855701888404078
+    },
+    {
+      "id": "TSN",
+      "name": "TYSON FOODS INC CLASS A",
+      "shares": "3793494.00",
+      "reportedValue": "239748820.80",
+      "weight": 0.00028319906389255155
+    },
+    {
+      "id": "BALL",
+      "name": "BALL CORP",
+      "shares": "3563411.00",
+      "reportedValue": "238926707.55",
+      "weight": 0.00028222795712323865
+    },
+    {
+      "id": "KIM",
+      "name": "KIMCO REALTY REIT CORP",
+      "shares": "9029804.00",
+      "reportedValue": "235045798.12",
+      "weight": 0.00027764370134270814
+    },
+    {
+      "id": "CHTR",
+      "name": "CHARTER COMMUNICATIONS CLASS A",
+      "shares": "1505105.00",
+      "reportedValue": "231590506.35",
+      "weight": 0.00027356219891247957
+    },
+    {
+      "id": "MAS",
+      "name": "MASCO",
+      "shares": "2654323.00",
+      "reportedValue": "231536595.29",
+      "weight": 0.00027349851742418477
+    },
+    {
+      "id": "JBHT",
+      "name": "JB HUNT TRANSPORT SERVICES",
+      "shares": "998737.00",
+      "reportedValue": "231277527.09",
+      "weight": 0.0002731924976845276
+    },
+    {
+      "id": "HST",
+      "name": "HOST HOTELS & RESORTS REIT",
+      "shares": "9222951.00",
+      "reportedValue": "231219381.57",
+      "weight": 0.0002731238143150804
+    },
+    {
+      "id": "CHRW",
+      "name": "CH ROBINSON WORLDWIDE",
+      "shares": "1573055.00",
+      "reportedValue": "231207623.90",
+      "weight": 0.00027310992577487213
+    },
+    {
+      "id": "NDSN",
+      "name": "NORDSON",
+      "shares": "712633.00",
+      "reportedValue": "231014239.61",
+      "weight": 0.0002728814939948251
+    },
+    {
+      "id": "J",
+      "name": "JACOBS SOLUTIONS INC",
+      "shares": "1575554.00",
+      "reportedValue": "230928949.78",
+      "weight": 0.00027278074688818674
+    },
+    {
+      "id": "GPC",
+      "name": "GENUINE PARTS",
+      "shares": "1855813.00",
+      "reportedValue": "230120812.00",
+      "weight": 0.0002718261483961962
+    },
+    {
+      "id": "RVTY",
+      "name": "REVVITY",
+      "shares": "1502196.00",
+      "reportedValue": "227237188.92",
+      "weight": 0.000268419919518198
+    },
+    {
+      "id": "IEX",
+      "name": "IDEX",
+      "shares": "992453.00",
+      "reportedValue": "225703661.26",
+      "weight": 0.0002666084670308983
+    },
+    {
+      "id": "SWK",
+      "name": "STANLEY BLACK & DECKER",
+      "shares": "2033035.00",
+      "reportedValue": "225504242.20",
+      "weight": 0.0002663729067852801
+    },
+    {
+      "id": "LEN",
+      "name": "LENNAR A CLASS A",
+      "shares": "2606931.00",
+      "reportedValue": "224430689.79",
+      "weight": 0.00026510479194518575
+    },
+    {
+      "id": "LDOS",
+      "name": "LEIDOS HOLDINGS",
+      "shares": "1689373.00",
+      "reportedValue": "222625573.94",
+      "weight": 0.00026297253070097274
+    },
+    {
+      "id": "GEN",
+      "name": "GEN DIGITAL",
+      "shares": "7252220.00",
+      "reportedValue": "220975143.40",
+      "weight": 0.0002610229887495753
+    },
+    {
+      "id": "ALLE",
+      "name": "ALLEGION PLC",
+      "shares": "1144630.00",
+      "reportedValue": "219505695.10",
+      "weight": 0.00025928722887551254
+    },
+    {
+      "id": "APA",
+      "name": "APA",
+      "shares": "4716201.00",
+      "reportedValue": "217416866.10",
+      "weight": 0.0002568198364793468
+    },
+    {
+      "id": "CRL",
+      "name": "CHARLES RIVER LABORATORIES INTERNA",
+      "shares": "642758.00",
+      "reportedValue": "216860121.62",
+      "weight": 0.0002561621918868219
+    },
+    {
+      "id": "FSLR",
+      "name": "FIRST SOLAR",
+      "shares": "1446609.00",
+      "reportedValue": "216658629.93",
+      "weight": 0.00025592418338359036
+    },
+    {
+      "id": "TYL",
+      "name": "TYLER TECHNOLOGIES",
+      "shares": "512659.00",
+      "reportedValue": "216583047.73",
+      "weight": 0.00025583490324358586
+    },
+    {
+      "id": "AIZ",
+      "name": "ASSURANT",
+      "shares": "655563.00",
+      "reportedValue": "215142665.34",
+      "weight": 0.0002541334769628051
+    },
+    {
+      "id": "ZBRA",
+      "name": "ZEBRA TECHNOLOGIES CORP CLASS A",
+      "shares": "636747.00",
+      "reportedValue": "211081630.50",
+      "weight": 0.0002493364512202575
+    },
+    {
+      "id": "EG",
+      "name": "EVEREST GROUP",
+      "shares": "480267.00",
+      "reportedValue": "209396412.00",
+      "weight": 0.0002473458166049885
+    },
+    {
+      "id": "TPL",
+      "name": "TEXAS PACIFIC LAND",
+      "shares": "789229.00",
+      "reportedValue": "207969733.79",
+      "weight": 0.0002456605781450048
+    },
+    {
+      "id": "HAS",
+      "name": "HASBRO",
+      "shares": "1895330.00",
+      "reportedValue": "206761549.70",
+      "weight": 0.00024423343200866024
+    },
+    {
+      "id": "FICO",
+      "name": "FAIR ISAAC",
+      "shares": "290815.00",
+      "reportedValue": "206062784.55",
+      "weight": 0.0002434080280058359
+    },
+    {
+      "id": "NVR",
+      "name": "NVR",
+      "shares": "33943.00",
+      "reportedValue": "204825978.63",
+      "weight": 0.00024194707283787303
+    },
+    {
+      "id": "RL",
+      "name": "RALPH LAUREN CLASS A",
+      "shares": "507560.00",
+      "reportedValue": "202963092.80",
+      "weight": 0.00023974657182421088
+    },
+    {
+      "id": "WY",
+      "name": "WEYERHAEUSER REIT",
+      "shares": "9702175.00",
+      "reportedValue": "202096305.25",
+      "weight": 0.0002387226943263587
+    },
+    {
+      "id": "INVH",
+      "name": "INVITATION HOMES",
+      "shares": "7235186.00",
+      "reportedValue": "201499930.10",
+      "weight": 0.00023801823670423062
+    },
+    {
+      "id": "LYB",
+      "name": "LYONDELLBASELL INDUSTRIES CLASS A",
+      "shares": "3480003.00",
+      "reportedValue": "198638571.24",
+      "weight": 0.0002346383070432266
+    },
+    {
+      "id": "AVY",
+      "name": "AVERY DENNISON CORP",
+      "shares": "1020232.00",
+      "reportedValue": "196149804.32",
+      "weight": 0.0002316984950364818
+    },
+    {
+      "id": "FIS",
+      "name": "FIDELITY NATIONAL INFORMATION SERV",
+      "shares": "6942140.00",
+      "reportedValue": "195837769.40",
+      "weight": 0.00023132990929349077
+    },
+    {
+      "id": "FDXF",
+      "name": "FEDEX FREIGHT HOLDING COMPANY INC",
+      "shares": "1610078.00",
+      "reportedValue": "194932143.46",
+      "weight": 0.00023026015463280462
+    },
+    {
+      "id": "DOC",
+      "name": "HEALTHPEAK PROPERTIES INC",
+      "shares": "9282085.00",
+      "reportedValue": "194552501.60",
+      "weight": 0.00022981170938495034
+    },
+    {
+      "id": "BG",
+      "name": "BUNGE GLOBAL SA",
+      "shares": "2120582.00",
+      "reportedValue": "193821194.80",
+      "weight": 0.0002289478661323029
+    },
+    {
+      "id": "CSGP",
+      "name": "COSTAR GROUP",
+      "shares": "5454566.00",
+      "reportedValue": "190473444.72",
+      "weight": 0.00022499339542567486
+    },
+    {
+      "id": "TXT",
+      "name": "TEXTRON INC",
+      "shares": "2315275.00",
+      "reportedValue": "190153535.75",
+      "weight": 0.00022461550860006913
+    },
+    {
+      "id": "BAX",
+      "name": "BAXTER INTERNATIONAL",
+      "shares": "6959580.00",
+      "reportedValue": "186447148.20",
+      "weight": 0.00022023740371062474
+    },
+    {
+      "id": "RDDT",
+      "name": "REDDIT CLASS A",
+      "shares": "1966841.00",
+      "reportedValue": "184548691.03",
+      "weight": 0.00021799488467928984
+    },
+    {
+      "id": "MAA",
+      "name": "MID AMERICA APARTMENT COMMUNITIES",
+      "shares": "1561743.00",
+      "reportedValue": "183489185.07",
+      "weight": 0.00021674336196039027
+    },
+    {
+      "id": "SJM",
+      "name": "JM SMUCKER",
+      "shares": "1439168.00",
+      "reportedValue": "182572852.48",
+      "weight": 0.00021566096025832428
+    },
+    {
+      "id": "CLX",
+      "name": "CLOROX",
+      "shares": "1627346.00",
+      "reportedValue": "181058515.96",
+      "weight": 0.0002138721769664971
+    },
+    {
+      "id": "SMCI",
+      "name": "SUPER MICRO COMPUTER INC",
+      "shares": "7575526.00",
+      "reportedValue": "179994497.76",
+      "weight": 0.00021261532424372183
+    },
+    {
+      "id": "GDDY",
+      "name": "GODADDY CLASS A",
+      "shares": "1705006.00",
+      "reportedValue": "175734968.42",
+      "weight": 0.0002075838303757409
+    },
+    {
+      "id": "AKAM",
+      "name": "AKAMAI TECHNOLOGIES",
+      "shares": "1934541.00",
+      "reportedValue": "175308105.42",
+      "weight": 0.00020707960598953962
+    },
+    {
+      "id": "TRMB",
+      "name": "TRIMBLE INC",
+      "shares": "3138879.00",
+      "reportedValue": "175086670.62",
+      "weight": 0.00020681804003954253
+    },
+    {
+      "id": "JKHY",
+      "name": "JACK HENRY AND ASSOCIATES",
+      "shares": "956391.00",
+      "reportedValue": "174096635.69",
+      "weight": 0.00020564857874892447
+    },
+    {
+      "id": "GNRC",
+      "name": "GENERAC HOLDINGS",
+      "shares": "794243.00",
+      "reportedValue": "174074238.31",
+      "weight": 0.00020562212223903015
+    },
+    {
+      "id": "IVZ",
+      "name": "INVESCO LTD",
+      "shares": "5943228.00",
+      "reportedValue": "172294179.72",
+      "weight": 0.00020351945944102444
+    },
+    {
+      "id": "SOLV",
+      "name": "SOLVENTUM",
+      "shares": "1947819.00",
+      "reportedValue": "170044598.70",
+      "weight": 0.00020086218155791066
+    },
+    {
+      "id": "REG",
+      "name": "REGENCY CENTERS REIT CORP",
+      "shares": "2243648.00",
+      "reportedValue": "170023645.44",
+      "weight": 0.00020083743088928298
+    },
+    {
+      "id": "MKC",
+      "name": "MCCORMICK & CO NON-VOTING",
+      "shares": "3418145.00",
+      "reportedValue": "169745080.70",
+      "weight": 0.00020050838120579242
+    },
+    {
+      "id": "PNW",
+      "name": "PINNACLE WEST",
+      "shares": "1630245.00",
+      "reportedValue": "167458766.40",
+      "weight": 0.0001978077127838848
+    },
+    {
+      "id": "ECHO",
+      "name": "ECHOSTAR CLASS A",
+      "shares": "1863702.00",
+      "reportedValue": "165440826.54",
+      "weight": 0.0001954240569334137
+    },
+    {
+      "id": "COO",
+      "name": "COOPER",
+      "shares": "2624540.00",
+      "reportedValue": "163456351.20",
+      "weight": 0.00019307993045666793
+    },
+    {
+      "id": "GL",
+      "name": "GLOBE LIFE",
+      "shares": "1034915.00",
+      "reportedValue": "162698987.15",
+      "weight": 0.00019218530753727182
+    },
+    {
+      "id": "HII",
+      "name": "HUNTINGTON INGALLS INDUSTRIES",
+      "shares": "530804.00",
+      "reportedValue": "161619201.92",
+      "weight": 0.00019090983028853867
+    },
+    {
+      "id": "DPZ",
+      "name": "DOMINOS PIZZA",
+      "shares": "445278.00",
+      "reportedValue": "159543107.40",
+      "weight": 0.00018845748027215663
+    },
+    {
+      "id": "DECK",
+      "name": "DECKERS OUTDOOR",
+      "shares": "1833456.00",
+      "reportedValue": "159400664.64",
+      "weight": 0.000188289222275493
+    },
+    {
+      "id": "IT",
+      "name": "GARTNER",
+      "shares": "850290.00",
+      "reportedValue": "158630102.40",
+      "weight": 0.00018737900922705849
+    },
+    {
+      "id": "PNR",
+      "name": "PENTAIR",
+      "shares": "2146231.00",
+      "reportedValue": "157554817.71",
+      "weight": 0.0001861088481617825
+    },
+    {
+      "id": "TKO",
+      "name": "TKO GROUP HOLDINGS INC CLASS A",
+      "shares": "806082.00",
+      "reportedValue": "156138083.40",
+      "weight": 0.00018443535575820083
+    },
+    {
+      "id": "ROL",
+      "name": "ROLLINS INC",
+      "shares": "4016832.00",
+      "reportedValue": "154125843.84",
+      "weight": 0.00018205843328651558
+    },
+    {
+      "id": "FDS",
+      "name": "FACTSET RESEARCH SYSTEMS",
+      "shares": "478460.00",
+      "reportedValue": "154044981.60",
+      "weight": 0.0001819629161924342
+    },
+    {
+      "id": "TECH",
+      "name": "BIO TECHNE",
+      "shares": "2107765.00",
+      "reportedValue": "153487447.30",
+      "weight": 0.00018130433863897168
+    },
+    {
+      "id": "LULU",
+      "name": "LULULEMON ATHLETICA",
+      "shares": "1404676.00",
+      "reportedValue": "151719054.76",
+      "weight": 0.00017921545615666597
+    },
+    {
+      "id": "LII",
+      "name": "LENNOX INTERNATIONAL",
+      "shares": "423300.00",
+      "reportedValue": "148171932.00",
+      "weight": 0.00017502547998997624
+    },
+    {
+      "id": "ALGN",
+      "name": "ALIGN TECHNOLOGY",
+      "shares": "889320.00",
+      "reportedValue": "147600440.40",
+      "weight": 0.0001743504156221833
+    },
+    {
+      "id": "UDR",
+      "name": "UDR REIT",
+      "shares": "3936245.00",
+      "reportedValue": "144735728.65",
+      "weight": 0.00017096652541903284
+    },
+    {
+      "id": "AES",
+      "name": "AES",
+      "shares": "9599808.00",
+      "reportedValue": "144285114.24",
+      "weight": 0.00017043424509889334
+    },
+    {
+      "id": "LVS",
+      "name": "LAS VEGAS SANDS",
+      "shares": "3488855.00",
+      "reportedValue": "143566383.25",
+      "weight": 0.00016958525679989202
+    },
+    {
+      "id": "BXP",
+      "name": "BXP",
+      "shares": "2146539.00",
+      "reportedValue": "137893665.36",
+      "weight": 0.00016288445889475991
+    },
+    {
+      "id": "BEN",
+      "name": "FRANKLIN TEMPLETON",
+      "shares": "3969063.00",
+      "reportedValue": "135662573.34",
+      "weight": 0.00016024902081663385
+    },
+    {
+      "id": "UHS",
+      "name": "UNIVERSAL HEALTH SERVICES CLASS B",
+      "shares": "696122.00",
+      "reportedValue": "134323701.12",
+      "weight": 0.0001586675016328876
+    },
+    {
+      "id": "CPT",
+      "name": "CAMDEN PROPERTY TRUST REIT",
+      "shares": "1353510.00",
+      "reportedValue": "133929814.50",
+      "weight": 0.0001582022300136505
+    },
+    {
+      "id": "ALB",
+      "name": "ALBEMARLE CORP",
+      "shares": "1588680.00",
+      "reportedValue": "131749232.40",
+      "weight": 0.00015562645588721168
+    },
+    {
+      "id": "PODD",
+      "name": "INSULET",
+      "shares": "933254.00",
+      "reportedValue": "129628980.60",
+      "weight": 0.00015312194586304185
+    },
+    {
+      "id": "NWSA",
+      "name": "NEWS CLASS A",
+      "shares": "4853708.00",
+      "reportedValue": "127652520.40",
+      "weight": 0.0001507872871289836
+    },
+    {
+      "id": "FRT",
+      "name": "FEDERAL REALTY INVESTMENT TRUST RE",
+      "shares": "1076406.00",
+      "reportedValue": "123237722.94",
+      "weight": 0.0001455723855341591
+    },
+    {
+      "id": "HSIC",
+      "name": "HENRY SCHEIN",
+      "shares": "1288741.00",
+      "reportedValue": "115020134.25",
+      "weight": 0.0001358655039040576
+    },
+    {
+      "id": "FOX",
+      "name": "FOX CLASS B",
+      "shares": "1810100.00",
+      "reportedValue": "106560587.00",
+      "weight": 0.00012587281299462723
+    },
+    {
+      "id": "APTV",
+      "name": "APTIV PLC",
+      "shares": "2796448.00",
+      "reportedValue": "106516704.32",
+      "weight": 0.00012582097735324379
+    },
+    {
+      "id": "NCLH",
+      "name": "NORWEGIAN CRUISE LINE HOLDINGS",
+      "shares": "6181503.00",
+      "reportedValue": "104900105.91",
+      "weight": 0.0001239113990083972
+    },
+    {
+      "id": "AOS",
+      "name": "A O SMITH",
+      "shares": "1479395.00",
+      "reportedValue": "99711223.00",
+      "weight": 0.00011778212263549725
+    },
+    {
+      "id": "ERIE",
+      "name": "ERIE INDEMNITY CLASS A",
+      "shares": "347677.00",
+      "reportedValue": "97471246.95",
+      "weight": 0.00011513619045370386
+    },
+    {
+      "id": "ARE",
+      "name": "ALEXANDRIA REAL ESTATE EQUITIES RE",
+      "shares": "2112542.00",
+      "reportedValue": "91620946.54",
+      "weight": 0.00010822562633049459
+    },
+    {
+      "id": "MOS",
+      "name": "MOSAIC",
+      "shares": "4279361.00",
+      "reportedValue": "90037755.44",
+      "weight": 0.00010635550978107038
+    },
+    {
+      "id": "HRL",
+      "name": "HORMEL FOODS CORP",
+      "shares": "3925361.00",
+      "reportedValue": "89184201.92",
+      "weight": 0.00010534726474762414
+    },
+    {
+      "id": "WYNN",
+      "name": "WYNN RESORTS",
+      "shares": "981544.00",
+      "reportedValue": "87740218.16",
+      "weight": 0.00010364158441208171
+    },
+    {
+      "id": "MGM",
+      "name": "MGM RESORTS INTERNATIONAL",
+      "shares": "2367118.00",
+      "reportedValue": "83535594.22",
+      "weight": 0.00009867494657897412
+    },
+    {
+      "id": "DVA",
+      "name": "DAVITA INC",
+      "shares": "454928.00",
+      "reportedValue": "74831106.72",
+      "weight": 0.00008839292432151817
+    },
+    {
+      "id": "BF B",
+      "name": "BROWN FORMAN CLASS B",
+      "shares": "2381244.00",
+      "reportedValue": "69722824.32",
+      "weight": 0.0000823588558787557
+    },
+    {
+      "id": "SKYD",
+      "name": "SKYDANCE SHS CLASS B",
+      "shares": "7324335.00",
+      "reportedValue": "48487097.70",
+      "weight": 0.00005727452854069132
+    },
+    {
+      "id": "NWS",
+      "name": "NEWS CLASS B",
+      "shares": "1601615.00",
+      "reportedValue": "46847238.75",
+      "weight": 0.00005533747409343198
+    },
+    {
+      "id": "HOLX",
+      "name": "HOLOGIC INC",
+      "shares": "2843388.00",
+      "reportedValue": "28433.88",
+      "weight": 3.358701899748048e-8
+    },
+    {
+      "id": "SKYD WS",
+      "name": "SKYDANCE EQUITY WARRANTS EXP TH OC",
+      "shares": "5.00",
+      "reportedValue": "14.60",
+      "weight": 1.7245992364152027e-11
+    }
+  ],
+  "excludedRows": 4
+}

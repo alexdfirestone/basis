@@ -1,0 +1,42 @@
+# Dependencies and generated build outputs
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local state, credentials and reports
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.log
+artifacts/
+tmp/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Historical research workspaces are not part of the source release
+experiments/
+research-tests/
+research-scripts/
+test/oracles/
+research-agent/node_modules/
+research-agent/artifacts/
+
+# Downloaded third-party source documents need separate redistribution review.
+# Some local research gates hash-bind them; do not delete or rewrite those gates.
+data/raw/
+data/historical-research/raw/
+data/incremental-history/raw/
+data/reference-books/raw/
+data/global-reference/raw/
+data/cash-security-reference/*.pdf
+data/cash-security-reference/*.html
+
+# Local build coordination
+.build-*

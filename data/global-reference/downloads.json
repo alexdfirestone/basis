@@ -1,0 +1,87 @@
+[
+  {
+    "id": "ecb-eurofxref-history",
+    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+    "resolvedUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+    "file": "data/global-reference/raw/ecb-eurofxref-hist.zip",
+    "sha256": "a38f07dbc8fe467f8be0b93a5518e07193dbe2f1f7846f17af242e1355d99401",
+    "bytes": 644269,
+    "retrievedAt": "2026-12-02T04:09:43.016550+00:00",
+    "kind": "central-bank-observed-reference-rate",
+    "license": "ECB statistical data may be reused subject to source acknowledgement; reference rates are informational, not execution prices.",
+    "termsUrl": "https://www.ecb.europa.eu/services/disclaimer/html/index.en.html",
+    "contentType": "application/zip"
+  },
+  {
+    "id": "iso4217-six-list-one",
+    "url": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+    "resolvedUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+    "file": "data/global-reference/raw/iso4217-list-one.xml",
+    "sha256": "33139b438657d1cee116ba737807ea71d19d6de4b90f799a09c56f0cc6a1b0ff",
+    "bytes": 47491,
+    "retrievedAt": "2026-12-02T04:09:43.790914+00:00",
+    "kind": "standards-maintenance-agency-reference-data",
+    "license": "Publicly downloadable ISO 4217 maintenance list; no general redistribution license established. Publisher rights retained.",
+    "termsUrl": "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html",
+    "contentType": "application/xml"
+  },
+  {
+    "id": "govuk-bank-holidays",
+    "url": "https://www.gov.uk/bank-holidays.json",
+    "resolvedUrl": "https://www.gov.uk/bank-holidays.json",
+    "file": "data/global-reference/raw/govuk-bank-holidays.json",
+    "sha256": "d699abfad684b428392302cd9f3fd32f3550ff11ede9e6870954e5ea9046dd2c",
+    "bytes": 20070,
+    "retrievedAt": "2026-12-02T04:09:44.198821+00:00",
+    "kind": "government-calendar-reference-data",
+    "license": "Crown copyright; Open Government Licence v3.0 except exempt content; attribute GOV.UK.",
+    "termsUrl": "https://www.gov.uk/help/terms-conditions",
+    "contentType": "application/json; charset=utf-8"
+  },
+  {
+    "id": "isda-actual-actual-1999",
+    "url": "https://www.isda.org/a/pIJEE/The-Actual-Actual-Day-Count-Fraction-1999.pdf",
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden",
+    "retrievedAt": "2026-12-02T04:09:44.742396+00:00",
+    "kind": "industry-body-published-calculation-examples",
+    "license": "Freely accessible research paper; no open redistribution license established. Publisher rights retained.",
+    "termsUrl": "https://www.isda.org/book/actualactual-day-count-fraction/"
+  },
+  {
+    "id": "dmo-gilt-conventions-1998",
+    "url": "https://www.dmo.gov.uk/media/cp1linix/convention_changes.pdf",
+    "resolvedUrl": "https://www.dmo.gov.uk/media/cp1linix/convention_changes.pdf",
+    "file": "data/global-reference/raw/dmo-gilt-conventions-1998.pdf",
+    "sha256": "2b791b3f57cea6ddda48f63bb2d88bc73df6eb5cd08ee7aec1e8b3e16bec869c",
+    "bytes": 56294,
+    "retrievedAt": "2026-12-02T04:09:45.524275+00:00",
+    "kind": "government-published-calculation-conventions",
+    "license": "UK government/Bank of England publication; retain attribution; source-specific reuse terms not independently confirmed.",
+    "termsUrl": "https://www.dmo.gov.uk/publications/gilt-market/formulae-and-examples/",
+    "contentType": "application/pdf"
+  },
+  {
+    "id": "ibkr-execution-20101110",
+    "url": "https://www.interactivebrokers.co.uk/images/common/Statements/sample_html_ib_execution.htm",
+    "resolvedUrl": "https://www.interactivebrokers.co.uk/images/common/Statements/sample_html_ib_execution.htm",
+    "file": "data/global-reference/raw/ibkr-execution-20101110.html",
+    "sha256": "be146f9ca2a9e9c175a1c0186c5a3d06835783179b8aa28d56bada68478295fa",
+    "bytes": 69924,
+    "retrievedAt": "2026-12-02T04:09:45.941303+00:00",
+    "kind": "broker-published-sample-statement",
+    "license": "Publisher copyright retained; no open-data redistribution license established; local research evidence only.",
+    "termsUrl": "https://www.interactivebrokers.co.uk/images/common/Statements/sample_html_ib_execution.htm",
+    "contentType": "text/html"
+  },
+  {
+    "id": "ibkr-individual-20170918",
+    "url": "https://www.interactivebrokers.co.uk/images/common/Statements/sample_default_individual_daily.html",
+    "file": "data/global-reference/raw/ibkr-individual-20170918.html",
+    "sha256": "c940b3e8aeed0e40ca80c9deeec4bdbcab70b1f2cc2f5ac6122203f0e797e318",
+    "bytes": 298882,
+    "retrievedAt": "2026-12-02T04:10:54.129320+00:00",
+    "kind": "broker-published-sample-statement",
+    "license": "Publisher copyright retained; no open-data redistribution license established; local research evidence only."
+  }
+]

@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "startedAt": "2026-12-05T17:06:39.807Z",
+  "completedAt": "2026-12-05T17:06:46.096Z",
+  "command": [
+    "node",
+    "dist/src/benchmark-workflow.js",
+    "--output",
+    "artifacts/benchmark/release-001/workflow.json"
+  ],
+  "source": {
+    "gitRevision": null,
+    "gitDirty": null,
+    "sourceSha256": "04cc71c0c0b0f696afa9a31dadf96ad63990839200d10d99cb61df86b7197b67",
+    "hashedFiles": 193,
+    "hashScope": "Sorted relative paths and bytes of src/**/*.ts, package-lock.json and tsconfig.json, separated by NUL bytes"
+  },
+  "runtime": {
+    "node": "v24.22.3",
+    "platform": "linux",
+    "arch": "x64",
+    "cpuModel": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "logicalCpus": 5,
+    "hostMemoryMiB": 18007.88671875
+  },
+  "methodology": {
+    "scope": "Small synthetic import-to-report smoke benchmark; not a capacity, Pareto-frontier or statistical qualification",
+    "transport": "Loopback HTTP; client and server in one Node worker per profile; no parallel profile execution",
+    "timing": "End-to-end wall and worker CPU include request serialization, server work, response transfer and client JSON parsing; assertions are outside phase timers",
+    "cold": "First report after closing/reopening SQLite and recreating the API service; OS pages, filesystem caches and process JIT are not reset",
+    "warm": "7 identical requests after the cold report; observed min/median/max, no confidence intervals",
+    "report": "POST /v1/reports/bundle at 2025-03-31, pinned ledger head, supplied closing prices, includeJournals=false; this is not the historical-return report",
+    "memory": "Per-profile fresh-process maximum RSS, including imports, client, server, fixture replication and all phases; not report-only RAM. Host memory/CPU metadata may exceed container limits.",
+    "data": "Deterministic replicas of the original synthetic fixture; no expected output is loaded as import state, no real custodian or firm-volume claim",
+    "qualification": "Run npm test and npm run qualify before collecting performance evidence; this benchmark does not rerun full daily qualification",
+    "requestLimitBytes": 8000000
+  },
+  "results": [
+    {
+      "profile": "1-copies-shared",
+      "copies": 1,
+      "shape": "shared",
+      "status": "passed",
+      "workload": {
+        "portfolios": 4,
+        "instruments": 3,
+        "openingEvents": 4,
+        "activityEvents": 64,
+        "totalEvents": 68,
+        "openingLots": 20,
+        "importedLotIdentities": 28,
+        "closingOpenLots": 24,
+        "closingHoldings": 12,
+        "disposalLotRows": 14,
+        "asOf": "2025-03-31",
+        "validateRequestBytes": 28696,
+        "commitRequestBytes": 28900,
+        "reportResponseBytes": 39220
+      },
+      "verification": {
+        "cashPerPortfolio": "29666.00",
+        "navPerPortfolio": "50000.50",
+        "quantitiesPerPortfolio": {
+          "EQ": "145",
+          "FUND": "101",
+          "BOND": "100"
+        },
+        "checkedReports": 9,
+        "reportDigest": "66d44250ea07aa869264641a6b904ae01df9569ee300c5812379966f5b1e53d0",
+        "auditHead": "72:2f16d09982f51281b5968d10da7165af46549f5f2110e42b56ff5eda1323512b",
+        "scope": "Every closing cash, NAV and holding quantity; stable complete report digest before/after reopen and on warm repeats. Full daily lot/income/return qualification is a separate command."
+      },
+      "fixtureInputSha256": {
+        "instruments.json": "d0b6c86e2508249ddc3fa41755121ab7e9e41c5d67e44fbf0525be2c76a1efe0",
+        "opening.json": "65040bbc00671deba5a0c031b736a99a33a635f1c0274de52ba27d849b793415",
+        "activity.json": "f2df4c56928b8f779f697336f1dbb14c54a7c0057b87a3f631f457d72d3dfca6",
+        "prices.csv": "6551cce750aac1bdac54be5b6e4dc32b5a6b52f1b7731785cdf31757b83456b6"
+      },
+      "measurements": {
+        "validate": {
+          "wallMs": 95.59015599999998,
+          "cpuUserMs": 122.584,
+          "cpuSystemMs": 16.757,
+          "cpuTotalMs": 139.341,
+          "rssAfterMiB": 75.390625
+        },
+        "commit": {
+          "wallMs": 29.056269999999984,
+          "cpuUserMs": 27.611,
+          "cpuSystemMs": 16.25,
+          "cpuTotalMs": 43.861,
+          "rssAfterMiB": 80.015625
+        },
+        "afterCommitReport": {
+          "wallMs": 21.456244000000027,
+          "cpuUserMs": 46.155,
+          "cpuSystemMs": 2.357,
+          "cpuTotalMs": 48.512,
+          "rssAfterMiB": 87.609375
+        },
+        "reopen": {
+          "wallMs": 6.46600600000005,
+          "cpuUserMs": 14.914,
+          "cpuSystemMs": 0,
+          "cpuTotalMs": 14.914,
+          "rssAfterMiB": 90.859375
+        },
+        "coldReport": {
+          "wallMs": 17.740500999999995,
+          "cpuUserMs": 36.312,
+          "cpuSystemMs": 1.853,
+          "cpuTotalMs": 38.165,
+          "rssAfterMiB": 94.1640625
+        },
+        "warmReports": {
+          "samples": [
+            {
+              "wallMs": 6.566858000000025,
+              "cpuUserMs": 15.429,
+              "cpuSystemMs": 0,
+              "cpuTotalMs": 15.429,
+              "rssAfterMiB": 96.0390625
+            },
+            {
+              "wallMs": 3.400320000000022,
+              "cpuUserMs": 7.733,
+              "cpuSystemMs": 0,
+              "cpuTotalMs": 7.733,
+              "rssAfterMiB": 96.6640625
+            },
+            {
+              "wallMs": 3.6980570000000057,
+              "cpuUserMs": 8.288,
+              "cpuSystemMs": 0,
+              "cpuTotalMs": 8.288,
+              "rssAfterMiB": 96.7890625
+            },
+            {
+              "wallMs": 3.448360999999977,
+              "cpuUserMs": 6.802,
+              "cpuSystemMs": 2.296,
+              "cpuTotalMs": 9.098,
+              "rssAfterMiB": 98.1640625
+            },
+            {
+              "wallMs": 3.2339359999999715,
+              "cpuUserMs": 7.91,
+              "cpuSystemMs": 0.041,
+              "cpuTotalMs": 7.951,
+              "rssAfterMiB": 98.5390625
+            },
+            {
+              "wallMs": 3.674250000000029,
+              "cpuUserMs": 5.266,
+              "cpuSystemMs": 0.255,
+              "cpuTotalMs": 5.521,
+              "rssAfterMiB": 98.9140625
+            },
+            {
+              "wallMs": 3.119146999999998,
+              "cpuUserMs": 3.003,
+              "cpuSystemMs": 0.597,
+              "cpuTotalMs": 3.6,
+              "rssAfterMiB": 99.0390625
+            }
+          ],
+          "wallMs": {
+            "min": 3.119146999999998,
+            "median": 3.448360999999977,
+            "max": 6.566858000000025
+          },
+          "cpuTotalMs": {
+            "min": 3.6,
+            "median": 7.951,
+            "max": 15.429
+          }
+        },
+        "processPeakRssMiB": 100.640625
+      }
+    },
+    {
+      "profile": "10-copies-shared",
+      "copies": 10,
+      "shape": "shared",
+      "status": "passed",
+      "workload": {
+        "portfolios": 40,
+        "instruments": 3,
+        "openingEvents": 40,
+        "activityEvents": 640,
+        "totalEvents": 680,
+        "openingLots": 200,
+        "importedLotIdentities": 280,
+        "closingOpenLots": 240,
+        "closingHoldings": 120,
+        "disposalLotRows": 140,
+        "asOf": "2025-03-31",
+        "validateRequestBytes": 279296,
+        "commitRequestBytes": 279501,
+        "reportResponseBytes": 384104
+      },
+      "verification": {
+        "cashPerPortfolio": "29666.00",
+        "navPerPortfolio": "50000.50",
+        "quantitiesPerPortfolio": {
+          "EQ": "145",
+          "FUND": "101",
+          "BOND": "100"
+        },
+        "checkedReports": 9,
+        "reportDigest": "930d7685186b160202743d694277f78c83472a6dfab6ae575a24bb66b46ec3ca",
+        "auditHead": "684:e701111717d96c8265c36e13ff1d312c0636a2eba6ba0be188d1bce33b110a87",
+        "scope": "Every closing cash, NAV and holding quantity; stable complete report digest before/after reopen and on warm repeats. Full daily lot/income/return qualification is a separate command."
+      },
+      "fixtureInputSha256": {
+        "instruments.json": "d0b6c86e2508249ddc3fa41755121ab7e9e41c5d67e44fbf0525be2c76a1efe0",
+        "opening.json": "65040bbc00671deba5a0c031b736a99a33a635f1c0274de52ba27d849b793415",
+        "activity.json": "f2df4c56928b8f779f697336f1dbb14c54a7c0057b87a3f631f457d72d3dfca6",
+        "prices.csv": "6551cce750aac1bdac54be5b6e4dc32b5a6b52f1b7731785cdf31757b83456b6"
+      },
+      "measurements": {
+        "validate": {
+          "wallMs": 192.072292,
+          "cpuUserMs": 268.99,
+          "cpuSystemMs": 46.385,
+          "cpuTotalMs": 315.375,
+          "rssAfterMiB": 99.46484375
+        },
+        "commit": {
+          "wallMs": 94.05317100000002,
+          "cpuUserMs": 135.099,
+          "cpuSystemMs": 24.285,
+          "cpuTotalMs": 159.384,
+          "rssAfterMiB": 112.18359375
+        },
+        "afterCommitReport": {
+          "wallMs": 73.3279,
+          "cpuUserMs": 138.157,
+          "cpuSystemMs": 32.325,
+          "cpuTotalMs": 170.482,
+          "rssAfterMiB": 125.8046875
+        },
+        "reopen": {
+          "wallMs": 24.646599000000037,
+          "cpuUserMs": 20.534,
+          "cpuSystemMs": 5.199,
+          "cpuTotalMs": 25.733,
+          "rssAfterMiB": 126.8671875
+        },
+        "coldReport": {
+          "wallMs": 53.955152,
+          "cpuUserMs": 114.853,
+          "cpuSystemMs": 8.792,
+          "cpuTotalMs": 123.645,
+          "rssAfterMiB": 136.8671875
+        },
+        "warmReports": {
+          "samples": [
+            {
+              "wallMs": 14.654409999999984,
+              "cpuUserMs": 11.737,
+              "cpuSystemMs": 4.322,
+              "cpuTotalMs": 16.059,
+              "rssAfterMiB": 137.9921875
+            },
+            {
+              "wallMs": 12.640288000000055,
+              "cpuUserMs": 13.815,
+              "cpuSystemMs": 0,
+              "cpuTotalMs": 13.815,
+              "rssAfterMiB": 137.046875
+            },
+            {
+              "wallMs": 11.824356999999964,
+              "cpuUserMs": 12.802,
+              "cpuSystemMs": 0,
+              "cpuTotalMs": 12.802,
+              "rssAfterMiB": 138.296875
+            },
+            {
+              "wallMs": 13.004992000000016,
+              "cpuUserMs": 6.694,
+              "cpuSystemMs": 8.522,
+              "cpuTotalMs": 15.216,
+              "rssAfterMiB": 137.37109375
+            },
+            {
+              "wallMs": 11.656916000000024,
+              "cpuUserMs": 9.381,
+              "cpuSystemMs": 4.523,
+              "cpuTotalMs": 13.904,
+              "rssAfterMiB": 138.87109375
+            },
+            {
+              "wallMs": 11.516498999999953,
+              "cpuUserMs": 9.448,
+              "cpuSystemMs": 3.684,
+              "cpuTotalMs": 13.132,
+              "rssAfterMiB": 140.12109375
+            },
+            {
+              "wallMs": 12.933261000000016,
+              "cpuUserMs": 20.255,
+              "cpuSystemMs": 0.588,
+              "cpuTotalMs": 20.843,
+              "rssAfterMiB": 139.48828125
+            }
+          ],
+          "wallMs": {
+            "min": 11.516498999999953,
+            "median": 12.640288000000055,
+            "max": 14.654409999999984
+          },
+          "cpuTotalMs": {
+            "min": 12.802,
+            "median": 13.904,
+            "max": 20.843
+          }
+        },
+        "processPeakRssMiB": 141.99609375
+      }
+    },
+    {
+      "profile": "50-copies-shared",
+      "copies": 50,
+      "shape": "shared",
+      "status": "passed",
+      "workload": {
+        "portfolios": 200,
+        "instruments": 3,
+        "openingEvents": 200,
+        "activityEvents": 3200,
+        "totalEvents": 3400,
+        "openingLots": 1000,
+        "importedLotIdentities": 1400,
+        "closingOpenLots": 1200,
+        "closingHoldings": 600,
+        "disposalLotRows": 700,
+        "asOf": "2025-03-31",
+        "validateRequestBytes": 1399616,
+        "commitRequestBytes": 1399821,
+        "reportResponseBytes": 1926351
+      },
+      "verification": {
+        "cashPerPortfolio": "29666.00",
+        "navPerPortfolio": "50000.50",
+        "quantitiesPerPortfolio": {
+          "EQ": "145",
+          "FUND": "101",
+          "BOND": "100"
+        },
+        "checkedReports": 9,
+        "reportDigest": "8cdc6e1ac170246f29e2b5b16ccd4fe027a6a756beb11188cd50403ff5631397",
+        "auditHead": "3404:821adfcdf871f195355c83397b2c4f41a70e902f08686ad9f54bd43844231efb",
+        "scope": "Every closing cash, NAV and holding quantity; stable complete report digest before/after reopen and on warm repeats. Full daily lot/income/return qualification is a separate command."
+      },
+      "fixtureInputSha256": {
+        "instruments.json": "d0b6c86e2508249ddc3fa41755121ab7e9e41c5d67e44fbf0525be2c76a1efe0",
+        "opening.json": "65040bbc00671deba5a0c031b736a99a33a635f1c0274de52ba27d849b793415",
+        "activity.json": "f2df4c56928b8f779f697336f1dbb14c54a7c0057b87a3f631f457d72d3dfca6",
+        "prices.csv": "6551cce750aac1bdac54be5b6e4dc32b5a6b52f1b7731785cdf31757b83456b6"
+      },
+      "measurements": {
+        "validate": {
+          "wallMs": 537.0516890000001,
+          "cpuUserMs": 725.445,
+          "cpuSystemMs": 160.888,
+          "cpuTotalMs": 886.333,
+          "rssAfterMiB": 161.81640625
+        },
+        "commit": {
+          "wallMs": 393.79643799999997,
+          "cpuUserMs": 452.343,
+          "cpuSystemMs": 101.767,
+          "cpuTotalMs": 554.11,
+          "rssAfterMiB": 187.5078125
+        },
+        "afterCommitReport": {
+          "wallMs": 294.9944110000001,
+          "cpuUserMs": 525.131,
+          "cpuSystemMs": 48.674,
+          "cpuTotalMs": 573.805,
+          "rssAfterMiB": 216.1171875
+        },
+        "reopen": {
+          "wallMs": 152.81483900000012,
+          "cpuUserMs": 186.894,
+          "cpuSystemMs": 26.767,
+          "cpuTotalMs": 213.661,
+          "rssAfterMiB": 241.5625
+        },
+        "coldReport": {
+          "wallMs": 311.9339889999999,
+          "cpuUserMs": 306.802,
+          "cpuSystemMs": 135.982,
+          "cpuTotalMs": 442.784,
+          "rssAfterMiB": 283.8125
+        },
+        "warmReports": {
+          "samples": [
+            {
+              "wallMs": 86.16438000000016,
+              "cpuUserMs": 42.506,
+              "cpuSystemMs": 47.855,
+              "cpuTotalMs": 90.361,
+              "rssAfterMiB": 294.4375
+            },
+            {
+              "wallMs": 65.40751499999988,
+              "cpuUserMs": 61.613,
+              "cpuSystemMs": 10.836,
+              "cpuTotalMs": 72.449,
+              "rssAfterMiB": 292.79296875
+            },
+            {
+              "wallMs": 53.7983320000003,
+              "cpuUserMs": 69.169,
+              "cpuSystemMs": 2.323,
+              "cpuTotalMs": 71.492,
+              "rssAfterMiB": 296.54296875
+            },
+            {
+              "wallMs": 51.44901200000004,
+              "cpuUserMs": 49.607,
+              "cpuSystemMs": 8.39,
+              "cpuTotalMs": 57.997,
+              "rssAfterMiB": 296.8671875
+            },
+            {
+              "wallMs": 56.990252000000055,
+              "cpuUserMs": 63.578,
+              "cpuSystemMs": 0,
+              "cpuTotalMs": 63.578,
+              "rssAfterMiB": 300.7421875
+            },
+            {
+              "wallMs": 58.466257999999925,
+              "cpuUserMs": 61.168,
+              "cpuSystemMs": 0.11,
+              "cpuTotalMs": 61.278,
+              "rssAfterMiB": 300.875
+            },
+            {
+              "wallMs": 44.1682679999999,
+              "cpuUserMs": 41.775,
+              "cpuSystemMs": 3.701,
+              "cpuTotalMs": 45.476,
+              "rssAfterMiB": 304.5
+            }
+          ],
+          "wallMs": {
+            "min": 44.1682679999999,
+            "median": 56.990252000000055,
+            "max": 86.16438000000016
+          },
+          "cpuTotalMs": {
+            "min": 45.476,
+            "median": 63.578,
+            "max": 90.361
+          }
+        },
+        "processPeakRssMiB": 308.1171875
+      }
+    },
+    {
+      "profile": "50-copies-wide",
+      "copies": 50,
+      "shape": "wide",
+      "status": "passed",
+      "workload": {
+        "portfolios": 200,
+        "instruments": 150,
+        "openingEvents": 200,
+        "activityEvents": 3200,
+        "totalEvents": 3400,
+        "openingLots": 1000,
+        "importedLotIdentities": 1400,
+        "closingOpenLots": 1200,
+        "closingHoldings": 600,
+        "disposalLotRows": 700,
+        "asOf": "2025-03-31",
+        "validateRequestBytes": 1460556,
+        "commitRequestBytes": 1460759,
+        "reportResponseBytes": 1956264
+      },
+      "verification": {
+        "cashPerPortfolio": "29666.00",
+        "navPerPortfolio": "50000.50",
+        "quantitiesPerPortfolio": {
+          "EQ": "145",
+          "FUND": "101",
+          "BOND": "100"
+        },
+        "checkedReports": 9,
+        "reportDigest": "daa14d3e838654703a350a2f37dd097d5c0aa3333e7e3138d0a97791b0b73f3e",
+        "auditHead": "3551:855cf9f510c9e2bbe575e29001d226c2c3f9c245088f12e20681a92569735f6f",
+        "scope": "Every closing cash, NAV and holding quantity; stable complete report digest before/after reopen and on warm repeats. Full daily lot/income/return qualification is a separate command."
+      },
+      "fixtureInputSha256": {
+        "instruments.json": "d0b6c86e2508249ddc3fa41755121ab7e9e41c5d67e44fbf0525be2c76a1efe0",
+        "opening.json": "65040bbc00671deba5a0c031b736a99a33a635f1c0274de52ba27d849b793415",
+        "activity.json": "f2df4c56928b8f779f697336f1dbb14c54a7c0057b87a3f631f457d72d3dfca6",
+        "prices.csv": "6551cce750aac1bdac54be5b6e4dc32b5a6b52f1b7731785cdf31757b83456b6"
+      },
+      "measurements": {
+        "validate": {
+          "wallMs": 572.208994,
+          "cpuUserMs": 835.515,
+          "cpuSystemMs": 131.289,
+          "cpuTotalMs": 966.804,
+          "rssAfterMiB": 169.796875
+        },
+        "commit": {
+          "wallMs": 475.48349199999996,
+          "cpuUserMs": 580.702,
+          "cpuSystemMs": 54.385,
+          "cpuTotalMs": 635.087,
+          "rssAfterMiB": 189.109375
+        },
+        "afterCommitReport": {
+          "wallMs": 288.1992110000001,
+          "cpuUserMs": 510.292,
+          "cpuSystemMs": 41.263,
+          "cpuTotalMs": 551.555,
+          "rssAfterMiB": 243.0390625
+        },
+        "reopen": {
+          "wallMs": 144.46386999999982,
+          "cpuUserMs": 181.576,
+          "cpuSystemMs": 6.865,
+          "cpuTotalMs": 188.441,
+          "rssAfterMiB": 248.015625
+        },
+        "coldReport": {
+          "wallMs": 231.01741900000002,
+          "cpuUserMs": 381.177,
+          "cpuSystemMs": 8.714,
+          "cpuTotalMs": 389.891,
+          "rssAfterMiB": 287.140625
+        },
+        "warmReports": {
+          "samples": [
+            {
+              "wallMs": 72.87235099999998,
+              "cpuUserMs": 55.045,
+              "cpuSystemMs": 20.794,
+              "cpuTotalMs": 75.839,
+              "rssAfterMiB": 297.640625
+            },
+            {
+              "wallMs": 60.31089699999984,
+              "cpuUserMs": 57.929,
+              "cpuSystemMs": 10.647,
+              "cpuTotalMs": 68.576,
+              "rssAfterMiB": 296.4453125
+            },
+            {
+              "wallMs": 53.86219099999971,
+              "cpuUserMs": 51.89,
+              "cpuSystemMs": 16.076,
+              "cpuTotalMs": 67.966,
+              "rssAfterMiB": 301.5703125
+            },
+            {
+              "wallMs": 71.31646200000023,
+              "cpuUserMs": 52.718,
+              "cpuSystemMs": 24.778,
+              "cpuTotalMs": 77.496,
+              "rssAfterMiB": 297.91796875
+            },
+            {
+              "wallMs": 47.243688999999904,
+              "cpuUserMs": 41.915,
+              "cpuSystemMs": 8.714,
+              "cpuTotalMs": 50.629,
+              "rssAfterMiB": 301.66796875
+            },
+            {
+              "wallMs": 51.29593599999998,
+              "cpuUserMs": 46.635,
+              "cpuSystemMs": 8.016,
+              "cpuTotalMs": 54.651,
+              "rssAfterMiB": 301.7734375
+            },
+            {
+              "wallMs": 47.16952300000003,
+              "cpuUserMs": 48.33,
+              "cpuSystemMs": 0,
+              "cpuTotalMs": 48.33,
+              "rssAfterMiB": 305.3984375
+            }
+          ],
+          "wallMs": {
+            "min": 47.16952300000003,
+            "median": 53.86219099999971,
+            "max": 72.87235099999998
+          },
+          "cpuTotalMs": {
+            "min": 48.33,
+            "median": 67.966,
+            "max": 77.496
+          }
+        },
+        "processPeakRssMiB": 309.16796875
+      }
+    }
+  ],
+  "publication": {
+    "rawArtifactSha256": "8ba3f6e5ff15cd416a07c48271ebbd7cb37a82f68010a2e4834b37833d8090e9",
+    "normalization": "Only executable and script path spellings in command were made relative for publication; all measurements are unchanged",
+    "environment": "Clean staged-file export; dependencies from a fresh npm ci installation"
+  }
+}

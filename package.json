@@ -1,0 +1,37 @@
+{
+  "name": "basis",
+  "version": "0.1.0",
+  "description": "Auditable TypeScript portfolio accounting with tax-lot reporting and reproducible reconciliation",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexdfirestone/basis.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alexdfirestone/basis/issues"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "test": "npm run build && node --test --test-concurrency=1 dist/test/*.test.js",
+    "test:workflow": "npm run build && node --test dist/test/import-workflow.test.js dist/test/import-api.test.js dist/test/opening-custody.test.js dist/test/history-opening-flow.test.js",
+    "qualify": "npm run build && node dist/src/validation/import-workflow.js --output artifacts/qualification/import-workflow.json",
+    "start": "node dist/src/api/server.js",
+    "benchmark:workflow": "npm run build && node dist/src/benchmark-workflow.js"
+  },
+  "dependencies": {
+    "decimal.js": "^10.6.0",
+    "fast-xml-parser": "^5.12.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "scope": "Independent fixed-scenario arithmetic review, not production engine qualification or real external reconciliation",
+  "method": "Closed-form daily states, manually derived lot allocations, exact Fraction return linking; no generator or production imports",
+  "checks_passed": 12171,
+  "days_checked": 90,
+  "method_books": 4,
+  "daily_lot_rows_checked": 1934,
+  "disposal_rows_checked": 14,
+  "closing_cash_cents": 2966600,
+  "closing_nav_cents": 5000050,
+  "closing_earned_income_cents": 24335,
+  "closing_linked_twr": "0.026046911439",
+  "anchors": [
+    {
+      "method": "FIFO",
+      "date": "2025-01-01",
+      "nav_cents": 4476490,
+      "cash_cents": 2000000,
+      "income_earned_cents": 165,
+      "equity_basis_cents": 1220000,
+      "realized_cents": 0,
+      "linked_twr": "0.000296078469"
+    },
+    {
+      "method": "FIFO",
+      "date": "2025-01-10",
+      "nav_cents": 4506863,
+      "cash_cents": 2000000,
+      "income_earned_cents": 1648,
+      "equity_basis_cents": 800000,
+      "realized_cents": 74550,
+      "linked_twr": "0.007083090791"
+    },
+    {
+      "method": "FIFO",
+      "date": "2025-01-22",
+      "nav_cents": 5025941,
+      "cash_cents": 2994550,
+      "income_earned_cents": 11126,
+      "equity_basis_cents": 800000,
+      "realized_cents": 74550,
+      "linked_twr": "0.011006847048"
+    },
+    {
+      "method": "FIFO",
+      "date": "2025-02-03",
+      "nav_cents": 5037519,
+      "cash_cents": 2994550,
+      "income_earned_cents": 13104,
+      "equity_basis_cents": 800000,
+      "realized_cents": 74550,
+      "linked_twr": "0.013335851164"
+    },
+    {
+      "method": "FIFO",
+      "date": "2025-02-05",
+      "nav_cents": 5039449,
+      "cash_cents": 3002050,
+      "income_earned_cents": 13434,
+      "equity_basis_cents": 800000,
+      "realized_cents": 74550,
+      "linked_twr": "0.013724085569"
+    },
+    {
+      "method": "FIFO",
+      "date": "2025-02-18",
+      "nav_cents": 5052712,
+      "cash_cents": 2891850,
+      "income_earned_cents": 17577,
+      "equity_basis_cents": 910200,
+      "realized_cents": 74550,
+      "linked_twr": "0.016392040448"
+    },
+    {
+      "method": "FIFO",
+      "date": "2025-02-25",
+      "nav_cents": 5060026,
+      "cash_cents": 2891850,
+      "income_earned_cents": 18731,
+      "equity_basis_cents": 910200,
+      "realized_cents": 74550,
+      "linked_twr": "0.017863308033"
+    },
+    {
+      "method": "FIFO",
+      "date": "2025-03-05",
+      "nav_cents": 4968384,
+      "cash_cents": 2791850,
+      "income_earned_cents": 20049,
+      "equity_basis_cents": 910200,
+      "realized_cents": 74550,
+      "linked_twr": "0.019548816121"
+    },
+    {
+      "method": "FIFO",
+      "date": "2025-03-10",
+      "nav_cents": 4980208,
+      "cash_cents": 2791850,
+      "income_earned_cents": 20873,
+      "equity_basis_cents": 760200,
+      "realized_cents": 69300,
+      "linked_twr": "0.021975187593"
+    },
+    {
+      "method": "FIFO",
+      "date": "2025-03-31",
+      "nav_cents": 5000050,
+      "cash_cents": 2966600,
+      "income_earned_cents": 24335,
+      "equity_basis_cents": 760200,
+      "realized_cents": 69300,
+      "linked_twr": "0.026046911439"
+    },
+    {
+      "method": "LIFO",
+      "date": "2025-01-01",
+      "nav_cents": 4476490,
+      "cash_cents": 2000000,
+      "income_earned_cents": 165,
+      "equity_basis_cents": 1220000,
+      "realized_cents": 0,
+      "linked_twr": "0.000296078469"
+    },
+    {
+      "method": "LIFO",
+      "date": "2025-01-10",
+      "nav_cents": 4506863,
+      "cash_cents": 2000000,
+      "income_earned_cents": 1648,
+      "equity_basis_cents": 770000,
+      "realized_cents": 44550,
+      "linked_twr": "0.007083090791"
+    },
+    {
+      "method": "LIFO",
+      "date": "2025-01-22",
+      "nav_cents": 5025941,
+      "cash_cents": 2994550,
+      "income_earned_cents": 11126,
+      "equity_basis_cents": 770000,
+      "realized_cents": 44550,
+      "linked_twr": "0.011006847048"
+    },
+    {
+      "method": "LIFO",
+      "date": "2025-02-03",
+      "nav_cents": 5037519,
+      "cash_cents": 2994550,
+      "income_earned_cents": 13104,
+      "equity_basis_cents": 770000,
+      "realized_cents": 44550,
+      "linked_twr": "0.013335851164"
+    },
+    {
+      "method": "LIFO",
+      "date": "2025-02-05",
+      "nav_cents": 5039449,
+      "cash_cents": 3002050,
+      "income_earned_cents": 13434,
+      "equity_basis_cents": 770000,
+      "realized_cents": 44550,
+      "linked_twr": "0.013724085569"
+    },
+    {
+      "method": "LIFO",
+      "date": "2025-02-18",
+      "nav_cents": 5052712,
+      "cash_cents": 2891850,
+      "income_earned_cents": 17577,
+      "equity_basis_cents": 880200,
+      "realized_cents": 44550,
+      "linked_twr": "0.016392040448"
+    },
+    {
+      "method": "LIFO",
+      "date": "2025-02-25",
+      "nav_cents": 5060026,
+      "cash_cents": 2891850,
+      "income_earned_cents": 18731,
+      "equity_basis_cents": 880200,
+      "realized_cents": 44550,
+      "linked_twr": "0.017863308033"
+    },
+    {
+      "method": "LIFO",
+      "date": "2025-03-05",
+      "nav_cents": 4968384,
+      "cash_cents": 2791850,
+      "income_earned_cents": 20049,
+      "equity_basis_cents": 880200,
+      "realized_cents": 44550,
+      "linked_twr": "0.019548816121"
+    },
+    {
+      "method": "LIFO",
+      "date": "2025-03-10",
+      "nav_cents": 4980208,
+      "cash_cents": 2791850,
+      "income_earned_cents": 20873,
+      "equity_basis_cents": 745000,
+      "realized_cents": 54100,
+      "linked_twr": "0.021975187593"
+    },
+    {
+      "method": "LIFO",
+      "date": "2025-03-31",
+      "nav_cents": 5000050,
+      "cash_cents": 2966600,
+      "income_earned_cents": 24335,
+      "equity_basis_cents": 745000,
+      "realized_cents": 54100,
+      "linked_twr": "0.026046911439"
+    },
+    {
+      "method": "HIFO",
+      "date": "2025-01-01",
+      "nav_cents": 4476490,
+      "cash_cents": 2000000,
+      "income_earned_cents": 165,
+      "equity_basis_cents": 1220000,
+      "realized_cents": 0,
+      "linked_twr": "0.000296078469"
+    },
+    {
+      "method": "HIFO",
+      "date": "2025-01-10",
+      "nav_cents": 4506863,
+      "cash_cents": 2000000,
+      "income_earned_cents": 1648,
+      "equity_basis_cents": 690000,
+      "realized_cents": -35450,
+      "linked_twr": "0.007083090791"
+    },
+    {
+      "method": "HIFO",
+      "date": "2025-01-22",
+      "nav_cents": 5025941,
+      "cash_cents": 2994550,
+      "income_earned_cents": 11126,
+      "equity_basis_cents": 690000,
+      "realized_cents": -35450,
+      "linked_twr": "0.011006847048"
+    },
+    {
+      "method": "HIFO",
+      "date": "2025-02-03",
+      "nav_cents": 5037519,
+      "cash_cents": 2994550,
+      "income_earned_cents": 13104,
+      "equity_basis_cents": 690000,
+      "realized_cents": -35450,
+      "linked_twr": "0.013335851164"
+    },
+    {
+      "method": "HIFO",
+      "date": "2025-02-05",
+      "nav_cents": 5039449,
+      "cash_cents": 3002050,
+      "income_earned_cents": 13434,
+      "equity_basis_cents": 690000,
+      "realized_cents": -35450,
+      "linked_twr": "0.013724085569"
+    },
+    {
+      "method": "HIFO",
+      "date": "2025-02-18",
+      "nav_cents": 5052712,
+      "cash_cents": 2891850,
+      "income_earned_cents": 17577,
+      "equity_basis_cents": 800200,
+      "realized_cents": -35450,
+      "linked_twr": "0.016392040448"
+    },
+    {
+      "method": "HIFO",
+      "date": "2025-02-25",
+      "nav_cents": 5060026,
+      "cash_cents": 2891850,
+      "income_earned_cents": 18731,
+      "equity_basis_cents": 800200,
+      "realized_cents": -35450,
+      "linked_twr": "0.017863308033"
+    },
+    {
+      "method": "HIFO",
+      "date": "2025-03-05",
+      "nav_cents": 4968384,
+      "cash_cents": 2791850,
+      "income_earned_cents": 20049,
+      "equity_basis_cents": 800200,
+      "realized_cents": -35450,
+      "linked_twr": "0.019548816121"
+    },
+    {
+      "method": "HIFO",
+      "date": "2025-03-10",
+      "nav_cents": 4980208,
+      "cash_cents": 2791850,
+      "income_earned_cents": 20873,
+      "equity_basis_cents": 665000,
+      "realized_cents": -25900,
+      "linked_twr": "0.021975187593"
+    },
+    {
+      "method": "HIFO",
+      "date": "2025-03-31",
+      "nav_cents": 5000050,
+      "cash_cents": 2966600,
+      "income_earned_cents": 24335,
+      "equity_basis_cents": 665000,
+      "realized_cents": -25900,
+      "linked_twr": "0.026046911439"
+    },
+    {
+      "method": "SPECIFIC",
+      "date": "2025-01-01",
+      "nav_cents": 4476490,
+      "cash_cents": 2000000,
+      "income_earned_cents": 165,
+      "equity_basis_cents": 1220000,
+      "realized_cents": 0,
+      "linked_twr": "0.000296078469"
+    },
+    {
+      "method": "SPECIFIC",
+      "date": "2025-01-10",
+      "nav_cents": 4506863,
+      "cash_cents": 2000000,
+      "income_earned_cents": 1648,
+      "equity_basis_cents": 810000,
+      "realized_cents": 84550,
+      "linked_twr": "0.007083090791"
+    },
+    {
+      "method": "SPECIFIC",
+      "date": "2025-01-22",
+      "nav_cents": 5025941,
+      "cash_cents": 2994550,
+      "income_earned_cents": 11126,
+      "equity_basis_cents": 810000,
+      "realized_cents": 84550,
+      "linked_twr": "0.011006847048"
+    },
+    {
+      "method": "SPECIFIC",
+      "date": "2025-02-03",
+      "nav_cents": 5037519,
+      "cash_cents": 2994550,
+      "income_earned_cents": 13104,
+      "equity_basis_cents": 810000,
+      "realized_cents": 84550,
+      "linked_twr": "0.013335851164"
+    },
+    {
+      "method": "SPECIFIC",
+      "date": "2025-02-05",
+      "nav_cents": 5039449,
+      "cash_cents": 3002050,
+      "income_earned_cents": 13434,
+      "equity_basis_cents": 810000,
+      "realized_cents": 84550,
+      "linked_twr": "0.013724085569"
+    },
+    {
+      "method": "SPECIFIC",
+      "date": "2025-02-18",
+      "nav_cents": 5052712,
+      "cash_cents": 2891850,
+      "income_earned_cents": 17577,
+      "equity_basis_cents": 920200,
+      "realized_cents": 84550,
+      "linked_twr": "0.016392040448"
+    },
+    {
+      "method": "SPECIFIC",
+      "date": "2025-02-25",
+      "nav_cents": 5060026,
+      "cash_cents": 2891850,
+      "income_earned_cents": 18731,
+      "equity_basis_cents": 920200,
+      "realized_cents": 84550,
+      "linked_twr": "0.017863308033"
+    },
+    {
+      "method": "SPECIFIC",
+      "date": "2025-03-05",
+      "nav_cents": 4968384,
+      "cash_cents": 2791850,
+      "income_earned_cents": 20049,
+      "equity_basis_cents": 920200,
+      "realized_cents": 84550,
+      "linked_twr": "0.019548816121"
+    },
+    {
+      "method": "SPECIFIC",
+      "date": "2025-03-10",
+      "nav_cents": 4980208,
+      "cash_cents": 2791850,
+      "income_earned_cents": 20873,
+      "equity_basis_cents": 787550,
+      "realized_cents": 96650,
+      "linked_twr": "0.021975187593"
+    },
+    {
+      "method": "SPECIFIC",
+      "date": "2025-03-31",
+      "nav_cents": 5000050,
+      "cash_cents": 2966600,
+      "income_earned_cents": 24335,
+      "equity_basis_cents": 787550,
+      "realized_cents": 96650,
+      "linked_twr": "0.026046911439"
+    }
+  ],
+  "reviewed_input_hashes": {
+    "opening.json": "65040bbc00671deba5a0c031b736a99a33a635f1c0274de52ba27d849b793415",
+    "activity.json": "f2df4c56928b8f779f697336f1dbb14c54a7c0057b87a3f631f457d72d3dfca6",
+    "daily.csv": "08ca9b53ec34cbb38aee335f6f7195968a990dcadc51a7bab4caa3e4a60ce32a",
+    "holdings.csv": "6aa4eebea6ce8d23c09942002f54c32bd912f41eca0d4e1680f1736940f59c46",
+    "lots.csv": "81bf8d9d7e4d0de43cbad5f10a6c085c2b2ccdf25bc1d6dbb8d3160e9375399d",
+    "disposals.csv": "0f8381378d4bfb3fe7a34a378820461f5b842969752f4ac4da2b445ce4797604"
+  }
+}

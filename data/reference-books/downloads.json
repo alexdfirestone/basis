@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ibkr-individual-20101027",
+    "url": "https://www.interactivebrokers.eu/images/common/Statements/sample_html_individual.htm",
+    "file": "data/reference-books/raw/ibkr-individual-20101027.html",
+    "sha256": "375f27325cc163d1ddb269f604e00a5daa1249d6d16532511012a76d37d17d45",
+    "bytes": 110928,
+    "retrievedAt": "2026-12-01T23:31:49.223301+00:00",
+    "kind": "broker-published-sample-statement",
+    "license": "No open-data redistribution license established; publisher copyright retained. Local research evidence only; URLs supplied for original documents."
+  },
+  {
+    "id": "ibkr-adviser-20101112",
+    "url": "https://www.interactivebrokers.co.uk/images/common/Statements/sample_html_activity_statement.htm",
+    "file": "data/reference-books/raw/ibkr-adviser-20101112.html",
+    "sha256": "5f95b007709c431fb21307ba2432c6ed8dc260b4e9ed2ea241d468bb37b6c65b",
+    "bytes": 127956,
+    "retrievedAt": "2026-12-01T23:31:50.350607+00:00",
+    "kind": "broker-published-sample-statement",
+    "license": "No open-data redistribution license established; publisher copyright retained. Local research evidence only; URLs supplied for original documents."
+  },
+  {
+    "id": "fidelity-201507",
+    "url": "https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/sample-new-fidelity-acnt-stmt.pdf",
+    "file": "data/reference-books/raw/fidelity-201507.pdf",
+    "sha256": "36a166a5a13e6d6d86b391233023f83f6f7b4d268a4a23fbae01cb81290e3b96",
+    "bytes": 1180661,
+    "retrievedAt": "2026-12-01T23:31:51.279933+00:00",
+    "kind": "broker-published-sample-statement",
+    "license": "No open-data redistribution license established; publisher copyright retained. Local research evidence only; URLs supplied for original documents."
+  },
+  {
+    "id": "fidelity-legacy",
+    "url": "https://www.fidelity.com/misc/buffers/pdf/sample-statement.pdf",
+    "file": "data/reference-books/raw/fidelity-legacy.pdf",
+    "sha256": "1adfac7dfa21e754f51e936b6e8bf3a395355fd585899866153b51a5a24c26c1",
+    "bytes": 80460,
+    "retrievedAt": "2026-12-01T23:31:51.915616+00:00",
+    "kind": "broker-published-sample-statement",
+    "license": "No open-data redistribution license established; publisher copyright retained. Local research evidence only; URLs supplied for original documents."
+  },
+  {
+    "id": "ibm-kyndryl-8937",
+    "url": "https://www.ibm.com/investor/att/pdf/Form-8937-Report-of-Organizational-Actions-Affecting-Basis-of-Securities.pdf",
+    "file": "data/reference-books/raw/ibm-kyndryl-8937.pdf",
+    "sha256": "aada3febcf00d07666140160f5ef5ed43684089f60d62e0b6acc8b717c1f93f3",
+    "bytes": 1698562,
+    "retrievedAt": "2026-12-01T23:33:19.473460+00:00",
+    "kind": "issuer-form-8937-illustrative-basis-example",
+    "license": "Publisher copyright retained; no open-data redistribution license established; local research evidence."
+  },
+  {
+    "id": "apple-2017-notes",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000119312517036283/d340350dex41.htm",
+    "file": "data/reference-books/raw/apple-2017-notes.html",
+    "sha256": "0cdb6c0ed982f951f00981802a7bcf799e952f425fc48b0212cb9bf0a81ca9cd",
+    "bytes": 451821,
+    "retrievedAt": "2026-12-01T23:35:42.387823+00:00",
+    "kind": "issuer-debt-contract",
+    "license": "Issuer filed disclosure; no open-data redistribution license established; local research evidence."
+  },
+  {
+    "id": "treasury-cfr356",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title31-vol2/xhtml/CFR-2025-title31-vol2-part356.html",
+    "file": "data/reference-books/raw/treasury-cfr356.html",
+    "sha256": "c0e13a8011f4185198f1b048904b775cb4c038713e78893653157ef8b1a2e732",
+    "bytes": 499387,
+    "retrievedAt": "2026-12-01T23:35:42.684955+00:00",
+    "kind": "government-regulation-illustrative-calculations",
+    "license": "US government publication"
+  }
+]

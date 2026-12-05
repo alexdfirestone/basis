@@ -1,0 +1,27 @@
+[
+  {
+    "id": "EQ",
+    "asset": "equity",
+    "currency": "USD",
+    "quantity_unit": "share",
+    "price_per_quantity": 1
+  },
+  {
+    "id": "FUND",
+    "asset": "fund",
+    "currency": "USD",
+    "quantity_unit": "share",
+    "price_per_quantity": 1
+  },
+  {
+    "id": "BOND",
+    "asset": "fixed_coupon_bond",
+    "currency": "USD",
+    "quantity_unit": "USD face",
+    "price_per_quantity": 100,
+    "annual_coupon_bps": 600,
+    "previous_coupon": "2024-09-30",
+    "next_coupon": "2025-03-31",
+    "frequency": 2
+  }
+]

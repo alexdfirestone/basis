@@ -1,0 +1,295 @@
+{
+  "source": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525282901/46994.xml",
+  "reportingDate": "2025-09-30",
+  "sha256": "f4d920922845d288143468bdd93a3b262a443112297f54742ac26ff15ca40f9e",
+  "excludedRows": 0,
+  "holdings": [
+    {
+      "id": "037833100",
+      "name": "APPLE INC",
+      "shares": "238212764",
+      "reportedValue": "60656116097",
+      "weight": 0.2268922105206239
+    },
+    {
+      "id": "025816109",
+      "name": "AMERICAN EXPRESS CO",
+      "shares": "151610700",
+      "reportedValue": "50359010112",
+      "weight": 0.1883745260852146
+    },
+    {
+      "id": "060505104",
+      "name": "BANK AMER CORP",
+      "shares": "568070012",
+      "reportedValue": "29306731919",
+      "weight": 0.10962570003004385
+    },
+    {
+      "id": "191216100",
+      "name": "COCA COLA CO",
+      "shares": "400000000",
+      "reportedValue": "26528000000",
+      "weight": 0.09923148641870931
+    },
+    {
+      "id": "166764100",
+      "name": "CHEVRON CORP NEW",
+      "shares": "122064792",
+      "reportedValue": "18955441549",
+      "weight": 0.07090533174872707
+    },
+    {
+      "id": "674599105",
+      "name": "OCCIDENTAL PETE CORP",
+      "shares": "264941431",
+      "reportedValue": "12518482615",
+      "weight": 0.046827037002157006
+    },
+    {
+      "id": "615369105",
+      "name": "MOODYS CORP",
+      "shares": "24669778",
+      "reportedValue": "11754655821",
+      "weight": 0.04396984203325407
+    },
+    {
+      "id": "H1467J104",
+      "name": "CHUBB LIMITED",
+      "shares": "31332895",
+      "reportedValue": "8843709614",
+      "weight": 0.033081063421767566
+    },
+    {
+      "id": "500754106",
+      "name": "KRAFT HEINZ CO",
+      "shares": "325634818",
+      "reportedValue": "8479530661",
+      "weight": 0.03171880396652785
+    },
+    {
+      "id": "02079K305",
+      "name": "ALPHABET INC",
+      "shares": "17846142",
+      "reportedValue": "4338397121",
+      "weight": 0.01622834721771257
+    },
+    {
+      "id": "23918K108",
+      "name": "DAVITA INC",
+      "shares": "32160579",
+      "reportedValue": "4273176132",
+      "weight": 0.01598437949741069
+    },
+    {
+      "id": "501044101",
+      "name": "KROGER CO",
+      "shares": "50000000",
+      "reportedValue": "3370500001",
+      "weight": 0.012607800251564053
+    },
+    {
+      "id": "829933100",
+      "name": "SIRIUS XM HOLDINGS INC",
+      "shares": "124807117",
+      "reportedValue": "2904885649",
+      "weight": 0.010866108294128735
+    },
+    {
+      "id": "92826C839",
+      "name": "VISA INC",
+      "shares": "8297460",
+      "reportedValue": "2832586895",
+      "weight": 0.010595665259386553
+    },
+    {
+      "id": "92343E102",
+      "name": "VERISIGN INC",
+      "shares": "8989880",
+      "reportedValue": "2513300752",
+      "weight": 0.00940133328702578
+    },
+    {
+      "id": "57636Q104",
+      "name": "MASTERCARD INC",
+      "shares": "3986648",
+      "reportedValue": "2267645249",
+      "weight": 0.008482426444835427
+    },
+    {
+      "id": "023135106",
+      "name": "AMAZON COM INC",
+      "shares": "10000000",
+      "reportedValue": "2195700000",
+      "weight": 0.008213305742218034
+    },
+    {
+      "id": "21036P108",
+      "name": "CONSTELLATION BRANDS INC",
+      "shares": "13400000",
+      "reportedValue": "1804578000",
+      "weight": 0.006750262262458595
+    },
+    {
+      "id": "91324P102",
+      "name": "UNITEDHEALTH GROUP INC",
+      "shares": "5039564",
+      "reportedValue": "1740161449",
+      "weight": 0.006509303648703446
+    },
+    {
+      "id": "14040H105",
+      "name": "CAPITAL ONE FINL CORP",
+      "shares": "7150000",
+      "reportedValue": "1519947000",
+      "weight": 0.0056855624279123175
+    },
+    {
+      "id": "G0403H108",
+      "name": "AON PLC",
+      "shares": "4100000",
+      "reportedValue": "1461978000",
+      "weight": 0.005468721729925053
+    },
+    {
+      "id": "25754A201",
+      "name": "DOMINOS PIZZA INC",
+      "shares": "2981945",
+      "reportedValue": "1287335476",
+      "weight": 0.004815448311332052
+    },
+    {
+      "id": "02005N100",
+      "name": "ALLY FINL INC",
+      "shares": "29000000",
+      "reportedValue": "1136800000",
+      "weight": 0.004252350488570143
+    },
+    {
+      "id": "73278L105",
+      "name": "POOL CORP",
+      "shares": "3458885",
+      "reportedValue": "1072496472",
+      "weight": 0.004011814652268609
+    },
+    {
+      "id": "531229722",
+      "name": "LIBERTY MEDIA CORP DEL",
+      "shares": "10917661",
+      "reportedValue": "1058685587",
+      "weight": 0.003960153213513035
+    },
+    {
+      "id": "526057104",
+      "name": "LENNAR CORP",
+      "shares": "7050950",
+      "reportedValue": "888701738",
+      "weight": 0.0033243061838295522
+    },
+    {
+      "id": "670346105",
+      "name": "NUCOR CORP",
+      "shares": "6407749",
+      "reportedValue": "867801447",
+      "weight": 0.003246125885936248
+    },
+    {
+      "id": "546347105",
+      "name": "LOUISIANA PAC CORP",
+      "shares": "5664793",
+      "reportedValue": "503260211",
+      "weight": 0.001882511263303803
+    },
+    {
+      "id": "531229748",
+      "name": "LIBERTY MEDIA CORP DEL",
+      "shares": "4986588",
+      "reportedValue": "470235248",
+      "weight": 0.001758977029007479
+    },
+    {
+      "id": "422806208",
+      "name": "HEICO CORP NEW",
+      "shares": "1294612",
+      "reportedValue": "328947963",
+      "weight": 0.0012304732856942323
+    },
+    {
+      "id": "531229854",
+      "name": "LIBERTY MEDIA CORP DEL",
+      "shares": "3018555",
+      "reportedValue": "315288070",
+      "weight": 0.0011793766524497162
+    },
+    {
+      "id": "16119P108",
+      "name": "CHARTER COMMUNICATIONS INC N",
+      "shares": "1060882",
+      "reportedValue": "291853943",
+      "weight": 0.00109171820646303
+    },
+    {
+      "id": "512816109",
+      "name": "LAMAR ADVERTISING CO NEW",
+      "shares": "1202110",
+      "reportedValue": "147162306",
+      "weight": 0.0005504800350265735
+    },
+    {
+      "id": "G0176J109",
+      "name": "ALLEGION PLC",
+      "shares": "780133",
+      "reportedValue": "138356588",
+      "weight": 0.000517541084252901
+    },
+    {
+      "id": "62944T105",
+      "name": "NVR INC",
+      "shares": "11112",
+      "reportedValue": "89281142",
+      "weight": 0.00033396789919405375
+    },
+    {
+      "id": "47233W109",
+      "name": "JEFFERIES FINL GROUP INC",
+      "shares": "433558",
+      "reportedValue": "28363364",
+      "weight": 0.00010609690777875861
+    },
+    {
+      "id": "G9001E102",
+      "name": "LIBERTY LATIN AMERICA LTD",
+      "shares": "2630792",
+      "reportedValue": "21809266",
+      "weight": 0.0000815804388902676
+    },
+    {
+      "id": "25243Q205",
+      "name": "DIAGEO P L C",
+      "shares": "227750",
+      "reportedValue": "21734183",
+      "weight": 0.0000812995810157661
+    },
+    {
+      "id": "526057302",
+      "name": "LENNAR CORP",
+      "shares": "180980",
+      "reportedValue": "21715790",
+      "weight": 0.000081230779570889
+    },
+    {
+      "id": "G9001E128",
+      "name": "LIBERTY LATIN AMERICA LTD",
+      "shares": "1284020",
+      "reportedValue": "10837129",
+      "weight": 0.00004053771182076677
+    },
+    {
+      "id": "047726302",
+      "name": "ATLANTA BRAVES HLDGS INC",
+      "shares": "223645",
+      "reportedValue": "9301396",
+      "weight": 0.00003479309977567239
+    }
+  ]
+}

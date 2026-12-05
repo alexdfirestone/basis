@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "description": "Explicit 24-case catalogue; large cases are capacity probes with retained lot history.",
+  "cases": [
+    {
+      "id": "concentrated-active-small",
+      "axis": "shape-and-size",
+      "shape": "concentrated-active",
+      "size": "small",
+      "overrides": {
+        "transactions": 10000,
+        "portfolios": 8,
+        "instruments": 80,
+        "holdingsPerPortfolio": 20,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "concentrated-active-medium",
+      "axis": "shape-and-size",
+      "shape": "concentrated-active",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 40,
+        "instruments": 200,
+        "holdingsPerPortfolio": 25,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "concentrated-active-large",
+      "axis": "shape-and-size",
+      "shape": "concentrated-active",
+      "size": "large",
+      "overrides": {
+        "transactions": 1000000,
+        "portfolios": 200,
+        "instruments": 1000,
+        "holdingsPerPortfolio": 30,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "broad-index-small",
+      "axis": "shape-and-size",
+      "shape": "broad-index",
+      "size": "small",
+      "overrides": {
+        "transactions": 10000,
+        "portfolios": 4,
+        "instruments": 505,
+        "holdingsPerPortfolio": 505,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "broad-index-medium",
+      "axis": "shape-and-size",
+      "shape": "broad-index",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 40,
+        "instruments": 1010,
+        "holdingsPerPortfolio": 505,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "broad-index-large",
+      "axis": "shape-and-size",
+      "shape": "broad-index",
+      "size": "large",
+      "overrides": {
+        "transactions": 1000000,
+        "portfolios": 200,
+        "instruments": 5050,
+        "holdingsPerPortfolio": 505,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "sma-many-accounts-small",
+      "axis": "shape-and-size",
+      "shape": "sma-many-accounts",
+      "size": "small",
+      "overrides": {
+        "transactions": 10000,
+        "portfolios": 200,
+        "instruments": 150,
+        "holdingsPerPortfolio": 20,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "sma-many-accounts-medium",
+      "axis": "shape-and-size",
+      "shape": "sma-many-accounts",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 2000,
+        "instruments": 300,
+        "holdingsPerPortfolio": 20,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "sma-many-accounts-large",
+      "axis": "shape-and-size",
+      "shape": "sma-many-accounts",
+      "size": "large",
+      "overrides": {
+        "transactions": 1000000,
+        "portfolios": 20000,
+        "instruments": 1000,
+        "holdingsPerPortfolio": 20,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "high-turnover-small",
+      "axis": "shape-and-size",
+      "shape": "high-turnover",
+      "size": "small",
+      "overrides": {
+        "transactions": 10000,
+        "portfolios": 8,
+        "instruments": 50,
+        "holdingsPerPortfolio": 8,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "high-turnover-medium",
+      "axis": "shape-and-size",
+      "shape": "high-turnover",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 40,
+        "instruments": 200,
+        "holdingsPerPortfolio": 10,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "high-turnover-large",
+      "axis": "shape-and-size",
+      "shape": "high-turnover",
+      "size": "large",
+      "overrides": {
+        "transactions": 1000000,
+        "portfolios": 200,
+        "instruments": 500,
+        "holdingsPerPortfolio": 12,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "bond-income-ladder-small",
+      "axis": "shape-and-size",
+      "shape": "bond-income-ladder",
+      "size": "small",
+      "overrides": {
+        "transactions": 10000,
+        "portfolios": 8,
+        "instruments": 120,
+        "holdingsPerPortfolio": 30,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "bond-income-ladder-medium",
+      "axis": "shape-and-size",
+      "shape": "bond-income-ladder",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 50,
+        "instruments": 1000,
+        "holdingsPerPortfolio": 80,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "bond-income-ladder-large",
+      "axis": "shape-and-size",
+      "shape": "bond-income-ladder",
+      "size": "large",
+      "overrides": {
+        "transactions": 500000,
+        "portfolios": 200,
+        "instruments": 5000,
+        "holdingsPerPortfolio": 100,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "mixed-balanced-small",
+      "axis": "shape-and-size",
+      "shape": "mixed-balanced",
+      "size": "small",
+      "overrides": {
+        "transactions": 10000,
+        "portfolios": 10,
+        "instruments": 150,
+        "holdingsPerPortfolio": 30,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "mixed-balanced-medium",
+      "axis": "shape-and-size",
+      "shape": "mixed-balanced",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 100,
+        "instruments": 1500,
+        "holdingsPerPortfolio": 60,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "mixed-balanced-large",
+      "axis": "shape-and-size",
+      "shape": "mixed-balanced",
+      "size": "large",
+      "overrides": {
+        "transactions": 1000000,
+        "portfolios": 500,
+        "instruments": 10000,
+        "holdingsPerPortfolio": 100,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "deep-tax-lots-small",
+      "axis": "shape-and-size",
+      "shape": "deep-tax-lots",
+      "size": "small",
+      "overrides": {
+        "transactions": 10000,
+        "portfolios": 2,
+        "instruments": 8,
+        "holdingsPerPortfolio": 4,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "deep-tax-lots-medium",
+      "axis": "shape-and-size",
+      "shape": "deep-tax-lots",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 4,
+        "instruments": 16,
+        "holdingsPerPortfolio": 4,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "deep-tax-lots-large",
+      "axis": "shape-and-size",
+      "shape": "deep-tax-lots",
+      "size": "large",
+      "overrides": {
+        "transactions": 500000,
+        "portfolios": 10,
+        "instruments": 40,
+        "holdingsPerPortfolio": 4,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "quarter-end-burst-small",
+      "axis": "shape-and-size",
+      "shape": "quarter-end-burst",
+      "size": "small",
+      "overrides": {
+        "transactions": 10000,
+        "portfolios": 20,
+        "instruments": 200,
+        "holdingsPerPortfolio": 30,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "quarter-end-burst-medium",
+      "axis": "shape-and-size",
+      "shape": "quarter-end-burst",
+      "size": "medium",
+      "overrides": {
+        "transactions": 100000,
+        "portfolios": 200,
+        "instruments": 2000,
+        "holdingsPerPortfolio": 40,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    },
+    {
+      "id": "quarter-end-burst-large",
+      "axis": "shape-and-size",
+      "shape": "quarter-end-burst",
+      "size": "large",
+      "overrides": {
+        "transactions": 1000000,
+        "portfolios": 1000,
+        "instruments": 10000,
+        "holdingsPerPortfolio": 60,
+        "seed": 419,
+        "method": "FIFO"
+      }
+    }
+  ],
+  "notes": [
+    "Synthetic sizing assumptions, not measured firm activity.",
+    "Default measurement seed419; alternate seed99187 exercises independent streams.",
+    "Historical timing comparison requires matching source, input and configuration hashes."
+  ]
+}

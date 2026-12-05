@@ -1,0 +1,104 @@
+[
+  {
+    "date": "2025-01-10",
+    "type": "sell",
+    "asset": "EQ",
+    "qty": 45,
+    "price": 11000,
+    "fee": 450,
+    "settle": "2025-01-14",
+    "specific": [
+      [
+        "C",
+        25
+      ],
+      [
+        "A",
+        20
+      ]
+    ]
+  },
+  {
+    "date": "2025-01-15",
+    "type": "flow",
+    "amount": 500000
+  },
+  {
+    "date": "2025-01-22",
+    "type": "dividend_ex",
+    "asset": "EQ",
+    "cents_per_share": 100
+  },
+  {
+    "date": "2025-02-03",
+    "type": "split",
+    "asset": "EQ",
+    "factor": 2
+  },
+  {
+    "date": "2025-02-05",
+    "type": "dividend_pay",
+    "asset": "EQ"
+  },
+  {
+    "date": "2025-02-10",
+    "type": "buy",
+    "asset": "EQ",
+    "qty": 20,
+    "price": 5500,
+    "fee": 200,
+    "settle": "2025-02-12",
+    "lot": "N"
+  },
+  {
+    "date": "2025-02-18",
+    "type": "fund_ex",
+    "asset": "FUND",
+    "cents_per_share": 20
+  },
+  {
+    "date": "2025-02-25",
+    "type": "fund_pay",
+    "asset": "FUND"
+  },
+  {
+    "date": "2025-02-25",
+    "type": "buy",
+    "asset": "FUND",
+    "qty": 1,
+    "price": 2000,
+    "fee": 0,
+    "settle": "2025-02-25",
+    "lot": "R"
+  },
+  {
+    "date": "2025-03-05",
+    "type": "flow",
+    "amount": -100000
+  },
+  {
+    "date": "2025-03-10",
+    "type": "sell",
+    "asset": "EQ",
+    "qty": 25,
+    "price": 5800,
+    "fee": 250,
+    "settle": "2025-03-12",
+    "specific": [
+      [
+        "N",
+        15
+      ],
+      [
+        "C",
+        10
+      ]
+    ]
+  },
+  {
+    "date": "2025-03-31",
+    "type": "coupon_pay",
+    "asset": "BOND",
+    "amount": 30000
+  }
+]

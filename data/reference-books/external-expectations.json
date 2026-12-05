@@ -1,0 +1,2099 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "ibkr-individual-20101027",
+      "url": "https://www.interactivebrokers.eu/images/common/Statements/sample_html_individual.htm",
+      "file": "data/reference-books/raw/ibkr-individual-20101027.html",
+      "sha256": "375f27325cc163d1ddb269f604e00a5daa1249d6d16532511012a76d37d17d45",
+      "bytes": 110928,
+      "retrievedAt": "2026-12-01T23:31:49.223301+00:00",
+      "kind": "broker-published-sample-statement",
+      "license": "No open-data redistribution license established; publisher copyright retained. Local research evidence only; URLs supplied for original documents."
+    },
+    {
+      "id": "ibkr-adviser-20101112",
+      "url": "https://www.interactivebrokers.co.uk/images/common/Statements/sample_html_activity_statement.htm",
+      "file": "data/reference-books/raw/ibkr-adviser-20101112.html",
+      "sha256": "5f95b007709c431fb21307ba2432c6ed8dc260b4e9ed2ea241d468bb37b6c65b",
+      "bytes": 127956,
+      "retrievedAt": "2026-12-01T23:31:50.350607+00:00",
+      "kind": "broker-published-sample-statement",
+      "license": "No open-data redistribution license established; publisher copyright retained. Local research evidence only; URLs supplied for original documents."
+    },
+    {
+      "id": "fidelity-201507",
+      "url": "https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/sample-new-fidelity-acnt-stmt.pdf",
+      "file": "data/reference-books/raw/fidelity-201507.pdf",
+      "sha256": "36a166a5a13e6d6d86b391233023f83f6f7b4d268a4a23fbae01cb81290e3b96",
+      "bytes": 1180661,
+      "retrievedAt": "2026-12-01T23:31:51.279933+00:00",
+      "kind": "broker-published-sample-statement",
+      "license": "No open-data redistribution license established; publisher copyright retained. Local research evidence only; URLs supplied for original documents."
+    },
+    {
+      "id": "fidelity-legacy",
+      "url": "https://www.fidelity.com/misc/buffers/pdf/sample-statement.pdf",
+      "file": "data/reference-books/raw/fidelity-legacy.pdf",
+      "sha256": "1adfac7dfa21e754f51e936b6e8bf3a395355fd585899866153b51a5a24c26c1",
+      "bytes": 80460,
+      "retrievedAt": "2026-12-01T23:31:51.915616+00:00",
+      "kind": "broker-published-sample-statement",
+      "license": "No open-data redistribution license established; publisher copyright retained. Local research evidence only; URLs supplied for original documents."
+    },
+    {
+      "id": "ibm-kyndryl-8937",
+      "url": "https://www.ibm.com/investor/att/pdf/Form-8937-Report-of-Organizational-Actions-Affecting-Basis-of-Securities.pdf",
+      "file": "data/reference-books/raw/ibm-kyndryl-8937.pdf",
+      "sha256": "aada3febcf00d07666140160f5ef5ed43684089f60d62e0b6acc8b717c1f93f3",
+      "bytes": 1698562,
+      "retrievedAt": "2026-12-01T23:33:19.473460+00:00",
+      "kind": "issuer-form-8937-illustrative-basis-example",
+      "license": "Publisher copyright retained; no open-data redistribution license established; local research evidence."
+    },
+    {
+      "id": "apple-2017-notes",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000119312517036283/d340350dex41.htm",
+      "file": "data/reference-books/raw/apple-2017-notes.html",
+      "sha256": "0cdb6c0ed982f951f00981802a7bcf799e952f425fc48b0212cb9bf0a81ca9cd",
+      "bytes": 451821,
+      "retrievedAt": "2026-12-01T23:35:42.387823+00:00",
+      "kind": "issuer-debt-contract",
+      "license": "Issuer filed disclosure; no open-data redistribution license established; local research evidence."
+    },
+    {
+      "id": "treasury-cfr356",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title31-vol2/xhtml/CFR-2025-title31-vol2-part356.html",
+      "file": "data/reference-books/raw/treasury-cfr356.html",
+      "sha256": "c0e13a8011f4185198f1b048904b775cb4c038713e78893653157ef8b1a2e732",
+      "bytes": 499387,
+      "retrievedAt": "2026-12-01T23:35:42.684955+00:00",
+      "kind": "government-regulation-illustrative-calculations",
+      "license": "US government publication"
+    }
+  ],
+  "books": [
+    {
+      "id": "fidelity-ira-201104",
+      "label": "Broker-published sample traditional IRA, April 2011",
+      "sourceId": "fidelity-legacy",
+      "periodStart": "2011-04-01",
+      "periodEnd": "2011-04-30",
+      "currency": "USD",
+      "observations": [
+        {
+          "id": "FTR-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "153",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "FTR",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "FTR-costBasis-2011-04-30",
+          "field": "costBasis",
+          "value": "1135.39",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "FTR",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "FTR-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "1257.66",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "FTR",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "FTR-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "1265.31",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "FTR",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "FTR-price-2011-04-30",
+          "field": "price",
+          "value": "8.270",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "FTR",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "TBF-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "100",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "TBF",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "TBF-costBasis-2011-04-30",
+          "field": "costBasis",
+          "value": "4107.59",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "TBF",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "TBF-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "4432.00",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "TBF",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "TBF-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "4323.00",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "TBF",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "TBF-price-2011-04-30",
+          "field": "price",
+          "value": "43.230",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "TBF",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "SPY-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "80",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "SPY",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "SPY-costBasis-2011-04-30",
+          "field": "costBasis",
+          "value": "9476.75",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "SPY",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "SPY-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "10607.20",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "SPY",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "SPY-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "10914.40",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "SPY",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "SPY-price-2011-04-30",
+          "field": "price",
+          "value": "136.430",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "SPY",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "JNK-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "138",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "JNK",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "JNK-costBasis-2011-04-30",
+          "field": "costBasis",
+          "value": "5581.60",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "JNK",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "JNK-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "5590.38",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "JNK",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "JNK-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "5644.20",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "JNK",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "JNK-price-2011-04-30",
+          "field": "price",
+          "value": "40.900",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "JNK",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "opening-nav",
+          "field": "nav",
+          "value": "22260.54",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "closing-nav",
+          "field": "nav",
+          "value": "22599.42",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "opening-cash",
+          "field": "cashEquivalentBalance",
+          "value": "373.30",
+          "sourceLocator": "PDF page 6 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "cash-0411",
+          "field": "cashEquivalentBalance",
+          "value": "408.24",
+          "sourceLocator": "PDF page 6 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-11",
+          "unit": "USD"
+        },
+        {
+          "id": "cash-0429",
+          "field": "cashEquivalentBalance",
+          "value": "452.51",
+          "sourceLocator": "PDF page 6 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-29",
+          "unit": "USD"
+        },
+        {
+          "id": "closing-cash",
+          "field": "cashEquivalentBalance",
+          "value": "452.51",
+          "sourceLocator": "PDF page 6 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "income-period",
+          "field": "income",
+          "value": "79.21",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "value-change",
+          "field": "changeInInvestmentValue",
+          "value": "338.88",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-30",
+          "unit": "USD"
+        }
+      ],
+      "transactions": [
+        {
+          "id": "ira-jnk-dividend",
+          "type": "cash-distribution",
+          "date": "2011-04-11",
+          "symbol": "JNK",
+          "amount": "34.94",
+          "unit": "USD",
+          "sourceLocator": "PDF page 6, Investment Activity / Daily Additions",
+          "classification": "externally-reported"
+        },
+        {
+          "id": "ira-spy-dividend",
+          "type": "cash-distribution",
+          "date": "2011-04-29",
+          "symbol": "SPY",
+          "amount": "44.27",
+          "unit": "USD",
+          "sourceLocator": "PDF page 6, Investment Activity / Daily Additions",
+          "classification": "externally-reported"
+        }
+      ],
+      "scope": [
+        "Source-published aggregate holding quantities, printed basis, monthly NAV endpoints, income and cash-sweep balances.",
+        "FDRXX is a cash-sweep investment fund; treating its value as engine cash is an explicit adapter abstraction.",
+        "ETFs appear under stocks in the source; adapter classification must be disclosed.",
+        "Official sample statement, not evidence of actual institutional trading activity."
+      ],
+      "missingFields": [
+        "Individual acquisition lots/identifiers/dates",
+        "Pre-period acquisition transactions and fees",
+        "Daily security prices and NAV",
+        "Ex-date distribution entitlements",
+        "Published investment returns"
+      ]
+    },
+    {
+      "id": "fidelity-taxable-201104",
+      "label": "Broker-published taxable sample, April 2011",
+      "sourceId": "fidelity-legacy",
+      "periodStart": "2011-04-01",
+      "periodEnd": "2011-04-30",
+      "currency": "USD",
+      "observations": [
+        {
+          "id": "T-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "9",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "T",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "T-price-2011-04-30",
+          "field": "price",
+          "value": "31.120",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "T",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "T-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "275.49",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "T",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "T-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "280.08",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "T",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "ALU-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "9",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "ALU",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "ALU-price-2011-04-30",
+          "field": "price",
+          "value": "6.540",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "ALU",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "ALU-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "52.29",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "ALU",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "ALU-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "58.86",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "ALU",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "CMCSA-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "28",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "CMCSA",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "CMCSA-price-2011-04-30",
+          "field": "price",
+          "value": "26.210",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "CMCSA",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "CMCSA-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "692.16",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "CMCSA",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "CMCSA-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "733.88",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "CMCSA",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "LSI-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "2",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "LSI",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "LSI-price-2011-04-30",
+          "field": "price",
+          "value": "7.330",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "LSI",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "LSI-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "13.60",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "LSI",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "LSI-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "14.66",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "LSI",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "NCR-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "4",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "NCR",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "NCR-price-2011-04-30",
+          "field": "price",
+          "value": "19.810",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "NCR",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "NCR-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "75.36",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "NCR",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "NCR-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "79.24",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "NCR",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "SE-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "800",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "SE",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "SE-price-2011-04-30",
+          "field": "price",
+          "value": "29.040",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "SE",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "SE-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "21744.00",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "SE",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "SE-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "23232.00",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "SE",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "SE-costBasis-2011-04-30",
+          "field": "costBasis",
+          "value": "18441.29",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "SE",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "TDC-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "4",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "TDC",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "TDC-price-2011-04-30",
+          "field": "price",
+          "value": "55.920",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "TDC",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "TDC-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "202.80",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "TDC",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "TDC-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "223.68",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "TDC",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "YUM-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "60",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "YUM",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "YUM-price-2011-04-30",
+          "field": "price",
+          "value": "53.640",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "YUM",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "YUM-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "3082.80",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "YUM",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "YUM-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "3218.40",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "YUM",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "PBT-quantity-2011-04-30",
+          "field": "quantity",
+          "value": "575",
+          "sourceLocator": "PDF page 3 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "PBT",
+          "date": "2011-04-30",
+          "unit": "shares"
+        },
+        {
+          "id": "PBT-price-2011-04-30",
+          "field": "price",
+          "value": "22.000",
+          "sourceLocator": "PDF page 3 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "PBT",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "PBT-marketValue-2011-04-01",
+          "field": "marketValue",
+          "value": "12546.50",
+          "sourceLocator": "PDF page 3 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "PBT",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "PBT-marketValue-2011-04-30",
+          "field": "marketValue",
+          "value": "12650.00",
+          "sourceLocator": "PDF page 3 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "PBT",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "PBT-costBasis-2011-04-30",
+          "field": "costBasis",
+          "value": "11177.67",
+          "sourceLocator": "PDF page 3 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "PBT",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "cash-2011-04-01-opening",
+          "field": "cashEquivalentBalance",
+          "value": "1165.83",
+          "sourceLocator": "PDF page 3 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-01",
+          "timing": "opening",
+          "unit": "USD"
+        },
+        {
+          "id": "cash-2011-04-01-closing",
+          "field": "cashEquivalentBalance",
+          "value": "1168.85",
+          "sourceLocator": "PDF page 4 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-01",
+          "timing": "closing",
+          "unit": "USD"
+        },
+        {
+          "id": "cash-2011-04-08-closing",
+          "field": "cashEquivalentBalance",
+          "value": "1171.81",
+          "sourceLocator": "PDF page 4 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-08",
+          "timing": "closing",
+          "unit": "USD"
+        },
+        {
+          "id": "cash-2011-04-14-closing",
+          "field": "cashEquivalentBalance",
+          "value": "1249.64",
+          "sourceLocator": "PDF page 4 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-14",
+          "timing": "closing",
+          "unit": "USD"
+        },
+        {
+          "id": "cash-2011-04-15-closing",
+          "field": "cashEquivalentBalance",
+          "value": "1252.45",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-15",
+          "timing": "closing",
+          "unit": "USD"
+        },
+        {
+          "id": "cash-2011-04-25-closing",
+          "field": "cashEquivalentBalance",
+          "value": "1256.20",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-25",
+          "timing": "closing",
+          "unit": "USD"
+        },
+        {
+          "id": "cash-2011-04-27-closing",
+          "field": "cashEquivalentBalance",
+          "value": "1259.35",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-27",
+          "timing": "closing",
+          "unit": "USD"
+        },
+        {
+          "id": "cash-2011-04-29-closing",
+          "field": "cashEquivalentBalance",
+          "value": "1260.84",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-29",
+          "timing": "closing",
+          "unit": "USD"
+        },
+        {
+          "id": "cash-2011-04-30-closing",
+          "field": "cashEquivalentBalance",
+          "value": "1260.84",
+          "sourceLocator": "PDF page 3 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-30",
+          "timing": "closing",
+          "unit": "USD"
+        },
+        {
+          "id": "opening-nav",
+          "field": "nav",
+          "value": "39850.83",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-01",
+          "unit": "USD"
+        },
+        {
+          "id": "closing-nav",
+          "field": "nav",
+          "value": "41751.64",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "income-period",
+          "field": "income",
+          "value": "95.01",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-30",
+          "unit": "USD"
+        },
+        {
+          "id": "value-change",
+          "field": "changeInInvestmentValue",
+          "value": "1900.81",
+          "sourceLocator": "PDF page 2 (1-based)",
+          "classification": "externally-reported",
+          "date": "2011-04-30",
+          "unit": "USD"
+        }
+      ],
+      "transactions": [
+        {
+          "id": "649842CD1-2011-04-01-municipal-interest",
+          "type": "municipal-interest",
+          "date": "2011-04-01",
+          "symbol": "649842CD1",
+          "amount": "3.02",
+          "unit": "USD",
+          "sourceLocator": "PDF page 3, Investment Activity",
+          "classification": "externally-reported"
+        },
+        {
+          "id": "649842CD1-2011-04-08-municipal-interest",
+          "type": "municipal-interest",
+          "date": "2011-04-08",
+          "symbol": "649842CD1",
+          "amount": "2.96",
+          "unit": "USD",
+          "sourceLocator": "PDF page 4, Investment Activity",
+          "classification": "externally-reported"
+        },
+        {
+          "id": "PBT-2011-04-14-royalty-payment",
+          "type": "royalty-payment",
+          "date": "2011-04-14",
+          "symbol": "PBT",
+          "amount": "77.83",
+          "unit": "USD",
+          "sourceLocator": "PDF page 4, Investment Activity",
+          "classification": "externally-reported"
+        },
+        {
+          "id": "649842CD1-2011-04-15-municipal-interest",
+          "type": "municipal-interest",
+          "date": "2011-04-15",
+          "symbol": "649842CD1",
+          "amount": "2.81",
+          "unit": "USD",
+          "sourceLocator": "PDF page 4, Investment Activity",
+          "classification": "externally-reported"
+        },
+        {
+          "id": "649842CD1-2011-04-22-municipal-interest",
+          "type": "municipal-interest",
+          "date": "2011-04-22",
+          "symbol": "649842CD1",
+          "amount": "3.75",
+          "unit": "USD",
+          "sourceLocator": "PDF page 4, Investment Activity",
+          "classification": "externally-reported"
+        },
+        {
+          "id": "CMCSA-2011-04-27-cash-distribution",
+          "type": "cash-distribution",
+          "date": "2011-04-27",
+          "symbol": "CMCSA",
+          "amount": "3.15",
+          "unit": "USD",
+          "sourceLocator": "PDF page 4, Investment Activity",
+          "classification": "externally-reported"
+        },
+        {
+          "id": "FNYXX-2011-04-29-cash-distribution",
+          "type": "cash-distribution",
+          "date": "2011-04-29",
+          "symbol": "FNYXX",
+          "amount": "0.01",
+          "unit": "USD",
+          "sourceLocator": "PDF page 4, Investment Activity",
+          "classification": "externally-reported"
+        },
+        {
+          "id": "649842CD1-2011-04-29-municipal-interest",
+          "type": "municipal-interest",
+          "date": "2011-04-29",
+          "symbol": "649842CD1",
+          "amount": "1.48",
+          "unit": "USD",
+          "sourceLocator": "PDF page 4, Investment Activity",
+          "classification": "externally-reported"
+        }
+      ],
+      "scope": [
+        "Priced holdings and cash-sweep values only; reported NAV explicitly excludes an unpriced municipal security.",
+        "FNYXX cash-sweep value is a fund holding, not a bank cash balance.",
+        "Interest is externally printed cash income; rate-reset/accrual economics are not reconstructed."
+      ],
+      "unpricedHoldings": [
+        {
+          "symbol": "649842CD1",
+          "quantity": "25000",
+          "costBasis": "25000.00",
+          "sourceLocator": "PDF page 2, Bonds",
+          "classification": "externally-reported",
+          "marketValue": null
+        }
+      ],
+      "sourceIssues": [
+        "The3.75 municipal-interest transaction is dated April22 in Investment Activity but April25 in Daily Additions. Preserve both; do not silently choose one as an engine effective date."
+      ],
+      "missingFields": [
+        "Seven equity cost bases printed unknown",
+        "All acquisition-lot identities/dates",
+        "Market value of municipal holding",
+        "Daily security prices/NAV",
+        "Published investment returns",
+        "Complete callable floating-municipal terms"
+      ]
+    },
+    {
+      "id": "ibkr-long-lots-20101027",
+      "label": "IBKR public sample: long-stock lot subset",
+      "sourceId": "ibkr-individual-20101027",
+      "asOf": "2010-10-27",
+      "currency": "USD",
+      "observations": [
+        {
+          "id": "STEM-quantity",
+          "field": "quantity",
+          "value": "2200",
+          "sourceLocator": "HTML Long Open Positions, summary row STEM",
+          "classification": "externally-reported",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "shares"
+        },
+        {
+          "id": "STEM-unitCost",
+          "field": "unitCost",
+          "value": "0.886001",
+          "sourceLocator": "HTML Long Open Positions, summary row STEM",
+          "classification": "externally-reported",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD/share"
+        },
+        {
+          "id": "STEM-costBasis",
+          "field": "costBasis",
+          "value": "1949.20",
+          "sourceLocator": "HTML Long Open Positions, summary row STEM",
+          "classification": "externally-reported",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-price",
+          "field": "price",
+          "value": "0.8850",
+          "sourceLocator": "HTML Long Open Positions, summary row STEM",
+          "classification": "externally-reported",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD/share"
+        },
+        {
+          "id": "STEM-marketValue",
+          "field": "marketValue",
+          "value": "1947.00",
+          "sourceLocator": "HTML Long Open Positions, summary row STEM",
+          "classification": "externally-reported",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-unrealizedPnl",
+          "field": "unrealizedPnl",
+          "value": "-2.20",
+          "sourceLocator": "HTML Long Open Positions, summary row STEM",
+          "classification": "externally-reported",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "ZLCS-quantity",
+          "field": "quantity",
+          "value": "359",
+          "sourceLocator": "HTML Long Open Positions, summary row ZLCS",
+          "classification": "externally-reported",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "shares"
+        },
+        {
+          "id": "ZLCS-unitCost",
+          "field": "unitCost",
+          "value": "1.303904",
+          "sourceLocator": "HTML Long Open Positions, summary row ZLCS",
+          "classification": "externally-reported",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD/share"
+        },
+        {
+          "id": "ZLCS-costBasis",
+          "field": "costBasis",
+          "value": "468.10",
+          "sourceLocator": "HTML Long Open Positions, summary row ZLCS",
+          "classification": "externally-reported",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "ZLCS-price",
+          "field": "price",
+          "value": "1.3500",
+          "sourceLocator": "HTML Long Open Positions, summary row ZLCS",
+          "classification": "externally-reported",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD/share"
+        },
+        {
+          "id": "ZLCS-marketValue",
+          "field": "marketValue",
+          "value": "484.65",
+          "sourceLocator": "HTML Long Open Positions, summary row ZLCS",
+          "classification": "externally-reported",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "ZLCS-unrealizedPnl",
+          "field": "unrealizedPnl",
+          "value": "16.55",
+          "sourceLocator": "HTML Long Open Positions, summary row ZLCS",
+          "classification": "externally-reported",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-1-quantity",
+          "field": "quantity",
+          "value": "300",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-26, 15:58:35, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-1",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "shares"
+        },
+        {
+          "id": "STEM-printed-row-1-unitCost",
+          "field": "unitCost",
+          "value": "0.873822",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-26, 15:58:35, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-1",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-1-costBasis",
+          "field": "costBasis",
+          "value": "262.15",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-26, 15:58:35, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-1",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-1-marketValue",
+          "field": "marketValue",
+          "value": "265.50",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-26, 15:58:35, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-1",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-1-unrealizedPnl",
+          "field": "unrealizedPnl",
+          "value": "3.35",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-26, 15:58:35, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-1",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-2-quantity",
+          "field": "quantity",
+          "value": "300",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-22, 15:53:28, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-2",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "shares"
+        },
+        {
+          "id": "STEM-printed-row-2-unitCost",
+          "field": "unitCost",
+          "value": "0.881603",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-22, 15:53:28, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-2",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-2-costBasis",
+          "field": "costBasis",
+          "value": "264.48",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-22, 15:53:28, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-2",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-2-marketValue",
+          "field": "marketValue",
+          "value": "265.50",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-22, 15:53:28, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-2",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-2-unrealizedPnl",
+          "field": "unrealizedPnl",
+          "value": "1.02",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-22, 15:53:28, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-2",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-3-quantity",
+          "field": "quantity",
+          "value": "1000",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-22, 15:53:28, quantity 1,000",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-3",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "shares"
+        },
+        {
+          "id": "STEM-printed-row-3-unitCost",
+          "field": "unitCost",
+          "value": "0.884097",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-22, 15:53:28, quantity 1,000",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-3",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-3-costBasis",
+          "field": "costBasis",
+          "value": "884.10",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-22, 15:53:28, quantity 1,000",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-3",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-3-marketValue",
+          "field": "marketValue",
+          "value": "885.00",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-22, 15:53:28, quantity 1,000",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-3",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-3-unrealizedPnl",
+          "field": "unrealizedPnl",
+          "value": "0.90",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-22, 15:53:28, quantity 1,000",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-3",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-4-quantity",
+          "field": "quantity",
+          "value": "300",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-20, 15:14:33, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-4",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "shares"
+        },
+        {
+          "id": "STEM-printed-row-4-unitCost",
+          "field": "unitCost",
+          "value": "0.892775",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-20, 15:14:33, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-4",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-4-costBasis",
+          "field": "costBasis",
+          "value": "267.83",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-20, 15:14:33, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-4",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-4-marketValue",
+          "field": "marketValue",
+          "value": "265.50",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-20, 15:14:33, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-4",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-4-unrealizedPnl",
+          "field": "unrealizedPnl",
+          "value": "-2.33",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-20, 15:14:33, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-4",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-5-quantity",
+          "field": "quantity",
+          "value": "300",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-20, 10:21:17, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-5",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "shares"
+        },
+        {
+          "id": "STEM-printed-row-5-unitCost",
+          "field": "unitCost",
+          "value": "0.902151",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-20, 10:21:17, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-5",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-5-costBasis",
+          "field": "costBasis",
+          "value": "270.65",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-20, 10:21:17, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-5",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-5-marketValue",
+          "field": "marketValue",
+          "value": "265.50",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-20, 10:21:17, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-5",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "STEM-printed-row-5-unrealizedPnl",
+          "field": "unrealizedPnl",
+          "value": "-5.15",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-20, 10:21:17, quantity 300",
+          "classification": "externally-reported",
+          "lotId": "STEM-printed-row-5",
+          "symbol": "STEM",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "ZLCS-printed-row-6-quantity",
+          "field": "quantity",
+          "value": "200",
+          "sourceLocator": "HTML Long Open Positions / ZLCS, opening timestamp 2010-10-27, 15:49:31, quantity 200",
+          "classification": "externally-reported",
+          "lotId": "ZLCS-printed-row-6",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "shares"
+        },
+        {
+          "id": "ZLCS-printed-row-6-unitCost",
+          "field": "unitCost",
+          "value": "1.361303",
+          "sourceLocator": "HTML Long Open Positions / ZLCS, opening timestamp 2010-10-27, 15:49:31, quantity 200",
+          "classification": "externally-reported",
+          "lotId": "ZLCS-printed-row-6",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "ZLCS-printed-row-6-costBasis",
+          "field": "costBasis",
+          "value": "272.26",
+          "sourceLocator": "HTML Long Open Positions / ZLCS, opening timestamp 2010-10-27, 15:49:31, quantity 200",
+          "classification": "externally-reported",
+          "lotId": "ZLCS-printed-row-6",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "ZLCS-printed-row-6-marketValue",
+          "field": "marketValue",
+          "value": "270.00",
+          "sourceLocator": "HTML Long Open Positions / ZLCS, opening timestamp 2010-10-27, 15:49:31, quantity 200",
+          "classification": "externally-reported",
+          "lotId": "ZLCS-printed-row-6",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "ZLCS-printed-row-6-unrealizedPnl",
+          "field": "unrealizedPnl",
+          "value": "-2.26",
+          "sourceLocator": "HTML Long Open Positions / ZLCS, opening timestamp 2010-10-27, 15:49:31, quantity 200",
+          "classification": "externally-reported",
+          "lotId": "ZLCS-printed-row-6",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "ZLCS-printed-row-7-quantity",
+          "field": "quantity",
+          "value": "159",
+          "sourceLocator": "HTML Long Open Positions / ZLCS, opening timestamp 2010-10-19, 15:14:28, quantity 159",
+          "classification": "externally-reported",
+          "lotId": "ZLCS-printed-row-7",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "shares"
+        },
+        {
+          "id": "ZLCS-printed-row-7-unitCost",
+          "field": "unitCost",
+          "value": "1.231703",
+          "sourceLocator": "HTML Long Open Positions / ZLCS, opening timestamp 2010-10-19, 15:14:28, quantity 159",
+          "classification": "externally-reported",
+          "lotId": "ZLCS-printed-row-7",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "ZLCS-printed-row-7-costBasis",
+          "field": "costBasis",
+          "value": "195.84",
+          "sourceLocator": "HTML Long Open Positions / ZLCS, opening timestamp 2010-10-19, 15:14:28, quantity 159",
+          "classification": "externally-reported",
+          "lotId": "ZLCS-printed-row-7",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "ZLCS-printed-row-7-marketValue",
+          "field": "marketValue",
+          "value": "214.65",
+          "sourceLocator": "HTML Long Open Positions / ZLCS, opening timestamp 2010-10-19, 15:14:28, quantity 159",
+          "classification": "externally-reported",
+          "lotId": "ZLCS-printed-row-7",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "ZLCS-printed-row-7-unrealizedPnl",
+          "field": "unrealizedPnl",
+          "value": "18.81",
+          "sourceLocator": "HTML Long Open Positions / ZLCS, opening timestamp 2010-10-19, 15:14:28, quantity 159",
+          "classification": "externally-reported",
+          "lotId": "ZLCS-printed-row-7",
+          "symbol": "ZLCS",
+          "date": "2010-10-27",
+          "unit": "USD"
+        }
+      ],
+      "lots": [
+        {
+          "id": "STEM-printed-row-1",
+          "symbol": "STEM",
+          "acquiredAt": "2010-10-26T15:58:35",
+          "quantity": "300",
+          "unitCost": "0.873822",
+          "costBasis": "262.15",
+          "price": "0.8850",
+          "marketValue": "265.50",
+          "unrealizedPnl": "3.35",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-26, 15:58:35, quantity 300",
+          "classification": "externally-reported",
+          "identifierScope": "local row locator; source provides no unique broker lot ID"
+        },
+        {
+          "id": "STEM-printed-row-2",
+          "symbol": "STEM",
+          "acquiredAt": "2010-10-22T15:53:28",
+          "quantity": "300",
+          "unitCost": "0.881603",
+          "costBasis": "264.48",
+          "price": "0.8850",
+          "marketValue": "265.50",
+          "unrealizedPnl": "1.02",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-22, 15:53:28, quantity 300",
+          "classification": "externally-reported",
+          "identifierScope": "local row locator; source provides no unique broker lot ID"
+        },
+        {
+          "id": "STEM-printed-row-3",
+          "symbol": "STEM",
+          "acquiredAt": "2010-10-22T15:53:28",
+          "quantity": "1000",
+          "unitCost": "0.884097",
+          "costBasis": "884.10",
+          "price": "0.8850",
+          "marketValue": "885.00",
+          "unrealizedPnl": "0.90",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-22, 15:53:28, quantity 1,000",
+          "classification": "externally-reported",
+          "identifierScope": "local row locator; source provides no unique broker lot ID"
+        },
+        {
+          "id": "STEM-printed-row-4",
+          "symbol": "STEM",
+          "acquiredAt": "2010-10-20T15:14:33",
+          "quantity": "300",
+          "unitCost": "0.892775",
+          "costBasis": "267.83",
+          "price": "0.8850",
+          "marketValue": "265.50",
+          "unrealizedPnl": "-2.33",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-20, 15:14:33, quantity 300",
+          "classification": "externally-reported",
+          "identifierScope": "local row locator; source provides no unique broker lot ID"
+        },
+        {
+          "id": "STEM-printed-row-5",
+          "symbol": "STEM",
+          "acquiredAt": "2010-10-20T10:21:17",
+          "quantity": "300",
+          "unitCost": "0.902151",
+          "costBasis": "270.65",
+          "price": "0.8850",
+          "marketValue": "265.50",
+          "unrealizedPnl": "-5.15",
+          "sourceLocator": "HTML Long Open Positions / STEM, opening timestamp 2010-10-20, 10:21:17, quantity 300",
+          "classification": "externally-reported",
+          "identifierScope": "local row locator; source provides no unique broker lot ID"
+        },
+        {
+          "id": "ZLCS-printed-row-6",
+          "symbol": "ZLCS",
+          "acquiredAt": "2010-10-27T15:49:31",
+          "quantity": "200",
+          "unitCost": "1.361303",
+          "costBasis": "272.26",
+          "price": "1.3500",
+          "marketValue": "270.00",
+          "unrealizedPnl": "-2.26",
+          "sourceLocator": "HTML Long Open Positions / ZLCS, opening timestamp 2010-10-27, 15:49:31, quantity 200",
+          "classification": "externally-reported",
+          "identifierScope": "local row locator; source provides no unique broker lot ID"
+        },
+        {
+          "id": "ZLCS-printed-row-7",
+          "symbol": "ZLCS",
+          "acquiredAt": "2010-10-19T15:14:28",
+          "quantity": "159",
+          "unitCost": "1.231703",
+          "costBasis": "195.84",
+          "price": "1.3500",
+          "marketValue": "214.65",
+          "unrealizedPnl": "18.81",
+          "sourceLocator": "HTML Long Open Positions / ZLCS, opening timestamp 2010-10-19, 15:14:28, quantity 159",
+          "classification": "externally-reported",
+          "identifierScope": "local row locator; source provides no unique broker lot ID"
+        }
+      ],
+      "scope": [
+        "Only long STEM/ZLCS positions; whole account also contains unsupported short stocks and negative foreign cash.",
+        "Printed broker unit costs include cost-basis convention/fees; reconstructing opening basis is not validation of the engine fee-expensing convention.",
+        "Use source unit costs at their printed precision and compare monetary outputs to the independently printed cents within half-cent rounding."
+      ],
+      "sourceIssues": [
+        "Printed STEM lot costs sum1949.21 but printed position basis is1949.20. Multiplying quantities by printed6-decimal unit costs sums1949.2036, which rounds to1949.20. Do not force rounded line items to sum exactly."
+      ],
+      "missingFields": [
+        "Long-subset cash balance/NAV/return",
+        "Unique broker lot IDs",
+        "Historical source trade fees for most opening lots",
+        "Source unrounded cost precision",
+        "Full supported account history"
+      ]
+    },
+    {
+      "id": "ibkr-whole-account-envelope-20101027",
+      "label": "IBKR sample whole-account envelope: unsupported full-book scope",
+      "sourceId": "ibkr-individual-20101027",
+      "periodStart": "2010-10-26",
+      "periodEnd": "2010-10-27",
+      "currency": "USD",
+      "observations": [
+        {
+          "id": "opening-nav",
+          "field": "nav",
+          "value": "56948.80",
+          "sourceLocator": "HTML NAV In Base Currency / Mark-to-Market Performance Summary",
+          "classification": "externally-reported",
+          "date": "2010-10-26",
+          "unit": "USD"
+        },
+        {
+          "id": "closing-nav",
+          "field": "nav",
+          "value": "57880.17",
+          "sourceLocator": "HTML NAV In Base Currency / Mark-to-Market Performance Summary",
+          "classification": "externally-reported",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "opening-cash",
+          "field": "cash",
+          "value": "98532.76",
+          "sourceLocator": "HTML NAV In Base Currency / Mark-to-Market Performance Summary",
+          "classification": "externally-reported",
+          "date": "2010-10-26",
+          "unit": "USD"
+        },
+        {
+          "id": "closing-cash",
+          "field": "cash",
+          "value": "94649.94",
+          "sourceLocator": "HTML NAV In Base Currency / Mark-to-Market Performance Summary",
+          "classification": "externally-reported",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "stock-value",
+          "field": "marketValue",
+          "value": "-36320.35",
+          "sourceLocator": "HTML NAV In Base Currency / Mark-to-Market Performance Summary",
+          "classification": "externally-reported",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "interest-accrual",
+          "field": "accruedIncome",
+          "value": "-449.42",
+          "sourceLocator": "HTML NAV In Base Currency / Mark-to-Market Performance Summary",
+          "classification": "externally-reported",
+          "date": "2010-10-27",
+          "unit": "USD"
+        },
+        {
+          "id": "daily-twr",
+          "field": "timeWeightedReturn",
+          "value": "1.64",
+          "sourceLocator": "HTML NAV In Base Currency / Mark-to-Market Performance Summary",
+          "classification": "externally-reported",
+          "date": "2010-10-27",
+          "unit": "percent"
+        }
+      ],
+      "scope": [
+        "Externally printed total NAV, cash, stock value, accrued interest and daily TWR.",
+        "The full book contains short stocks and negative foreign cash; reproducing a long slice does not reconcile this whole-book envelope.",
+        "A separate return-kernel check may compare supplied NAV endpoints to the rounded published daily TWR, with the zero-external-flow assumption explicitly disclosed.",
+        "Return is printed to0.01percentagepoint; compare to its print interval, not exact unrounded equality."
+      ],
+      "missingFields": [
+        "Supported reconstruction of whole-account shorts/borrowing/accruals",
+        "Separately printed explicit zero external-flow field",
+        "Full pre-period transaction history"
+      ]
+    },
+    {
+      "id": "ibm-kyndryl-spinoff-example",
+      "label": "Issuer-published illustrative spin-off basis allocation",
+      "sourceId": "ibm-kyndryl-8937",
+      "asOf": "2021-11-04",
+      "currency": "USD",
+      "observations": [
+        {
+          "id": "IBM-quantity",
+          "field": "quantity",
+          "value": "50",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "IBM",
+          "date": "2021-11-04",
+          "unit": "shares"
+        },
+        {
+          "id": "KD-quantity",
+          "field": "quantity",
+          "value": "10",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "KD",
+          "date": "2021-11-04",
+          "unit": "shares"
+        },
+        {
+          "id": "IBM-openingCostBasis",
+          "field": "openingCostBasis",
+          "value": "5500.00",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "IBM",
+          "date": "2021-11-04",
+          "unit": "USD"
+        },
+        {
+          "id": "IBM-price",
+          "field": "price",
+          "value": "120.85",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "IBM",
+          "date": "2021-11-04",
+          "unit": "USD/share"
+        },
+        {
+          "id": "KD-price",
+          "field": "price",
+          "value": "26.38",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "KD",
+          "date": "2021-11-04",
+          "unit": "USD/share"
+        },
+        {
+          "id": "IBM-marketValue",
+          "field": "marketValue",
+          "value": "6042.50",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "IBM",
+          "date": "2021-11-04",
+          "unit": "USD"
+        },
+        {
+          "id": "KD-marketValue",
+          "field": "marketValue",
+          "value": "263.80",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "KD",
+          "date": "2021-11-04",
+          "unit": "USD"
+        },
+        {
+          "id": "IBM-basisFraction",
+          "field": "basisFraction",
+          "value": "0.958",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "IBM",
+          "date": "2021-11-04",
+          "unit": "fraction"
+        },
+        {
+          "id": "KD-basisFraction",
+          "field": "basisFraction",
+          "value": "0.042",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "KD",
+          "date": "2021-11-04",
+          "unit": "fraction"
+        },
+        {
+          "id": "IBM-costBasis",
+          "field": "costBasis",
+          "value": "5269.00",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "IBM",
+          "date": "2021-11-04",
+          "unit": "USD"
+        },
+        {
+          "id": "KD-costBasis",
+          "field": "costBasis",
+          "value": "231.00",
+          "sourceLocator": "PDF page 5 (1-based)",
+          "classification": "externally-reported",
+          "symbol": "KD",
+          "date": "2021-11-04",
+          "unit": "USD"
+        }
+      ],
+      "transactions": [
+        {
+          "id": "issuer-illustrative-original-buy",
+          "type": "BUY",
+          "date": "2018-11-01",
+          "symbol": "IBM",
+          "quantity": "50",
+          "price": "110",
+          "costBasis": "5500",
+          "sourceLocator": "PDF page4, Line16 illustrative assumptions",
+          "classification": "externally-reported",
+          "exampleOnly": true
+        }
+      ],
+      "action": {
+        "type": "spin-off",
+        "effectiveDate": "2021-11-03",
+        "parent": "IBM",
+        "child": "KD",
+        "ratio": "0.2",
+        "basisFraction": "0.042",
+        "sourceLocator": "PDF pages3\u20135",
+        "classification": "externally-reported"
+      },
+      "scope": [
+        "Hypothetical stockholder example supplied by issuer; actual distribution terms and prices.",
+        "Issuer table uses rounded4.2%/95.8% allocations. Exact raw-FMV fractions would produce different dollar basis; reproduce the explicitly supplied allocation.",
+        "Tax jurisdiction advice is not inferred from reproducing the published example."
+      ],
+      "missingFields": [
+        "Actual investor cash/NAV/history",
+        "Individual lot elections",
+        "Fractional-share cash settlement amounts"
+      ]
+    },
+    {
+      "id": "apple-2027-note-terms",
+      "label": "Apple3.350%2027 note contractual terms",
+      "sourceId": "apple-2017-notes",
+      "currency": "USD",
+      "observations": [
+        {
+          "id": "coupon-rate",
+          "field": "couponRate",
+          "value": "0.0335",
+          "sourceLocator": "Officer certificate section8 and ExhibitH",
+          "classification": "externally-reported",
+          "unit": "fraction/year"
+        },
+        {
+          "id": "issue-date",
+          "field": "issueDate",
+          "value": "2017-02-09",
+          "sourceLocator": "Officer certificate section8",
+          "classification": "externally-reported"
+        },
+        {
+          "id": "maturity-date",
+          "field": "maturityDate",
+          "value": "2027-02-09",
+          "sourceLocator": "Officer certificate section8; ExhibitH principal promise",
+          "classification": "externally-reported"
+        },
+        {
+          "id": "frequency",
+          "field": "couponFrequency",
+          "value": "2",
+          "sourceLocator": "ExhibitH section1 Interest",
+          "classification": "externally-reported",
+          "unit": "payments/year"
+        }
+      ],
+      "instrumentTerms": {
+        "id": "AAPL-3.35-20270209",
+        "assetClass": "bond",
+        "currency": "USD",
+        "couponRate": "0.0335",
+        "couponFrequency": 2,
+        "issueDate": "2017-02-09",
+        "maturityDate": "2027-02-09",
+        "dayCount": "30/360",
+        "cusip": "037833CJ7",
+        "minimumPrincipal": "2000",
+        "principalIncrement": "1000",
+        "paymentMonthDays": [
+          "02-09",
+          "08-09"
+        ]
+      },
+      "scope": [
+        "Issuer contractual terms, not an externally reported investor balance.",
+        "Coupon cashflows calculated from these terms must be labeled independently derived, not externally printed.",
+        "Source also specifies recorddates, business-day postponement, minimum denominations and optional calls. A research adapter that omits these must constrain its chosen scenario explicitly."
+      ],
+      "missingFields": [
+        "Investor transactions/lots/prices/NAV/returns",
+        "Investor coupon cash receipts"
+      ]
+    },
+    {
+      "id": "treasury-coupon-example-regular",
+      "label": "US Treasury published example: Regular semiannual coupon",
+      "sourceId": "treasury-cfr356",
+      "currency": "USD",
+      "observations": [
+        {
+          "id": "face",
+          "field": "principal",
+          "value": "1000",
+          "sourceLocator": "AppendixB sectionIII.A Regular semiannual coupon",
+          "classification": "externally-reported",
+          "unit": "USD"
+        },
+        {
+          "id": "rate",
+          "field": "couponRate",
+          "value": "0.08",
+          "sourceLocator": "AppendixB sectionIII.A Regular semiannual coupon",
+          "classification": "externally-reported",
+          "unit": "fraction/year"
+        },
+        {
+          "id": "payment",
+          "field": "couponCash",
+          "value": "40",
+          "sourceLocator": "AppendixB sectionIII.A Regular semiannual coupon",
+          "classification": "externally-reported",
+          "unit": "USD"
+        }
+      ],
+      "terms": {},
+      "scope": [
+        "Government-published hypothetical calculation; not a custodian account.",
+        "Treasury semiannual actual/actual conventions with the published daily-decimal rounding. Do not substitute ACT/365 or30/360.",
+        "Unsupported conventions must remain an explicit coverage gap rather than silently adapting the source."
+      ],
+      "missingFields": [
+        "Actual investor book",
+        "Holdings/NAV/returns"
+      ]
+    },
+    {
+      "id": "treasury-coupon-example-short",
+      "label": "US Treasury published example: Short first coupon",
+      "sourceId": "treasury-cfr356",
+      "currency": "USD",
+      "observations": [
+        {
+          "id": "face",
+          "field": "principal",
+          "value": "20000",
+          "sourceLocator": "AppendixB sectionIII.A Short first coupon",
+          "classification": "externally-reported",
+          "unit": "USD"
+        },
+        {
+          "id": "rate",
+          "field": "couponRate",
+          "value": "0.08375",
+          "sourceLocator": "AppendixB sectionIII.A Short first coupon",
+          "classification": "externally-reported",
+          "unit": "fraction/year"
+        },
+        {
+          "id": "payment",
+          "field": "couponCash",
+          "value": "828.40",
+          "sourceLocator": "AppendixB sectionIII.A Short first coupon",
+          "classification": "externally-reported",
+          "unit": "USD"
+        }
+      ],
+      "terms": {
+        "issueDate": "1990-07-02",
+        "firstPaymentDate": "1990-12-31",
+        "referencePeriodDays": 184,
+        "accrualDays": 182,
+        "publishedDailyPer1000": "0.227581522",
+        "publishedUnroundedCoupon": "828.39674008"
+      },
+      "scope": [
+        "Government-published hypothetical calculation; not a custodian account.",
+        "Treasury semiannual actual/actual conventions with the published daily-decimal rounding. Do not substitute ACT/365 or30/360.",
+        "Unsupported conventions must remain an explicit coverage gap rather than silently adapting the source."
+      ],
+      "missingFields": [
+        "Actual investor book",
+        "Holdings/NAV/returns"
+      ]
+    },
+    {
+      "id": "treasury-coupon-example-long",
+      "label": "US Treasury published example: Long first coupon",
+      "sourceId": "treasury-cfr356",
+      "currency": "USD",
+      "observations": [
+        {
+          "id": "face",
+          "field": "principal",
+          "value": "7000",
+          "sourceLocator": "AppendixB sectionIII.A Long first coupon",
+          "classification": "externally-reported",
+          "unit": "USD"
+        },
+        {
+          "id": "rate",
+          "field": "couponRate",
+          "value": "0.07875",
+          "sourceLocator": "AppendixB sectionIII.A Long first coupon",
+          "classification": "externally-reported",
+          "unit": "fraction/year"
+        },
+        {
+          "id": "payment",
+          "field": "couponCash",
+          "value": "386.47",
+          "sourceLocator": "AppendixB sectionIII.A Long first coupon",
+          "classification": "externally-reported",
+          "unit": "USD"
+        }
+      ],
+      "terms": {
+        "issueDate": "1990-12-03",
+        "firstPaymentDate": "1991-08-15",
+        "referencePeriodDays": 184,
+        "stubAccrualDays": 74,
+        "publishedDailyPer1000": "0.213994565",
+        "publishedUnroundedCoupon": "386.474184670"
+      },
+      "scope": [
+        "Government-published hypothetical calculation; not a custodian account.",
+        "Treasury semiannual actual/actual conventions with the published daily-decimal rounding. Do not substitute ACT/365 or30/360.",
+        "Unsupported conventions must remain an explicit coverage gap rather than silently adapting the source."
+      ],
+      "missingFields": [
+        "Actual investor book",
+        "Holdings/NAV/returns"
+      ]
+    }
+  ],
+  "scope": "Externally printed sample-document observations only. Engine opening events, derived returns, synthetic daily prices and invented lot identities must never be labeled externally reported.",
+  "normalization": {
+    "method": "Reviewed PDF transcription plus direct HTML lot-row parser; decimal strings preserved.",
+    "script": "data/reference-books/normalize.py",
+    "scriptSha256": "47a58a1c29b61bf0cd7399703839ed21d069719f7a67320a8916888f5aa69a69",
+    "unusedCandidateSources": [
+      "fidelity-201507",
+      "ibkr-adviser-20101112"
+    ],
+    "monetaryComparison": "Per-field printed precision; typically half-cent bound for USD amounts. No blanket percentage tolerance."
+  }
+}

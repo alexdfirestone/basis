@@ -1,0 +1,22 @@
+name: Instrument or workflow proposal
+description: Propose a bounded accounting convention or user workflow.
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: User problem
+      description: Describe who needs the behavior and the concrete workflow.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Accounting scope
+      description: Include instruments, lifecycle events, dates, rounding, currency and reporting outcomes.
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation data or acceptance criteria
+      description: Name shareable sources or independently calculable examples, and any known limits.

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "path": "raw/msft-chart-2022-2025.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1640995200&period2=1767225600&interval=1d&events=div%2Csplits",
+      "description": "Yahoo Finance chart response: MSFT daily quote close, dividends and splits",
+      "rights": "Public endpoint; unrestricted redistribution rights are not asserted. Local research input, not an open-data licence claim.",
+      "sha256": "e041d355f77ccdb2fc6965232c9f60a84dd74376c0bbaaf5a60bdd7e5932e1bc",
+      "bytes": 110048,
+      "downloadCompletedAt": "2026-12-01T06:29:26.557576+00:00"
+    },
+    {
+      "path": "raw/msft-dividends.xlsx",
+      "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Microsofts-Dividend-History",
+      "description": "Issuer dividend history linked by Microsoft Investor Relations",
+      "sourcePage": "https://www.microsoft.com/en-us/investor/dividends-and-stock-history",
+      "rights": "Public issuer facts; unrestricted redistribution rights are not asserted.",
+      "sha256": "3c6b9f1aac489b672a2a69514182edbb2757a13059d2c5549783de340c4025e0",
+      "bytes": 19932,
+      "downloadCompletedAt": "2026-12-01T06:32:13.859178+00:00"
+    },
+    {
+      "path": "raw/fed-eur-history.html",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+      "description": "Board of Governors H.10: noon New York USD per EUR buying rates",
+      "rights": "Board website information is public domain unless otherwise indicated; no contrary series notice observed.",
+      "rightsSource": "https://www.federalreserve.gov/disclaimer.htm",
+      "sha256": "da504df043698fcb165ed306e914f116a4bb73c8d01f35bd09854a4467a35848",
+      "bytes": 1134948,
+      "downloadCompletedAt": "2026-12-01T06:30:44.707459+00:00"
+    },
+    {
+      "path": "raw/fed-treasury-rates-all.csv",
+      "url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=bf17364827e38702b42a58cf8eaa3f78&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package",
+      "description": "Board of Governors H.15 Treasury constant maturity package; three-month investment-basis annual percent selected",
+      "sourcePage": "https://www.federalreserve.gov/datadownload/Choose.aspx?rel=H15",
+      "rights": "Board website information is public domain unless otherwise indicated; no contrary series notice observed.",
+      "rightsSource": "https://www.federalreserve.gov/disclaimer.htm",
+      "sha256": "7776b2a18a156e550070117c1a7cf0d371eff0565e4767a932c169c25dfd6439",
+      "bytes": 1010509,
+      "downloadCompletedAt": "2026-12-01T06:31:59.850452+00:00"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "market-data.json",
+      "sha256": "c4ce17753d4bed77638afb1ee5b64c615c292b5d132fd06866cc08653c1d1bed",
+      "bytes": 241563
+    },
+    {
+      "path": "holdings-templates.json",
+      "sha256": "2493768b0a745779e5b87541afe1b633467627822195530a8a9a0f5b2cb0140e",
+      "bytes": 44031
+    }
+  ],
+  "normalizer": {
+    "path": "normalize.py",
+    "sha256": "c53da2ed08c8ef976d8e51e5afced24253156dd4bc017e1c94f990fbe34f8ee8"
+  },
+  "summary": {
+    "equity": {
+      "count": 1003,
+      "first": "2022-01-03",
+      "last": "2025-12-31",
+      "observationsByYear": {
+        "2022": 251,
+        "2023": 250,
+        "2024": 252,
+        "2025": 250
+      }
+    },
+    "fx": {
+      "count": 1000,
+      "first": "2022-01-03",
+      "last": "2025-12-31",
+      "observationsByYear": {
+        "2022": 250,
+        "2023": 249,
+        "2024": 251,
+        "2025": 250
+      }
+    },
+    "rates": {
+      "count": 998,
+      "first": "2022-01-03",
+      "last": "2025-12-31",
+      "observationsByYear": {
+        "2022": 249,
+        "2023": 250,
+        "2024": 250,
+        "2025": 249
+      }
+    },
+    "dividends": 16,
+    "commonObservations": 995,
+    "missingFxWeekdays": 43,
+    "missingRateWeekdays": 45
+  },
+  "checks": [
+    "Dates unique, sorted and inside2022–2025",
+    "Prices/rates positive and finite",
+    "Raw quote prices within0.0001USD of selected cent-rounded value",
+    "All16Yahoo dividend ex-dates/amounts exactly match issuer workbook",
+    "No split events in selected equity period",
+    "Official Treasury package units and series identifier checked",
+    "No FRED-derived values used in normalized inputs"
+  ],
+  "exclusions": [
+    "raw/excluded: FRED downloads excluded after terms review; initial HTML responses not data",
+    "Direct Treasury year endpoints returned404; direct Board package used instead",
+    "Direct Board date-filtered package requests returned empty200; full package locally date-filtered instead"
+  ]
+}

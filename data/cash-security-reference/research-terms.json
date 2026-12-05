@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "status": "research-terms-not-yet-admitted",
+  "scope": "Primary published conventions to inform cash-security lifecycle batch; no claim of observed portfolio books or implemented product completeness",
+  "sourceFiles": {
+    "dmo-gilt-formulae-v4.pdf": "bd752ac495ec340c0d34e7d6d1e6fe0af2e1d25819364935312f53a9f5037745",
+    "dmo-about-gilts.html": "36d4fcb6bd973b0d186cfd88a64fc0a8ae77b7c8771472fe849295776bc9d2e6",
+    "treasury-part356-2025.html": "c0e13a8011f4185198f1b048904b775cb4c038713e78893653157ef8b1a2e732"
+  },
+  "rules": [
+    {
+      "id": "dmo-standard-period-entitlement",
+      "source": "dmo-gilt-formulae-v4.pdf",
+      "locator": "Section3(1), printedpage17",
+      "terms": {
+        "onOrBeforeExDate": "AI = coupon * elapsedDays / periodDays",
+        "afterExDate": "AI = coupon * (elapsedDays / periodDays - 1)"
+      },
+      "implementationConsequence": "Boundary must be explicit and inclusive on settlement date; retain negative accrued invoice separately from clean price and coupon ownership."
+    },
+    {
+      "id": "dmo-ex-date",
+      "source": "dmo-gilt-formulae-v4.pdf",
+      "locator": "Note5, printedpage28",
+      "terms": {
+        "businessDaysBeforeDividend": 7
+      },
+      "implementationConsequence": "Use validity-bounded supplied UK calendar; do not substitute generic seven-calendar-day interval."
+    },
+    {
+      "id": "dmo-short-first-ex",
+      "source": "dmo-gilt-formulae-v4.pdf",
+      "locator": "Section3(2), printedpage18",
+      "terms": {
+        "beforeOrOnExDate": "AI = annualCoupon/2 * issueToSettlementDays / nominalPeriodDays",
+        "afterExDate": "AI = annualCoupon/2 * (issueToSettlementDays - issueToFirstCouponDays) / nominalPeriodDays"
+      },
+      "implementationConsequence": "Short first coupons cannot reuse a full regular-period coupon subtraction."
+    },
+    {
+      "id": "treasury-frn-daily-index",
+      "source": "treasury-part356-2025.html",
+      "locator": "AppendixB, C FloatingRateNotes, paragraphs1-3",
+      "terms": {
+        "dayCountDenominator": 360,
+        "allInRateFloor": "0",
+        "couponFrequency": "quarterly",
+        "index": "13-week Treasury bill high rate converted to money-market yield",
+        "indexPrecisionDecimalPlaces": 9,
+        "ordinaryResetTiming": "calendar day after relevant auction",
+        "cashflowCutoff": "start inclusive, end exclusive"
+      },
+      "implementationConsequence": "A once-per-quarter fixed-rate FRN profile does not certify US Treasury FRNs. Daily index history, lockout treatment, and source-defined rounding require a distinct profile and exact witnesses."
+    },
+    {
+      "id": "treasury-frn-lockout",
+      "source": "treasury-part356-2025.html",
+      "locator": "AppendixB C.3 and IV example1",
+      "terms": {
+        "businessDayLockout": 2
+      },
+      "implementationConsequence": "Resolve issue/payment context and permitted use for secondary invoices before implementation; avoid silently applying auction pricing rules universally."
+    }
+  ]
+}
